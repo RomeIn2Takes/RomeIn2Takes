@@ -62,10 +62,9 @@ header {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 15px 40px;
+    height: 70px;
+    padding: 0px 40px;
     background-color: #1a0f08;
-    border-top: 2px solid #d4af37;
-    border-bottom: 2px solid #d4af37;
 }
 
 .link-head {
@@ -101,7 +100,6 @@ header {
     left: 0;
     min-width: 230px;
     background-color: #1a0f08;
-    border: 2px solid #d4af37;
     box-shadow: 0 8px 25px rgba(0, 0, 0, 0.7);
     z-index: 2100;
 }
@@ -132,25 +130,28 @@ header {
 /* BARRA STILI-DATE */
 .bar-style {
     position: sticky;
-    top: 55px;
+    top: 70px;
     z-index: 999;
     display: flex;
     width: 100%;
+    justify-content: center; 
+    align-items: center;
     box-sizing: border-box;
     padding: 12px 0;
     background-color: #4a2e18;
-    border-top: 1px solid rgba(212, 175, 55, 0.5);
-    border-bottom: 1px solid rgba(212, 175, 55, 0.5);
+    border-top: 5px solid #641305;
+    border-bottom: 5px solid #641305;
 }
 
 .bar-item {
-    flex: 1;
-    height: 22px;
+    flex: 0 0 auto;
+    height: 20px;
     display: flex;
     justify-content: center;
     align-items: center;
     text-align: center;
-    border-right: 1px solid rgba(212, 175, 55, 0.3);
+    padding: 0 22px;
+    border-right: 1px solid #d4af37;
 }
 
 .bar-item:last-child {
@@ -1900,6 +1901,7 @@ footer a:hover {
    ========================================================= */
 @media screen and (max-width: 800px) {
     header {
+        height: auto;
         padding: 12px 20px;
         flex-direction: column;
         gap: 10px;
@@ -1912,7 +1914,8 @@ footer a:hover {
     }
 
     .bar-style {
-        top: 90px;
+        top: 50px;
+        position: sticky;
     }
 
     .narrativa-container, .area-immagini {
