@@ -386,8 +386,7 @@ main p {
 .discover {
     display: block;
     width: fit-content;
-    margin-left: auto;
-    margin-top: 8px;
+    margin: 30px auto 0;
     padding: 8px 8px;
     background-color: #641305;
     border-radius: 4px;
@@ -413,9 +412,8 @@ main p {
 }
 
 .map-introduction .bottone {
-    align-self: flex-end;
-    margin-left: auto;
-    margin-right: 0;
+    align-self: center;
+    margin:30px auto 0;
 }
 
 /* =========================================================
