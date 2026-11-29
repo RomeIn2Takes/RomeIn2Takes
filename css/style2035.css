@@ -324,9 +324,9 @@ main p, p {
 
     display: flex;
     align-items: center;
-    justify-content: center;
+    justify-content: flex-start;
 
-    text-align: center;
+    text-align: left;
     position: relative;
     isolation: isolate;
 }
@@ -344,103 +344,51 @@ main p, p {
     background-repeat: no-repeat;
     background-position: center;
     background-size: cover;
+    opacity: 0.6;
     z-index: -1;
 }
 
-
-/* contenitore titolo */
 .title-container {
     position: relative;
-
-    width: 90%;
-    max-width: 900px;
-
-    margin: 0 auto;
-    padding: 60px 70px;
-
+    margin-left: 16%;
+    padding-left: 24px;
     box-sizing: border-box;
-    border-radius: 50px;
-    /* Nasconde tutto ciò che esce dalla forma */
-    overflow: hidden;
-
-    box-shadow:
-        0 20px 50px rgba(0, 0, 0, 0.5),
-        0 0 30px rgba(163, 247, 203, 0.25);
 }
 
-/* luce che ruota */
+/* linea verticale luminosa*/
 .title-container::before {
     content: "";
     position: absolute;
-    top: 50%;
-    left: 50%;
-    width: 1200px;
-    height: 1200px;
-
-    /* Gradiente conico*/
-    background: conic-gradient(
-        transparent 0deg,
-        transparent 160deg,
-        #bad3c7 220deg,
-        #a3f7cb 290deg,
-        #e3f7ee 360deg
-    );
-
-    /* standard animation 360 rotation */
-    animation: ruota-bordo 5s linear infinite;
-    z-index: 0;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background: linear-gradient(180deg, transparent, #a3f7cb, transparent);
+    box-shadow: 0 0 12px #a3f7cb;
 }
-
-.title-container::after {
-    content: "";
-    position: absolute;
-    top: 3px;
-    left: 3px;
-    right: 3px;
-    bottom: 3px;
-    border-radius: 47px;
-
-    /* Sfondo effetto blur */
-    background: linear-gradient(135deg,
-                rgba(255, 255, 255, 0.12) 0%,
-                rgba(15, 45, 35, 0.75) 50%,
-                rgba(5, 20, 15, 0.9) 100%);
-    backdrop-filter: blur(25px);
-
-}
-
-/* titolo Rome in 2 takes */
 .title-container h1 {
-    position: relative;
-    z-index: 2;
-
-    width: 100%;
-    max-width: 10ch;
-
-    margin: 0 auto;
+    margin: 0;
     padding: 0;
-
     font-family: 'Exo', sans-serif;
-    font-size: 4.2rem;
+    font-size: 6rem;
     font-weight: 800;
-    line-height: 1.1;
-
+    line-height: 1;
     color: #a3f7cb;
-
-    text-align: center;
+    text-align: left;
     text-transform: uppercase;
+    text-shadow:
+        0 4px 12px #030a07,
+        0 0 22px #0a1c15,
+        0 0 35px #15382b;
 }
 
-/* animazione rotazione */
-@keyframes ruota-bordo {
-    from {
-        transform: translate(-50%, -50%) rotate(0deg);
-    }
-    to {
-        transform: translate(-50%, -50%) rotate(360deg);
-    }
+.title-container h1 span {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 1.8rem;
+    font-weight: 700;
+    letter-spacing: 0.5em;
 }
-
 
 /* narratives homepage */
 .narratives {
@@ -2030,17 +1978,16 @@ footer a:hover {
     }
 
     .title-container {
-        padding: 40px 20px;
-
-        border-radius: 30px;
-    }
-
-    .title-container::after {
-        border-radius: 27px;
+        margin-left: 4%;
+        padding-left: 16px;
     }
 
     .title-container h1 {
-        font-size: 2.8rem;
+        font-size: 3rem;
+    }
+
+    .title-container h1 span {
+        font-size: 1.1rem;
     }
 
     .narratives {
