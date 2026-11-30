@@ -2049,58 +2049,61 @@ footer a:hover {
 @media screen and (max-width: 800px) {
 
     header {
-        padding: 15px 20px;
-        border-radius: 30px;
-
+        top: 15px;
+        padding: 12px 20px;
+        border-radius: 26px;
         flex-direction: column;
-
-        gap: 10px;
+        gap: 8px;
     }
 
     .link-head {
         justify-content: center;
-
-        flex-wrap: wrap;
-
-        text-align: center !important;
+        flex-wrap: nowrap;
+        text-align: center;
     }
 
-    .link-head>a,
-    .dropdown>a {
+    .link-head > a,
+    .dropdown > a {
         display: inline-block;
-
-        margin: 5px 8px;
-
+        margin: 0 8px;
         font-size: 0.9rem;
+        line-height: 18px;
     }
 
     .dropdown-menu {
         top: 100%;
         left: 50%;
-
-        min-width: 210px;
-
+        min-width: 200px;
         transform: translateX(-50%);
     }
 
     .bar-style {
-        top: 110px;
-        border-radius: 25px;
-        overflow-x: auto;
-        justify-content: flex-start;
+        top: 98px;
+        width: 88%;
+        max-width: 560px;
+        padding: 0 10px;
+        border-radius: 22px;
+        justify-content: center;
     }
 
     .bar-item {
-        width: 64px;
-        flex-shrink: 0;
+        flex: 1 1 0;
+        min-width: 0;
+        height: 32px;
     }
 
     .bar-item a {
-        font-size: 0.8rem;
+        font-size: 0.85rem;
     }
 
     main {
         padding: 20px;
+    }
+
+    main p,
+    p {
+        font-size: 0.94rem;
+        line-height: 1.45rem;
     }
 
     main h2 {
@@ -2108,28 +2111,26 @@ footer a:hover {
     }
 
     .home-introduction {
-        margin: 35px auto 50px auto;
-        min-height: 450px;
+        margin: 25px auto 50px auto;
+        min-height: 400px;
     }
 
     .home-introduction::before {
-        width: 450px;
-        height: 95vw;
-        max-width: none;
-        max-height: none;
+        width: 400px;
+        min-height: 95vw;
     }
 
     .title-container {
-        margin-left: 4%;
-        padding-left: 16px;
+        margin-left: 8%;
+        padding-left: 18px;
     }
 
     .title-container h1 {
-        font-size: 3rem;
+        font-size: 3.6rem;
     }
 
     .title-container h1 span {
-        font-size: 1.1rem;
+        font-size: 1.3rem;
     }
 
     .narratives {
@@ -2138,24 +2139,19 @@ footer a:hover {
 
     .narrativa-container {
         flex-direction: column;
-
         gap: 30px;
     }
 
     .card-body h3 {
         min-height: auto;
-
-        font-size: 1.5rem;
+        font-size: 1.45rem;
     }
 
     .area-immagini {
         height: auto;
-
         flex-direction: column;
-
         padding: 20px;
         border-radius: 30px;
-
         overflow: visible;
     }
 
@@ -2170,7 +2166,6 @@ footer a:hover {
 
     .frecce_scena {
         width: 100%;
-
         flex-direction: row;
     }
 
@@ -2182,13 +2177,11 @@ footer a:hover {
     .metadata-content,
     .qr-content {
         height: auto;
-
         min-height: 400px;
     }
 
     .showview-buttons {
         justify-content: center;
-
         flex-wrap: wrap;
     }
 
@@ -2196,25 +2189,58 @@ footer a:hover {
         width: 100%;
     }
 
+    .poster-grid {
+        gap: 18px;
+    }
+
     .poster {
-        flex: 1 1 100%;
+        flex: 0 1 calc(50% - 10px);
+        min-width: 0;
+    }
+
+    .poster-back {
+        padding: 6%;
+    }
+
+    .poster-back h3 {
+        height: 40px;
+        font-size: 0.95rem;
+    }
+
+    .film-year {
+        font-size: 0.9rem;
+        margin: 6px 0;
+    }
+
+    .film-director {
+        font-size: 0.85rem;
+        margin-bottom: 6px;
+        padding-bottom: 10px;
+    }
+
+    .film-director::after {
+        margin-top: 10px;
+    }
+
+    .film-synopsis {
+        padding-top: 10px;
+        font-size: 0.82rem;
+        line-height: 1.4;
     }
 
     .bottoni-pagine {
         margin-top: 35px;
-
         gap: 15px;
     }
 
     .bottone {
-        font-size: 0.9rem;
+        font-size: 0.85rem;
     }
 
     footer {
         padding: 25px 20px;
     }
 
-    /* DISCLAIMER MOBILE */
     .disclaimer-page .page-title {
         font-size: 2.2rem;
         margin-bottom: 30px;
@@ -2236,7 +2262,6 @@ footer a:hover {
         font-size: 1.3rem;
     }
 
-    /* MAPPA MOBILE */
     .map-page h1 {
         font-size: 2.5rem;
     }
@@ -2273,7 +2298,6 @@ footer a:hover {
         margin-left: 68px;
     }
 
-    /* ABOUT PAGE RESPONSIVE */
     .about-page {
         width: 95%;
         padding: 2rem 0 3.5rem;
@@ -2298,31 +2322,44 @@ footer a:hover {
     }
 }
 
-@media (min-width: 601px) and (max-width: 900px) {
-    .team-container {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+@media screen and (max-width: 500px) {
+
+    .link-head > a,
+    .dropdown > a {
+        margin: 0 5px;
+        font-size: 0.78rem;
     }
 
-    .team-card:last-child {
-        grid-column: 1 / -1;
-    }
-}
-
-@media (max-width: 600px) {
-    .style-item summary {
-        gap: 0.8rem;
+    .bar-style {
+        width: 92%;
+        padding: 0 6px;
     }
 
-    .style-year {
-        min-width: 60px;
+    main p,
+    p {
+        font-size: 0.88rem;
+        line-height: 1.35rem;
+    }
+
+    main h2 {
+        font-size: 1.25rem;
+    }
+
+    .title-container h1 {
+        font-size: 2.5rem;
+    }
+
+    .title-container h1 span {
         font-size: 1rem;
     }
 
-    .style-name {
-        font-size: 0.95rem;
+    .poster-grid {
+        justify-content: center;
     }
 
-    .style-content {
-        padding-bottom: 1.2rem;
+    .poster {
+        flex: 0 1 76%;
+        max-width: 250px;
+        margin: 0 auto;
     }
 }

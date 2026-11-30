@@ -377,7 +377,7 @@ header {
     font-family: 'Montserrat', sans-serif;
     font-weight: 900;
     font-style: normal;
-    font-size: clamp(3.6rem, 7.5vw, 5.2rem);
+    font-size: 5rem;
     line-height: 1.08;
     text-transform: uppercase;
     text-align: center;
@@ -2529,75 +2529,75 @@ footer p a:hover {
 @media screen and (max-width: 800px) {
 
     header {
-        padding: 12px 20px;
-
+        position: sticky;
+        top: 0;
+        height: 58px;
+        padding: 10px 16px;
         flex-direction: column;
-
-        gap: 10px;
+        justify-content: center;
+        gap: 8px;
     }
 
     .link-head {
         justify-content: center;
-
-        flex-wrap: wrap;
-
-        text-align: center !important;
+        flex-wrap: nowrap;
+        text-align: center;
+        line-height: 1;
     }
 
-    .link-head>a,
-    .dropdown>a {
+    .link-head > a,
+    .dropdown > a {
         display: inline-block;
-
-        margin: 5px 8px;
-
-        font-size: 0.7rem;
+        margin: 0 8px;
+        font-size: 0.62rem;
+        line-height: 1;
     }
-
-
-    /* dropdown mobile */
 
     .dropdown-menu {
         top: 100%;
         left: 50%;
-
-        min-width: 210px;
-
+        min-width: 200px;
         transform: translateX(-50%);
     }
 
-
-    /* barra date */
-
     .bar-style {
-        top: 80px;
-        overflow-x: auto;
+        position: sticky;
+        top: 58px;
+        padding: 0 4px;
+        justify-content: center;
     }
 
     .bar-item {
-        min-width: 80px;
+        flex: 1 1 0;
+        min-width: 0;
+        max-width: 72px;
+        height: 28px;
     }
 
     .bar-item a {
-        font-size: 0.6rem;
+        font-size: 1.15rem;
     }
-
-
-    /* main */
 
     main {
         padding: 20px;
     }
 
-    main h2 {
+    main p {
+        font-size: 1.3rem;
+        line-height: 1.4;
+    }
+
+    main h2,
+    .project-introduction h2,
+    .narratives h2,
+    .map-introduction h2,
+    .films-introduction h2 {
         font-size: 1.15rem;
     }
 
-
-    /* insegna homepage */
-
     .home-introduction {
-        margin: 35px auto 50px auto;
-        min-height: 400px;
+        margin: 30px auto 45px auto;
+        min-height: 380px;
     }
 
     .home-introduction::after {
@@ -2615,40 +2615,33 @@ footer p a:hover {
     }
 
     .title-container h1 {
-        font-size: 2.2rem;
-        max-width: 340px;
+        font-size: 2.8rem;
+        max-width: 500px;
         letter-spacing: 2px;
     }
 
-
-    /* narrative */
-
     .narratives {
-        margin: 50px auto;
+        margin: 45px auto;
     }
 
     .narrativa-container {
         flex-direction: column;
-
-        gap: 30px;
+        gap: 25px;
     }
 
     .card-body h3 {
         min-height: auto;
-
-        font-size: 1.1rem;
+        font-size: 1.05rem;
     }
 
-
-    /* rullino */
+    .card-description {
+        font-size: 1.25rem;
+    }
 
     .area-immagini {
         height: auto;
-
         flex-direction: column;
-
         padding: 20px;
-
         overflow: visible;
     }
 
@@ -2663,7 +2656,6 @@ footer p a:hover {
 
     .frecce_scena {
         width: 100%;
-
         flex-direction: row;
     }
 
@@ -2675,13 +2667,11 @@ footer p a:hover {
     .metadata-content,
     .qr-content {
         height: auto;
-
         min-height: 400px;
     }
 
     .showview-buttons {
         justify-content: center;
-
         flex-wrap: wrap;
     }
 
@@ -2689,34 +2679,41 @@ footer p a:hover {
         width: 100%;
     }
 
-
-    /* poster */
-
-    .poster {
-        flex: 1 1 100%;
+    .poster-grid {
+        gap: 18px;
     }
 
+    .poster {
+        flex: 0 1 calc(50% - 10px);
+        min-width: 0;
+    }
 
-    /* previous / next */
+    .poster-back {
+        padding: 16px 14px;
+    }
+
+    .poster-back h3 {
+        font-size: 0.8rem;
+    }
+
+    .film-director,
+    .film-synopsis {
+        font-size: 1.05rem;
+    }
 
     .bottoni-pagine {
         margin-top: 35px;
-
         gap: 15px;
     }
 
     .bottone {
-        font-size: 0.9rem;
+        font-size: 1.1rem;
     }
-
-
-    /* footer */
 
     footer {
         padding: 25px 20px;
     }
 
-    /* DISCLAIMER MOBILE */
     .disclaimer-page .page-title {
         font-size: 1.6rem;
         margin: 25px auto 35px auto;
@@ -2742,8 +2739,42 @@ footer p a:hover {
         font-size: 1.2rem;
     }
 
-    /* MAPPA MOBILE */
     #map {
         height: 420px;
+    }
+}
+
+@media screen and (max-width: 500px) {
+
+    .link-head > a,
+    .dropdown > a {
+        margin: 0 5px;
+        font-size: 0.52rem;
+    }
+
+    main p {
+        font-size: 1.15rem;
+    }
+
+    main h2,
+    .project-introduction h2,
+    .narratives h2,
+    .map-introduction h2,
+    .films-introduction h2 {
+        font-size: 0.95rem;
+    }
+
+    .title-container h1 {
+        font-size: 1.9rem;
+    }
+
+    .poster-grid {
+        justify-content: center;
+    }
+
+    .poster {
+        flex: 0 1 76%;
+        max-width: 250px;
+        margin: 0 auto;
     }
 }
