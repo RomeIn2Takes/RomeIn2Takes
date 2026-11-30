@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=Pinyon+Script&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400&display=swap');
 
 @font-face {
   font-family: 'Berry Rotunda';
@@ -10,13 +10,6 @@
 @font-face{
     font-family: 'ChopinScript';
     src: url('../fonts/ChopinScript.otf')  format('truetype');
-    font-weight: normal;
-    font-style: normal;
-}
-
-@font-face{
-    font-family: 'BaroqueScript';
-    src: url('../fonts/BaroqueScript.ttf')  format('truetype');
     font-weight: normal;
     font-style: normal;
 }
@@ -336,7 +329,7 @@ main p {
 .narrative-card {
   flex: 1;
   box-sizing: border-box; 
-  border: 5px solid, #4a2e18;
+  border: 5px solid #4a2e18;
   background-color: #e7d9b0;
   background-repeat: no-repeat;
   background-position: center;
@@ -352,7 +345,6 @@ main p {
     letter-spacing: 2px;
     color: #4a2e18;
     text-align: center;
-    border: 30px, #1a0f08;
 }
 
 .card-body {
@@ -372,7 +364,6 @@ main p {
 .card-details {
     padding: 10px 0;
     margin-bottom: 20px;
-    font-family: 'BaroqueScript', serif;
 }
 
 .card-details p, .card-description {
@@ -455,11 +446,6 @@ main p {
     text-align-last: center;  
 }
 
-
-.area-immagini {
-    margin-top: 45px;
-}
-
 .film-panel-left .photo-when {
     margin: 0 0 4px;
     font-style: italic;
@@ -513,8 +499,7 @@ main p {
 }
 
 .film-panel-left span, 
-.film-panel-left h4,
-.film-panel-left .didascalia {
+.film-panel-left h4{
     margin: 4px 0;
     font-family: 'EB Garamond', serif;
     font-style: italic;
@@ -572,8 +557,6 @@ main p {
     min-height: 0;
     display: flex;
     flex-direction: column;
-    align-items: justify;
-    justify-content: justify;
     box-sizing: border-box;
 }
 
@@ -776,7 +759,7 @@ main p {
     height: 100vh;
     display: flex;
     align-items: center;
-    justify-content: justify;
+    justify-content: center;
     background-color: rgba(0, 0, 0, 0.6);
     z-index: 9999;
     cursor: pointer;
@@ -1090,7 +1073,7 @@ main p {
 
 .workflow-steps {
     display: flex;
-    flex-wrap: wrap;
+    flex-wrap: nowrap;
     gap: 10px;
     margin-top: 24px;
 }
@@ -1261,11 +1244,6 @@ main p {
     line-height: 1.5;
     text-align: center;
     color: #2b2924;
-}
-
-/*Pinterest */
-.style-table-scroll {
-    overflow-x: auto;
 }
 
 .visual-styles .style-exploration {
@@ -1441,6 +1419,8 @@ main p {
     line-height: 1.7;
     text-align: left;
 }
+
+.style-content img { display: block; max-width: 100%; height: auto; }
 
 .style-figure { max-width: 620px; margin: 16px auto 24px; }
 .style-figure.style-strip { max-width: none; }

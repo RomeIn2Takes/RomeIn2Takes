@@ -1,7 +1,7 @@
 /* =========================================================
    ROME IN TWO TAKES — IMPRESSIONIST STYLE (1850)
    ========================================================= */
-@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Pinyon+Script&family=IM+Fell+English+SC&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Crimson+Pro:ital,wght@0,400;0,600;1,400&family=Raleway+Dots&family=Codystar:wght@300;400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=IM+Fell+English+SC&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Crimson+Pro:ital,wght@0,400;0,600;1,400&family=Codystar:wght@300;400&display=swap');
 
 /* 01 — VARIABLES & CORE RESET (Mantenuto inalterato) */
 html { scroll-behavior: smooth; }
@@ -486,8 +486,6 @@ main p + p {
     padding: 35px;
     box-sizing: border-box;
     background-color: #f4ebd0;
-    background-size: 10px 10px;
-    background-position: 0 0, 5px 5px, 2.5px 7.5px, 7.5px 2.5px;
     border-radius: 255px 35px 225px 45px / 35px 225px 25px 255px;
     border: 3px solid #7b9ea8;
     box-shadow: 0 20px 50px rgba(59, 82, 73, 0.2), inset 0 0 30px rgba(217, 119, 87, 0.08);
@@ -587,9 +585,6 @@ main p + p {
     box-sizing: border-box;
     padding: 22px;
     background-color: #e0f7f573;
-    background-size: 20px 20px;
-    background-position: 0 0, 10px 12px, 6px 14px;
-    color: #ec8600;
     border: 2px solid #7b9ea8;
     border-radius: 12px;
     overflow-y: auto;
@@ -1605,60 +1600,6 @@ main p + p {
 .team-tasks li + li {
     margin-top: 6px;
 }
-
-/* =========================================================
-   STYLE DETAIL PAGE (.style-detail)
-   ========================================================= */
-.style-detail > .documentation-intro {
-    width: 100%;
-    max-width: 950px;
-    margin: 0 auto 24px;
-}
-
-.style-detail > .documentation-section {
-    width: 100%;
-    max-width: 950px;
-    margin: 28px auto;
-    box-sizing: border-box;
-}
-
-.style-detail .era-card,
-.style-detail .style-swatch {
-    position: relative;
-    min-width: 0;
-    padding: 20px;
-    background: #fffefb;
-    border: 3px double #7b9ea8;
-    box-shadow: 0 6px 18px rgba(0,0,0,0.06);
-}
-
-.style-detail .era-card h3,
-.style-detail .era-card h4 {
-    margin: 8px 0 10px;
-    color: #50946f;
-    font-family: 'Cinzel', serif;
-}
-
-.style-detail .era-grid,
-.style-detail .style-palette-grid {
-    display: grid;
-    gap: 16px;
-    margin: 16px 0;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 235px), 1fr));
-}
-
-.style-detail .style-palette-grid {
-    list-style: none;
-    padding: 0;
-}
-
-.style-detail .style-swatch-sample {
-    min-height: 78px;
-    margin-bottom: 6px;
-    border: 1px solid #7b9ea8;
-    background: var(--swatch);
-}
-
 
 /* =========================================================
    FOOTER
