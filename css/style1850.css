@@ -363,6 +363,12 @@ main p + p {
     transition: transform 0.4s ease, border-color 0.4s ease;
 }
 
+.narrative-card .discover {
+    display: block;
+    width: fit-content;
+    margin: 22px auto 0;
+}
+
 .narrative-card:hover {
     transform: translateY(-6px);
     border-color: #d97757;
@@ -459,9 +465,8 @@ main p + p {
 }
 
 .map-introduction .bottone {
-    align-self: flex-end;
-    margin-left: auto;
-    margin-right: 0;
+    align-self: center;
+    margin: 24px auto 0;
 }
 
 /* =========================================================
@@ -1441,7 +1446,8 @@ footer p, footer a {
 .about-styles, 
 .disclaimer-content {
     width: 100%;
-    margin: 20px 10px;
+    max-width: 950px;
+    margin: 20px auto;
     padding: 20px 28px;
     box-sizing: border-box;
     background: linear-gradient(

@@ -499,7 +499,21 @@ function initMapPage() {
             attribution:
                 '&copy; <a href="https://jawg.io/">Jawg Maps</a> ' +
                 '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
-        }
+        },
+
+        "css/style1850.css": {
+            url: "https://{s}.tile.openstreetmap.fr/hot/{z}/{x}/{y}.png",
+            attribution:
+                '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors, ' +
+                'Tiles style by <a href="https://www.hotosm.org/">Humanitarian OpenStreetMap Team</a> ' +
+                'hosted by <a href="https://openstreetmap.fr/">OpenStreetMap France</a>'
+        },
+
+         "css/style1650.css": {
+            url: "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+            attribution:
+                '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+        },
     };
 
 
@@ -617,9 +631,16 @@ function initMapPage() {
             weight: 7,
             dashArray: "0.1 13"
         }, 
+
         "css/style1650.css": {
             historical: "#641305",
             women: "#2b1d0c",
+            weight: 5
+        },
+
+        "css/style1850.css": {
+            historical: "#d97757",
+            women: "#3b5249",
             weight: 5
         },
 
