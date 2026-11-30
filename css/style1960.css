@@ -4018,3 +4018,146 @@ footer p a:hover {
     }
 
 }
+/* =========================================================
+   VISUAL STYLES — IMMAGINI NELLA FISARMONICA
+   ========================================================= */
+.style-content h4 { margin: 1.8rem 0 0.6rem; font-size: 1.1rem; }
+
+/* immagine singola: più piccola e centrata */
+.style-figure {
+    max-width: 620px;
+    margin: 16px auto 24px;
+}
+.style-figure img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid currentColor;
+}
+
+/* barre degli anni: sottili, quindi a tutta larghezza */
+.style-figure.style-strip { max-width: none; }
+
+/* due immagini affiancate: stessa altezza, allineate in alto */
+.style-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    max-width: 760px;
+    margin: 16px auto 24px;
+}
+.style-gallery figure { margin: 0; }
+.style-gallery img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    object-position: top;
+    border: 1px solid currentColor;
+}
+
+/* immagine ingrandita: il riquadro resta fisso, l'immagine si ingrandisce dentro */
+.style-crop {
+    aspect-ratio: 16 / 10;
+    overflow: hidden;
+    border: 1px solid currentColor;
+}
+.style-gallery .style-crop img {
+    width: 100%;
+    height: 100%;
+    aspect-ratio: auto;
+    object-fit: cover;
+    object-position: var(--focus, center);
+    border: none;
+    box-shadow: none;
+    transform: scale(var(--zoom, 1));
+    transform-origin: var(--focus, center);
+}
+
+/* didascalie centrate */
+.style-figure figcaption,
+.style-gallery figcaption {
+    margin-top: 8px;
+    font-size: 0.85rem;
+    line-height: 1.5;
+    text-align: center;
+}
+
+/* palette in riga */
+.style-palette { display: flex; flex-wrap: wrap; gap: 4px 10px; margin: 0 0 1rem; }
+
+@media (max-width: 680px) {
+    .style-gallery { grid-template-columns: 1fr; }
+}
+/* =========================================================
+   VISUAL STYLES — FISARMONICA 1960
+   ========================================================= */
+
+/* riga di ogni stile: anno in Anton, nome in Oswald maiuscolo */
+.style-item summary { padding: 1rem 0.2rem; }
+.style-item summary:hover { opacity: 1; }
+.style-item summary:hover .style-name { color: var(--red-dark); }
+
+.style-year {
+    color: var(--red-dark);
+    font: 400 1.4rem / 1 "Anton", Impact, sans-serif;
+}
+.style-name {
+    font: 600 1rem / 1.3 "Oswald", sans-serif;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+/* sottotitoli interni: turchese, con il trattino obliquo rosso e giallo */
+.style-content h4 {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin: 2rem 0 0.7rem;
+    color: var(--turquoise-dark);
+    font: 600 1.05rem / 1.3 "Oswald", sans-serif;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+.style-content h4::before {
+    content: "";
+    flex: 0 0 auto;
+    width: 3px;
+    height: 1.1em;
+    background: var(--red);
+    box-shadow: 4px 0 0 var(--yellow);
+    transform: skewX(-18deg);
+}
+.style-content h4:first-child { margin-top: 0.6rem; }
+
+/* immagini come stampe con ombra da manifesto */
+.style-figure img,
+.style-gallery img,
+.style-crop {
+    border: 2px solid var(--ink);
+    box-shadow: 4px 4px 0 rgba(51, 37, 30, 0.2);
+}
+
+/* link a Pinterest: evidenziato come col pennarello giallo */
+.style-content .style-pinterest-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 1rem;
+    padding: 0 3px;
+    border-bottom: none;
+    background: linear-gradient(transparent 55%, var(--yellow) 55%);
+    color: var(--ink);
+    font: 600 0.95rem / 1.4 "Oswald", sans-serif;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    transition: color 0.2s ease;
+}
+.style-content .style-pinterest-link:hover {
+    opacity: 1;
+    color: var(--red-dark);
+}
+.style-content .style-pinterest-link i {
+    color: var(--red-bright);
+    font-size: 1.15rem;
+}

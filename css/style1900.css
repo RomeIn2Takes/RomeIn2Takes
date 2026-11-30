@@ -3775,3 +3775,199 @@ pre.tree code { padding: 0; background: none; border: none; }
 @media (max-width: 680px) {
     .development-grid { grid-template-columns: 1fr; }
 }
+
+
+/* =========================================================
+   VISUAL STYLES — IMMAGINI NELLA FISARMONICA
+   ========================================================= */
+.style-content h4 { margin: 1.8rem 0 0.6rem; font-size: 1.1rem; }
+
+/* immagine singola: più piccola e centrata */
+.style-figure {
+    max-width: 620px;
+    margin: 16px auto 24px;
+}
+.style-figure img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid currentColor;
+}
+
+/* barre degli anni: sottili, quindi a tutta larghezza */
+.style-figure.style-strip { max-width: none; }
+
+/* due immagini affiancate: stessa altezza, allineate in alto */
+.style-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    max-width: 760px;
+    margin: 16px auto 24px;
+}
+.style-gallery figure { margin: 0; }
+.style-gallery img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    object-position: top;
+    border: 1px solid currentColor;
+}
+
+/* immagine ingrandita: il riquadro resta fisso, l'immagine si ingrandisce dentro */
+.style-crop {
+    aspect-ratio: 16 / 10;
+    overflow: hidden;
+    border: 1px solid currentColor;
+}
+.style-gallery .style-crop img {
+    width: 100%;
+    height: 100%;
+    aspect-ratio: auto;
+    object-fit: cover;
+    object-position: var(--focus, center);
+    border: none;
+    box-shadow: none;
+    transform: scale(var(--zoom, 1));
+    transform-origin: var(--focus, center);
+}
+
+/* didascalie centrate */
+.style-figure figcaption,
+.style-gallery figcaption {
+    margin-top: 8px;
+    font-size: 0.85rem;
+    line-height: 1.5;
+    text-align: center;
+}
+
+/* palette in riga */
+.style-palette { display: flex; flex-wrap: wrap; gap: 4px 10px; margin: 0 0 1rem; }
+
+@media (max-width: 680px) {
+    .style-gallery { grid-template-columns: 1fr; }
+}
+
+/* =========================================================
+   VISUAL STYLES — FISARMONICA 1900
+   ========================================================= */
+
+/* righe degli stili separate da filetti grigi */
+.style-item { border-bottom: 1px solid #606060; }
+.style-item:first-of-type { border-top: 1px solid #606060; }
+
+.style-item summary {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    padding: 1rem 0.2rem;
+    cursor: pointer;
+    list-style: none;
+    color: #f1ede5;
+    transition: color 0.2s ease;
+}
+.style-item summary::-webkit-details-marker { display: none; }
+.style-item summary::marker { content: ""; }
+.style-item summary:hover { color: #ffffff; }
+
+/* anno in color carta antica, nome in corsivo */
+.style-year {
+    min-width: 75px;
+    color: #b8ad98;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.15rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+.style-name {
+    flex: 1;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.05rem;
+    font-style: italic;
+}
+
+/* freccia che ruota all'apertura */
+.style-item summary::after {
+    content: "";
+    width: 7px;
+    height: 7px;
+    margin-right: 0.5rem;
+    border-right: 1.5px solid #b8ad98;
+    border-bottom: 1.5px solid #b8ad98;
+    transform: rotate(45deg);
+    transition: transform 0.25s ease;
+}
+.style-item[open] summary::after { transform: rotate(225deg); }
+
+.style-content { padding: 0.3rem 0 1.5rem; }
+.style-content p {
+    margin: 0 0 1rem;
+    font-size: 0.95rem;
+    line-height: 1.7;
+}
+
+/* sottotitoli interni: maiuscoletto spaziato con il doppio filetto degli itinerari */
+.style-content h4 {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin: 2rem 0 0.7rem;
+    color: #d5c8b2;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 0.9rem;
+    font-weight: bold;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+.style-content h4::before {
+    content: "";
+    flex: 0 0 28px;
+    height: 3px;
+    border-top: 1px solid #b8ad98;
+    border-bottom: 1px solid #b8ad98;
+}
+.style-content h4:first-child { margin-top: 0.6rem; }
+
+/* immagini come stampe d'archivio */
+.style-figure img,
+.style-gallery img,
+.style-crop {
+    border: 1px solid #625d54;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+.style-figure figcaption,
+.style-gallery figcaption {
+    color: #c8bda6;
+    font-style: italic;
+}
+
+/* link a Pinterest: non un bottone, ma un'annotazione d'archivio */
+.style-content .style-pinterest-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 1rem;
+    padding: 4px 0 4px 12px;
+    border-bottom: none;
+    border-left: 2px solid #b8ad98;
+    color: #f1e5ce;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 0.95rem;
+    font-style: italic;
+    text-decoration: underline;
+    text-decoration-color: #b8ad98;
+    text-underline-offset: 4px;
+    transition: color 0.2s ease;
+}
+.style-content .style-pinterest-link:hover { color: #ffffff; }
+.style-content .style-pinterest-link i {
+    color: #b8ad98;
+    font-size: 1.1rem;
+    font-style: normal;
+}
+
+@media (max-width: 600px) {
+    .style-item summary { gap: 0.8rem; }
+    .style-year { min-width: 60px; font-size: 1rem; }
+}
