@@ -1169,7 +1169,11 @@ header {
 }
 .map-page:has(#show-all.active) .location-info p:has(> a) a { margin-top: 0; }
 
-
+/* stessa larghezza per i due bottoni */
+.map-page:has(#show-all.active) .location-info p:has(> a) a {
+    min-width: 270px;
+    text-align: center;
+}
 
 /* 16 — DOCUMENTATION: JOURNEY & WORKFLOW */
 .documentation-intro p { margin: 0 auto 20px; }
