@@ -1597,118 +1597,6 @@ main h2,
     color: var(--red-dark);
 }
 
-
-/* =========================================================
-   RESPONSIVE — TABLET
-   ========================================================= */
-
-@media screen and (max-width: 800px) {
-
-    .area-immagini {
-        height: auto;
-
-        flex-direction: column;
-
-        gap: 25px;
-        padding: 20px;
-
-        overflow: visible;
-    }
-
-    .film-panel-left,
-    .description-container-right {
-        width: 100%;
-        height: auto;
-    }
-
-    .film-panel-left {
-        gap: 20px;
-    }
-
-    .film-panel-left img {
-        width: 100%;
-    }
-
-    .frecce_scena {
-        width: 100%;
-
-        flex-direction: row;
-        gap: 25px;
-    }
-
-    .frecce_scena span {
-        writing-mode: horizontal-tb;
-    }
-
-    .story-content,
-    .metadata-content,
-    .qr-content {
-        height: auto;
-        min-height: 400px;
-        max-height: 550px;
-    }
-
-    .showview-buttons {
-        flex-wrap: wrap;
-    }
-}
-
-
-/* =========================================================
-   RESPONSIVE — MOBILE
-   ========================================================= */
-
-@media screen and (max-width: 480px) {
-
-    .introduction h3 {
-        font-size: 1.3rem;
-    }
-
-    .area-immagini {
-        padding: 12px;
-
-        border-width: 5px;
-    }
-
-    .photo-when {
-        font-size: 0.75rem;
-    }
-
-    .frecce_scena button {
-        width: 38px;
-        height: 38px;
-    }
-
-    .story-content,
-    .metadata-content,
-    .qr-content {
-        padding: 18px;
-    }
-
-    .story-content h3,
-    .metadata-content h3,
-    .qr-content h3 {
-        font-size: 1.4rem;
-    }
-
-    .showview-buttons button {
-        font-size: 0.7rem;
-        padding: 9px 5px;
-    }
-
-    .difficulty-buttons button {
-        font-size: 0.7rem;
-    }
-
-    .tellme-buttons button {
-        font-size: 0.7rem;
-    }
-
-    .modal-box {
-        padding: 20px;
-    }
-}
-
 /* =========================================================
    HOMEPAGE — FILMS
    ========================================================= */
@@ -2573,17 +2461,6 @@ a.bottone[href="mappa.html"]:hover {
     transform: translateY(-2px);
 }
 
-
-/* MOBILE */
-@media (max-width: 680px) {
-    .development-grid { grid-template-columns: minmax(0, 1fr); }
-
-    .visual-styles .style-table th,
-    .visual-styles .style-table td { padding: 10px 8px; }
-
-    .visual-styles .style-table .bottone { white-space: normal; }
-}
-
 /* =========================================================
    TECHNICAL DOCUMENTATION
    ========================================================= */
@@ -2976,12 +2853,6 @@ pre.tree code { padding: 0; background: none; }
     }
 }
 
-@media (max-width: 680px) {
-    #locations-list:has(> .location-card):not(:has(> .location-card > .location-number)) {
-        grid-template-columns: minmax(0, 1fr);
-        grid-auto-rows: auto;
-    }
-}
 #locations-list > .location-card:not(:has(> .location-number)) {
     --route-accent: var(--turquoise);
     --stop-frame: #235a80;
@@ -3000,6 +2871,16 @@ pre.tree code { padding: 0; background: none; }
 
 
 /* ABOUT — SCHEDE DEL TEAM */
+
+.about-page section {
+    width: 100%;
+    max-width: 950px;
+    margin: 0 auto 3rem;
+}
+
+.about-page section:last-of-type {
+    margin-bottom: 0;
+}
 
 .about-page .team-container {
     display: grid;
@@ -3101,12 +2982,6 @@ pre.tree code { padding: 0; background: none; }
 .about-page .team-container > a:focus-visible {
     outline: 2px solid var(--ink);
     outline-offset: 4px;
-}
-
-@media (max-width: 800px) {
-    .about-page .team-container {
-        grid-template-columns: minmax(0, 1fr);
-    }
 }
 
 
@@ -3336,12 +3211,6 @@ pre.tree code { padding: 0; background: none; }
     justify-content: flex-start;
 }
 
-@media (max-width: 680px) {
-    .style-detail-1960 .sixties-grid {
-        grid-template-columns: minmax(0, 1fr);
-    }
-}
-
 .style-detail-1960 .sixties-screenshot {
     margin: 20px 0 0;
 }
@@ -3473,372 +3342,6 @@ footer p a:hover {
     padding-top: 15px;
 
     border-top: 1px solid rgba(247, 235, 213, 0.35);
-}
-
-
-/* =========================================================
-   RESPONSIVE — TABLET
-   ========================================================= */
-
-@media screen and (max-width: 800px) {
-
-    /* HEADER */
-
-    header {
-        padding: 12px 20px;
-
-        flex-direction: column;
-        gap: 10px;
-    }
-
-    .link-head {
-        justify-content: center;
-        flex-wrap: wrap;
-
-        text-align: center;
-    }
-
-    .link-head > a,
-    .dropdown > a {
-        display: inline-block;
-
-        margin: 5px 8px;
-
-        font-size: 0.8rem;
-    }
-
-    .dropdown-menu {
-        top: 100%;
-        left: 50%;
-
-        min-width: 210px;
-
-        transform: translateX(-50%);
-    }
-
-
-    /* TIMELINE */
-
-    .bar-style {
-        top: 90px;
-        overflow-x: auto;
-    }
-
-    .bar-item {
-        min-width: 100px;
-    }
-
-    .bar-item a {
-        font-size: 1rem;
-    }
-
-
-    /* MAIN */
-
-    main {
-        padding: 20px;
-    }
-
-    main h2 {
-        font-size: 2.3rem;
-    }
-
-
-    /* HOMEPAGE */
-
-    .home-introduction {
-        margin: 35px auto 50px;
-    }
-
-    .title-container {
-        min-height: 500px;
-
-        padding: 110px 20px 95px;
-
-        background-position: center center;
-
-        border-width: 8px;
-    }
-
-    .title-container::before {
-        top: 22px;
-
-        font-size: 1.1rem;
-        letter-spacing: 2px;
-    }
-
-    .title-container::after {
-        height: 60px;
-
-        font-size: 0.7rem;
-        letter-spacing: 1px;
-    }
-
-    .title-container h1 {
-        padding: 18px 24px;
-
-        font-size: clamp(3.5rem, 10vw, 6rem);
-
-        letter-spacing: 0;
-
-        transform: rotate(-2deg);
-    }
-
-
-    /* NARRATIVES */
-
-    .narratives {
-        margin: 50px auto;
-    }
-
-    .narrativa-container {
-        flex-direction: column;
-        gap: 30px;
-    }
-
-    .card-body h3 {
-        font-size: 2.7rem;
-    }
-
-
-    /* FILM AREA */
-
-    .area-immagini {
-        height: auto;
-
-        flex-direction: column;
-
-        padding: 20px;
-
-        overflow: visible;
-    }
-
-    .film-panel-left,
-    .description-container-right {
-        width: 100%;
-    }
-
-    .film-panel-left img {
-        width: 100%;
-    }
-
-    .frecce_scena {
-        width: 100%;
-        flex-direction: row;
-    }
-
-    .frecce_scena span {
-        writing-mode: horizontal-tb;
-    }
-
-    .story-content,
-    .metadata-content,
-    .qr-content {
-        height: auto;
-        min-height: 400px;
-    }
-
-    .showview-buttons {
-        justify-content: center;
-        flex-wrap: wrap;
-    }
-
-    .metadata-tasti button {
-        width: 100%;
-    }
-
-
-    /* POSTERS */
-
-    .poster {
-        flex: 1 1 100%;
-    }
-
-
-    /* PREVIOUS / NEXT */
-
-    .bottoni-pagine {
-        margin-top: 35px;
-        gap: 15px;
-    }
-
-    .bottone {
-        font-size: 0.8rem;
-    }
-
-
-    /* MAP */
-
-    .map-page h1 {
-        font-size: 3.2rem;
-    }
-
-    #map {
-        height: 430px;
-    }
-
-    #filters {
-        flex-wrap: wrap;
-    }
-
-    .locations-section {
-        margin-top: 45px;
-    }
-
-    #locations-list::before {
-        left: 24px;
-    }
-
-    .location-card {
-        gap: 18px;
-    }
-
-    .location-number {
-        flex-basis: 50px;
-
-        width: 50px;
-        height: 50px;
-
-        font-size: 1.3rem;
-    }
-
-    .location-info h3 {
-        font-size: 1.4rem;
-    }
-
-    .route-connection {
-        width: calc(100% - 68px);
-        margin-left: 68px;
-    }
-
-
-    /* DISCLAIMER */
-
-    .disclaimer-page .disclaimer-item,
-    .disclaimer-page .disclaimer-item:nth-child(even) {
-        flex-direction: column;
-        align-items: flex-start;
-
-        gap: 15px;
-    }
-
-    .disclaimer-page .disclaimer-number {
-        font-size: 3rem;
-    }
-
-
-    /* FOOTER */
-
-    footer {
-        padding: 25px 20px;
-    }
-
-    .footer-links {
-        flex-wrap: wrap;
-    }
-
-    .footer-box {
-        width: 180px;
-    }
-}
-
-
-/* =========================================================
-   RESPONSIVE — SMALL MOBILE
-   ========================================================= */
-
-@media screen and (max-width: 480px) {
-
-    .title-container {
-        min-height: 430px;
-
-        padding: 95px 12px 85px;
-
-        border-width: 6px;
-
-        background-position: center center;
-    }
-
-    .title-container::before {
-        top: 20px;
-
-        font-size: 0.85rem;
-        letter-spacing: 1px;
-    }
-
-    .title-container::after {
-        height: 55px;
-
-        padding: 10px;
-
-        font-size: 0.58rem;
-        letter-spacing: 0.5px;
-    }
-
-    .title-container h1 {
-        padding: 15px 18px;
-
-        font-size: clamp(2.5rem, 10vw, 4.2rem);
-
-        line-height: 1.05;
-
-        -webkit-text-stroke: 0.5px var(--ink);
-
-        text-shadow:
-            2px 2px 0 var(--ink);
-
-        box-shadow:
-            4px 5px 0 rgba(51, 37, 30, 0.25);
-    }
-
-    .card-body {
-        padding: 15px 25px 30px;
-    }
-
-
-    .footer-box {
-        width: 100%;
-    }
-
-    .documentation-section h2,
-    .workflow h2 {
-        white-space: normal;
-    }
-
-    .prototype-row {
-        flex-direction: column;
-    }
-
-    .film-selection {
-        grid-template-columns: 1fr;
-    }
-
-    .film-selection span:nth-child(odd) {
-        border-right: none;
-    }
-}
-
-
-/* =========================================================
-   FILM POSTERS — RESPONSIVE
-   ========================================================= */
-
-@media screen and (max-width: 480px) {
-
-    .poster-flip {
-        padding: 7px;
-    }
-
-    .poster-back {
-        inset: 7px;
-        padding: 20px 18px;
-    }
-
-    .poster-back p {
-        font-size: 0.85rem;
-        line-height: 1.5;
-    }
-
 }
 
 
@@ -3995,29 +3498,6 @@ footer p a:hover {
     font-size: 0.65rem;
 }
 
-
-/* Responsive */
-
-@media (max-width: 600px) {
-
-    .style-item summary {
-        gap: 0.8rem;
-    }
-
-    .style-year {
-        min-width: 60px;
-        font-size: 1rem;
-    }
-
-    .style-name {
-        font-size: 0.95rem;
-    }
-
-    .style-content {
-        padding-bottom: 1.2rem;
-    }
-
-}
 /* =========================================================
    VISUAL STYLES — IMMAGINI NELLA FISARMONICA
    ========================================================= */
@@ -4086,9 +3566,6 @@ footer p a:hover {
 /* palette in riga */
 .style-palette { display: flex; flex-wrap: wrap; gap: 4px 10px; margin: 0 0 1rem; }
 
-@media (max-width: 680px) {
-    .style-gallery { grid-template-columns: 1fr; }
-}
 /* =========================================================
    VISUAL STYLES — FISARMONICA 1960
    ========================================================= */
@@ -4160,4 +3637,340 @@ footer p a:hover {
 .style-content .style-pinterest-link i {
     color: var(--red-bright);
     font-size: 1.15rem;
+}
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media screen and (max-width: 800px) {
+
+    header {
+        position: sticky;
+        top: 0;
+        height: 62px;
+        min-height: 62px;
+        padding: 10px 16px;
+        flex-direction: column;
+        justify-content: center;
+        gap: 6px;
+    }
+
+    .link-head {
+        justify-content: center;
+        flex-wrap: nowrap;
+        text-align: center;
+        line-height: 1;
+    }
+
+    .link-head > a,
+    .dropdown > a {
+        display: inline-block;
+        margin: 0 8px;
+        padding: 0;
+        font-size: 0.78rem;
+        line-height: 1;
+    }
+
+    .dropdown-menu {
+        top: 100%;
+        left: 50%;
+        min-width: 200px;
+        transform: translateX(-50%);
+    }
+
+    .bar-style {
+        position: sticky;
+        top: 62px;
+        padding: 0 4px;
+        justify-content: center;
+    }
+
+    .bar-item {
+        flex: 1 1 0;
+        min-width: 0;
+        max-width: 72px;
+        height: 30px;
+    }
+
+    .bar-item a {
+        font-size: 0.82rem;
+    }
+
+    main {
+        padding: 20px;
+    }
+
+    main p {
+        font-size: 0.94rem;
+        line-height: 1.65;
+    }
+
+    main h2,
+    .map-page h1,
+    .documentation-intro h1,
+    .about-page .about-introduction h1,
+    .disclaimer-page .page-title {
+        font-size: 2.2rem;
+        margin: 25px auto 20px;
+        padding: 10px 20px;
+    }
+
+    .home-introduction {
+        margin: 30px auto 45px;
+    }
+
+    .title-container {
+        width: 100%;
+        min-height: 360px;
+        padding: 55px 20px 75px;
+        background-position: center center;
+        border-width: 8px;
+    }
+
+    .title-container h1 {
+        padding: 12px 18px;
+        font-size: 3.4rem;
+        letter-spacing: 0.5px;
+        transform: rotate(-2deg);
+    }
+
+    .narratives {
+        margin: 45px auto;
+    }
+
+    .narrativa-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .card-body h3 {
+        font-size: 2.4rem;
+    }
+
+    .introduction h3 {
+        font-size: 1.4rem;
+    }
+
+    .area-immagini {
+        height: auto;
+        flex-direction: column;
+        padding: 20px;
+        overflow: visible;
+    }
+
+    .film-panel-left,
+    .description-container-right {
+        width: 100%;
+    }
+
+    .film-panel-left > div {
+        width: 75%;
+        max-width: 340px;
+        margin: 0 auto;
+    }
+
+    .film-panel-left img {
+        width: 100%;
+    }
+
+    .frecce_scena {
+        width: 100%;
+        flex-direction: row;
+    }
+
+    .frecce_scena span {
+        writing-mode: horizontal-tb;
+    }
+
+    .story-content,
+    .metadata-content,
+    .qr-content {
+        height: auto;
+        min-height: 400px;
+    }
+
+    .showview-buttons {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .metadata-tasti button {
+        width: 100%;
+    }
+
+    .poster-grid {
+        gap: 20px;
+    }
+
+    .poster {
+        flex: 0 1 calc(50% - 10px);
+        min-width: 0;
+    }
+
+    .poster-back {
+        padding: 16px 14px;
+    }
+
+    .poster-back h3 {
+        font-size: 1.15rem;
+    }
+
+    .poster-back .film-synopsis {
+        font-size: 0.8rem;
+    }
+
+    .bottoni-pagine {
+        margin-top: 35px;
+        gap: 15px;
+    }
+
+    .bottone {
+        font-size: 0.88rem;
+    }
+
+    footer {
+        padding: 25px 20px;
+    }
+
+    .footer-links {
+        flex-wrap: wrap;
+    }
+
+    #map {
+        height: 420px;
+    }
+
+    #filters {
+        flex-wrap: wrap;
+    }
+
+    .locations-section {
+        margin-top: 45px;
+    }
+
+    #locations-list {
+        --stop-size: 52px;
+        --stop-gap: 18px;
+    }
+
+    #locations-list .location-number {
+        font-size: 1.25rem;
+    }
+
+    #locations-list .location-info h3 {
+        font-size: 1.35rem;
+    }
+
+    #locations-list:has(> .location-card):not(:has(> .location-card > .location-number)) {
+        grid-template-columns: 1fr;
+        grid-auto-rows: auto;
+    }
+
+    .disclaimer-page .disclaimer-item,
+    .disclaimer-page .disclaimer-item:nth-child(even) {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+        padding: 30px 0;
+    }
+
+    .disclaimer-page .disclaimer-number {
+        flex: 0 0 70px;
+        width: 70px;
+        height: 70px;
+        font-size: 2.1rem;
+    }
+
+    .about-page .team-container {
+        grid-template-columns: 1fr;
+        grid-auto-rows: auto;
+        gap: 24px;
+    }
+
+    .about-page .team-card h3 {
+        font-size: 1.4rem;
+    }
+
+    .about-page .team-card ul {
+        font-size: 0.92rem;
+    }
+
+    .documentation-page .workflow-steps {
+        grid-auto-flow: row;
+        grid-template-columns: repeat(4, 1fr);
+        row-gap: 20px;
+    }
+
+    .documentation-page .workflow-step:nth-child(4)::before {
+        display: none;
+    }
+
+    .prototype-row {
+        flex-direction: column;
+        gap: 24px;
+    }
+
+    .development-grid,
+    .style-gallery,
+    .style-detail-1960 .sixties-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media screen and (max-width: 500px) {
+
+    .link-head > a,
+    .dropdown > a {
+        margin: 0 5px;
+        font-size: 0.66rem;
+    }
+
+    main p {
+        font-size: 0.88rem;
+        line-height: 1.55;
+    }
+
+    main h2,
+    .map-page h1,
+    .documentation-intro h1,
+    .about-page .about-introduction h1,
+    .disclaimer-page .page-title {
+        font-size: 1.75rem;
+        padding: 8px 16px;
+    }
+
+    .title-container {
+        min-height: 290px;
+        padding: 40px 14px 55px;
+        border-width: 6px;
+    }
+
+    .title-container h1 {
+        padding: 10px 14px;
+        font-size: 2.3rem;
+    }
+
+    .film-panel-left > div {
+        width: 85%;
+        max-width: 260px;
+    }
+
+    .poster-grid {
+        justify-content: center;
+    }
+
+    .poster {
+        flex: 0 1 76%;
+        max-width: 250px;
+        margin: 0 auto;
+    }
+
+    .film-selection {
+        grid-template-columns: 1fr;
+    }
+
+    .film-selection span:nth-child(odd) {
+        border-right: none;
+    }
 }

@@ -1581,206 +1581,6 @@ main:not(:has(.home-introduction))
     line-height: 1.6;
 }
 
-/* mobile: blocchi in colonna */
-@media screen and (max-width: 800px) {
-    .disclaimer-page .disclaimer-item,
-    .disclaimer-page .disclaimer-item:nth-child(even) {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 15px;
-    }
-
-    .disclaimer-page .disclaimer-number {
-        font-size: 2.5rem;
-    }
-}
-
-/* =========================================================
-   RESPONSIVE
-   ========================================================= */
-
-@media screen and (max-width: 800px) {
-
-    header {
-        padding: 12px 20px;
-
-        flex-direction: column;
-
-        gap: 10px;
-    }
-
-    .link-head {
-        justify-content: center;
-
-        flex-wrap: wrap;
-
-        text-align: center !important;
-    }
-
-    .link-head > a,
-    .dropdown > a {
-        display: inline-block;
-
-        margin: 5px 8px;
-
-        font-size: 0.9rem;
-    }
-
-
-    /* dropdown mobile */
-
-    .dropdown-menu {
-        top: 100%;
-        left: 50%;
-
-        min-width: 210px;
-
-        transform: translateX(-50%);
-    }
-
-
-    /* barra date */
-
-    .bar-style {
-        top: 90px;
-    }
-
-    .bar-item {
-        min-width: 100px;
-    }
-
-    .bar-item a {
-        font-size: 1rem;
-    }
-
-
-    /* main */
-
-    main {
-        padding: 20px;
-    }
-
-    main h2 {
-        font-size: 2.3rem;
-    }
-
-
-    /* insegna homepage */
-
-    .home-introduction {
-        margin: 35px auto 50px auto;
-    }
-
-    .title-container {
-        padding: 50px 25px;
-
-        border-width: 5px;
-    }
-
-    .title-container h1 {
-        font-size: 3.2rem;
-
-        letter-spacing: 3px;
-    }
-
-    .title-container::before,
-    .title-container::after {
-        font-size: 0.9rem;
-
-        letter-spacing: 4px;
-
-        overflow: hidden;
-
-        white-space: nowrap;
-    }
-
-
-    /* narrative */
-
-    .narratives {
-        margin: 50px auto;
-    }
-
-    .narrativa-container {
-        flex-direction: column;
-
-        gap: 30px;
-    }
-
-
-
-    /* rullino */
-
-    .area-immagini {
-        height: auto;
-
-        flex-direction: column;
-
-        padding: 20px;
-
-        overflow: visible;
-    }
-
-    .film-panel-left,
-    .description-container-right {
-        width: 100%;
-    }
-
-    .film-panel-left img {
-        width: 100%;
-    }
-
-    .frecce_scena {
-        width: 100%;
-
-        flex-direction: row;
-    }
-
-    .frecce_scena span {
-        writing-mode: horizontal-tb;
-    }
-
-    .story-content,
-    .metadata-content,
-    .qr-content {
-        height: auto;
-
-        min-height: 400px;
-    }
-
-    .showview-buttons {
-        justify-content: center;
-
-        flex-wrap: wrap;
-    }
-
-    .metadata-tasti button {
-        width: 100%;
-    }
-
-
-    /* poster */
-
-    .poster {
-        flex: 1 1 100%;
-    }
-
-
-    /* previous / next */
-
-    .bottoni-pagine {
-        margin-top: 35px;
-
-        gap: 15px;
-    }
-
-    .bottone {
-        font-size: 0.9rem;
-    }
-
-
-}
-
 
 /* =========================================================
    DOCUMENTATION
@@ -2453,13 +2253,6 @@ main:not(:has(.home-introduction))
     }
 }
 
-@media (max-width: 800px) {
-    .map-page:has(#show-all.active) #locations-list {
-        grid-template-columns: minmax(0, 1fr);
-        grid-auto-rows: auto;
-    }
-}
-
 .map-page:has(#show-all.active) #locations-list::before {
     display: none;
 }
@@ -2526,70 +2319,6 @@ main:not(:has(.home-introduction))
 
 .map-page:has(#show-all.active) .location-info > p:has(> a) > a {
     margin-top: 0;
-}
-
-
-/* =========================================================
-   MAPPA RESPONSIVE
-   ========================================================= */
-@media screen and (max-width: 800px) {
-
-    .map-page h1 {
-        font-size: 3.2rem;
-    }
-
-    #map {
-        height: 430px;
-    }
-
-    #filters {
-        flex-wrap: wrap;
-    }
-
-    .locations-section {
-        margin-top: 45px;
-    }
-
-    #locations-list::before {
-    left: 0;
-    width: 70px;
-
-    background-size:
-        8px 22px,
-        8px 22px,
-        34px 66px,
-        auto;
-}
-
-    .location-card {
-        gap: 18px;
-    }
-
-    .location-number {
-        flex-basis: 70px;
-        width: 70px;
-        height: 58px;
-
-        font-size: 1.4rem;
-
-        background-size:
-            34px 2px,
-            34px 2px,
-            34px 100%;
-    }
-
-    .location-info h3 {
-        font-size: 1.6rem;
-    }
-
-    .route-connection {
-        width: calc(100% - 88px);
-        margin-left: 88px;
-    }
-
-    .location-card:not(:has(.location-number)) .location-info {
-        padding-left: 88px;
-    }
 }
 
 
@@ -2714,14 +2443,6 @@ main:not(:has(.home-introduction))
 .about-page .team-container > a:focus-visible {
     outline: 2px solid #e2e2df;
     outline-offset: 4px;
-}
-
-@media (max-width: 800px) {
-    .about-page .team-container {
-        grid-template-columns: minmax(0, 1fr);
-        max-width: 480px;
-        margin-inline: auto;
-    }
 }
 
 /* SCHEDA STILE 1900 — SCHEDE, PALETTE E RIFERIMENTI */
@@ -2917,12 +2638,6 @@ main:not(:has(.home-introduction))
     border: 1px solid #625d54;
     filter: grayscale(100%);
     text-align: center;
-}
-
-@media (max-width: 800px) {
-.style-detail > .documentation-section[id] {
-        scroll-margin-top: 11rem;
-    }
 }
 
 /* Esempi delle locandine, della mappa e dei percorsi */
@@ -3481,17 +3196,6 @@ footer p a:hover {
     font-size: 0.85rem;
 }
 
-@media (max-width: 600px) {
-    .visual-styles .style-table th,
-    .visual-styles .style-table td {
-        padding: 10px 8px;
-    }
-
-    .visual-styles .style-table .bottone {
-        white-space: normal;
-    }
-}
-
 
 /* Pinterest reference */
 
@@ -3572,13 +3276,6 @@ footer p a:hover {
 .bar-item a {
     font-size: 0.8rem;
     letter-spacing: 1px;
-}
-
-
-@media (max-width: 600px) {
-    .bar-item {
-        flex-basis: 64px;
-    }
 }
 
 /* =========================================================
@@ -3772,10 +3469,6 @@ pre.tree code { padding: 0; background: none; border: none; }
     border: 1px solid #b8ad98;
 }
 
-@media (max-width: 680px) {
-    .development-grid { grid-template-columns: 1fr; }
-}
-
 
 /* =========================================================
    VISUAL STYLES — IMMAGINI NELLA FISARMONICA
@@ -3844,10 +3537,6 @@ pre.tree code { padding: 0; background: none; border: none; }
 
 /* palette in riga */
 .style-palette { display: flex; flex-wrap: wrap; gap: 4px 10px; margin: 0 0 1rem; }
-
-@media (max-width: 680px) {
-    .style-gallery { grid-template-columns: 1fr; }
-}
 
 /* =========================================================
    VISUAL STYLES — FISARMONICA 1900
@@ -3967,7 +3656,365 @@ pre.tree code { padding: 0; background: none; border: none; }
     font-style: normal;
 }
 
-@media (max-width: 600px) {
-    .style-item summary { gap: 0.8rem; }
-    .style-year { min-width: 60px; font-size: 1rem; }
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media screen and (max-width: 800px) {
+
+    header {
+        position: sticky;
+        top: 0;
+        height: 62px;
+        padding: 10px 16px;
+        flex-direction: column;
+        justify-content: center;
+        gap: 6px;
+    }
+
+    .link-head {
+        justify-content: center;
+        flex-wrap: nowrap;
+        text-align: center;
+        line-height: 1;
+    }
+
+    .link-head > a,
+    .dropdown > a {
+        display: inline-block;
+        margin: 0 8px;
+        padding: 0;
+        font-size: 0.85rem;
+        line-height: 1;
+    }
+
+    .dropdown-menu {
+        top: 100%;
+        left: 50%;
+        min-width: 200px;
+        transform: translateX(-50%);
+    }
+
+    .bar-style {
+        position: sticky;
+        top: 62px;
+        padding: 0 4px;
+        justify-content: center;
+    }
+
+    .bar-item {
+        flex: 1 1 0;
+        min-width: 0;
+        max-width: 72px;
+        height: 30px;
+    }
+
+    .bar-item a {
+        font-size: 0.78rem;
+    }
+
+    main {
+        padding: 20px;
+    }
+
+    main p {
+        font-size: 0.94rem;
+        line-height: 1.65;
+    }
+
+    main h2 {
+        font-size: 2.1rem;
+    }
+
+    .map-page h1,
+    .documentation-intro h1,
+    .about-introduction h1,
+    .disclaimer-page .page-title,
+    .introduction h2 {
+        font-size: 3rem;
+        margin: 25px auto 20px;
+    }
+
+    .home-introduction {
+        margin: 35px auto 50px;
+    }
+
+    .title-container {
+        min-height: 360px;
+        padding: 30px 20px;
+    }
+
+    .title-container::before {
+        width: 340px;
+        height: 220px;
+    }
+
+    .title-container h1 {
+        width: auto;
+        font-size: 4.4rem;
+        letter-spacing: -2px;
+        transform: translateY(25px) rotate(-8deg);
+    }
+
+    .narratives {
+        margin: 50px auto;
+    }
+
+    .narrativa-container {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .card-body h3 {
+        min-height: auto;
+        font-size: 1.35rem;
+        white-space: normal;
+    }
+
+    .introduction > h3 {
+        font-size: 1.3rem;
+    }
+
+    .area-immagini {
+        height: auto;
+        flex-direction: column;
+        padding: 24px 44px;
+        overflow: visible;
+    }
+
+    .film-panel-left,
+    .description-container-right {
+        width: 100%;
+    }
+
+    .film-panel-left > div {
+        width: 75%;
+        max-width: 340px;
+        margin: 0 auto;
+    }
+
+    .film-panel-left img {
+        width: 100%;
+    }
+
+    .frecce_scena {
+        width: 100%;
+        flex-direction: row;
+    }
+
+    .frecce_scena span {
+        writing-mode: horizontal-tb;
+    }
+
+    .story-content,
+    .metadata-content,
+    .qr-content {
+        height: auto;
+        min-height: 400px;
+    }
+
+    .showview-buttons {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .metadata-tasti button {
+        width: 100%;
+    }
+
+    .poster-grid {
+        gap: 20px;
+    }
+
+    .poster {
+        flex: 0 1 calc(50% - 10px);
+        min-width: 0;
+    }
+
+    .poster-back {
+        padding: 10%;
+    }
+
+    .poster-back h3 {
+        font-size: 1.15rem;
+    }
+
+    .poster-back p {
+        font-size: 0.82rem;
+    }
+
+    .bottoni-pagine {
+        margin-top: 35px;
+        gap: 15px;
+    }
+
+    .bottone {
+        font-size: 0.9rem;
+    }
+
+    footer {
+        padding: 25px 20px;
+    }
+
+    #map {
+        height: 430px;
+    }
+
+    #filters {
+        flex-wrap: wrap;
+    }
+
+    .locations-section {
+        margin-top: 45px;
+    }
+
+    #locations-list::before {
+        left: 0;
+        width: 70px;
+        background-size:
+            8px 22px,
+            8px 22px,
+            34px 66px,
+            auto;
+    }
+
+    .location-card {
+        gap: 18px;
+    }
+
+    .location-number {
+        flex-basis: 70px;
+        width: 70px;
+        height: 58px;
+        font-size: 1.4rem;
+        background-size:
+            34px 2px,
+            34px 2px,
+            34px 100%;
+    }
+
+    .location-info h3 {
+        font-size: 1.45rem;
+    }
+
+    .route-connection {
+        width: calc(100% - 88px);
+        margin-left: 88px;
+    }
+
+    .location-card:not(:has(.location-number)) .location-info {
+        padding-left: 88px;
+    }
+
+    .map-page:has(#show-all.active) #locations-list {
+        grid-template-columns: 1fr;
+        grid-auto-rows: auto;
+    }
+
+    .disclaimer-page .disclaimer-item,
+    .disclaimer-page .disclaimer-item:nth-child(even) {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+        padding: 30px 0;
+    }
+
+    .disclaimer-page .disclaimer-number {
+        font-size: 2.5rem;
+    }
+
+    .about-page .team-container {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .about-page .team-card h3 {
+        font-size: 1.25rem;
+    }
+
+    .about-page .team-tasks {
+        font-size: 0.92rem;
+    }
+
+    .workflow-steps {
+        grid-auto-flow: row;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 10px;
+    }
+
+    .prototype-row {
+        flex-direction: column;
+        gap: 24px;
+    }
+
+    .development-grid,
+    .style-gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .style-detail > .documentation-section[id] {
+        scroll-margin-top: 11rem;
+    }
+}
+
+@media screen and (max-width: 500px) {
+
+    .link-head > a,
+    .dropdown > a {
+        margin: 0 5px;
+        font-size: 0.72rem;
+    }
+
+    main p {
+        font-size: 0.88rem;
+        line-height: 1.55;
+    }
+
+    main h2 {
+        font-size: 1.7rem;
+    }
+
+    .map-page h1,
+    .documentation-intro h1,
+    .about-introduction h1,
+    .disclaimer-page .page-title,
+    .introduction h2 {
+        font-size: 2.3rem;
+    }
+
+    .title-container {
+        min-height: 290px;
+    }
+
+    .title-container::before {
+        width: 240px;
+        height: 160px;
+    }
+
+    .title-container h1 {
+        font-size: 3.1rem;
+    }
+
+    .film-panel-left > div {
+        width: 85%;
+        max-width: 260px;
+    }
+
+    .poster-grid {
+        justify-content: center;
+    }
+
+    .poster {
+        flex: 0 1 76%;
+        max-width: 250px;
+        margin: 0 auto;
+    }
+
+    .film-selection {
+        grid-template-columns: 1fr;
+    }
+
+    .film-selection span:nth-child(odd) {
+        border-right: none;
+    }
 }

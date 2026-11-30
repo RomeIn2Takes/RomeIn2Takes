@@ -838,20 +838,13 @@ main p {
 /* =========================================================
    ABOUT PAGE
    ========================================================= */
-.about-page {
-    width: 90%;
-    max-width: 1100px;
-    margin: 0 auto;
-    padding: 3rem 0 5rem;
-    box-sizing: border-box;
-}
-
 .about-page section {
     width: 100%;
-    margin-bottom: 3.5rem;
+    max-width: 950px;
+    margin: 0 auto 3.5rem;
 }
 
-.about-page section:last-child {
+.about-page section:last-of-type {
     margin-bottom: 0;
 }
 
@@ -1567,11 +1560,6 @@ main p {
 
 .style-content .style-pinterest-link:hover { background: #922c1e; }
 
-@media (max-width: 680px) {
-    .style-gallery { grid-template-columns: 1fr; }
-    .style-year { min-width: 70px; font-size: 1.7rem; }
-}
-
 /* =========================================================
    TABELLA TECNICA COLORI E FONT
    ========================================================= */
@@ -1783,21 +1771,7 @@ main p {
     font-size: 0.95rem;
     line-height: 1.35;
     color: #4a2e18;
-    text-align: center;.poster-back .film-director {
-        margin: 0;
-        font-style: italic;
-        font-size: 1rem;
-        color: #5c3a21;
-        text-align: center;
-    }
-    
-    .poster-back .film-synopsis {
-        margin: 4px 0 0;
-        font-size: 0.95rem;
-        line-height: 1.35;
-        color: #4a2e18;
-        text-align: center;
-    }
+    text-align: center;
 }
 
 .poster-flip:hover .poster-img {
@@ -2278,35 +2252,135 @@ footer a:hover {
 }
 
 /* =========================================================
-   RESPONSIVE (MOBILE)
+   RESPONSIVE
    ========================================================= */
+
 @media screen and (max-width: 800px) {
+
     header {
-        height: auto;
-        padding: 12px 20px;
+        position: sticky;
+        top: 0;
+        height: 64px;
+        padding: 10px 16px;
         flex-direction: column;
-        gap: 10px;
+        justify-content: center;
+        gap: 6px;
     }
 
     .link-head {
         justify-content: center;
-        flex-wrap: wrap;
-        text-align: center !important;
+        flex-wrap: nowrap;
+        text-align: center;
+        line-height: 1;
+    }
+
+    .link-head > a,
+    .dropdown > a {
+        display: inline-block;
+        margin: 0 8px;
+        font-size: 1rem;
+        line-height: 1;
+    }
+
+    .dropdown-menu {
+        top: 100%;
+        left: 50%;
+        min-width: 200px;
+        transform: translateX(-50%);
     }
 
     .bar-style {
-        top: 50px;
         position: sticky;
+        top: 64px;
+        padding: 8px 4px;
+        justify-content: center;
     }
 
-    .narrativa-container, .area-immagini {
+    .bar-item {
+        flex: 1 1 0;
+        min-width: 0;
+        max-width: 72px;
+        height: 20px;
+        padding: 0;
+    }
+
+    .bar-item a {
+        font-size: 1.05rem;
+    }
+
+    main {
+        padding: 20px;
+    }
+
+    main p {
+        font-size: 1.08rem;
+        line-height: 1.55rem;
+    }
+
+    main h2 {
+        font-size: 2.2rem;
+    }
+
+    .map-page h1,
+    .documentation-intro h1,
+    .about-introduction h1,
+    .disclaimer-page .page-title {
+        font-size: 2.4rem;
+        margin: 25px auto 20px;
+    }
+
+    .home-introduction {
+        margin: 30px auto 45px;
+    }
+
+    .title-container {
+        padding: 35px 25px;
+        border-width: 6px;
+    }
+
+    .title-container h1 {
+        font-size: 3.4rem;
+    }
+
+    .narratives {
+        margin: 45px auto;
+    }
+
+    .narrativa-container {
         flex-direction: column;
+        gap: 30px;
+    }
+
+    .card-body h3 {
+        min-height: auto;
+        font-size: 2.4rem;
+    }
+
+    .introduction h3 {
+        font-size: 1.4rem;
+    }
+
+    .area-immagini {
         height: auto;
+        flex-direction: column;
+        padding: 30px 20px;
         overflow: visible;
     }
 
-    .film-panel-left, .description-container-right {
+    .film-panel-left,
+    .description-container-right {
         width: 100%;
+    }
+
+    .film-panel-left > div {
+        width: 75%;
+        max-width: 340px;
+        margin: 0 auto;
+    }
+
+    .film-panel-left img {
+        width: 100%;
+        box-sizing: border-box;
     }
 
     .frecce_scena {
@@ -2318,8 +2392,72 @@ footer a:hover {
         writing-mode: horizontal-tb;
     }
 
+    .story-content,
+    .metadata-content,
+    .qr-content {
+        height: auto;
+        min-height: 400px;
+    }
+
+    .showview-buttons {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .metadata-tasti button {
+        width: 100%;
+    }
+
+    .poster-grid {
+        gap: 20px;
+    }
+
+    .poster {
+        flex: 0 1 calc(50% - 10px);
+        min-width: 0;
+    }
+
+    .poster-flip,
+    .poster-img {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .poster-back h3 {
+        font-size: 1.2rem;
+    }
+
+    .poster-back .film-synopsis {
+        font-size: 0.85rem;
+    }
+
+    .bottoni-pagine {
+        margin-top: 35px;
+        gap: 15px;
+    }
+
+    .bottone {
+        font-size: 1rem;
+    }
+
+    footer {
+        padding: 25px 20px;
+    }
+
+    #map {
+        height: 420px;
+    }
+
+    #filters {
+        flex-wrap: wrap;
+    }
+
     #locations-list::before {
         left: 24px;
+    }
+
+    .location-card {
+        gap: 18px;
     }
 
     .location-number {
@@ -2329,62 +2467,113 @@ footer a:hover {
         font-size: 1.4rem;
     }
 
+    .location-info h3 {
+        font-size: 1.8rem;
+    }
+
     .route-connection {
         width: calc(100% - 68px);
         margin-left: 68px;
     }
 
     .map-page:has(#show-all.active) #locations-list {
-    grid-template-columns: 1fr;
-}
-}
-
-@media (max-width: 900px) {
-    .team-container {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-columns: 1fr;
     }
 
-    .team-container > a:last-child {
-        grid-column: 1 / -1;
+    .disclaimer-page .disclaimer-item,
+    .disclaimer-page .disclaimer-item:nth-child(even) {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+        padding: 30px 0;
     }
-}
 
-@media (max-width: 600px) {
-    .about-page {
-        width: 92%;
-        padding: 2rem 0 3rem;
+    .disclaimer-page .disclaimer-number {
+        font-size: 2.5rem;
     }
 
     .about-page section {
-        margin-bottom: 2.5rem;
+        margin-bottom: 2.8rem;
     }
 
     .team-container {
         grid-template-columns: 1fr;
-        gap: 1.2rem;
-    }
-
-    .team-container > a:last-child {
-        grid-column: auto;
+        gap: 24px;
     }
 
     .team-card {
-        min-height: 160px;
+        min-height: 170px;
         padding: 1.5rem 1.2rem;
     }
 
     .team-card h3 {
         font-size: 1.9rem;
     }
-}
 
-@media screen and (max-width: 800px) {
+    .team-tasks li {
+        font-size: 1rem;
+    }
+
+    .workflow-steps {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 12px;
+    }
+
     .prototype-row {
         flex-direction: column;
         gap: 24px;
     }
 
     .development-grid,
+    .style-gallery {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media screen and (max-width: 500px) {
+
+    .link-head > a,
+    .dropdown > a {
+        margin: 0 5px;
+        font-size: 0.88rem;
+    }
+
+    main p {
+        font-size: 1rem;
+        line-height: 1.45rem;
+    }
+
+    main h2 {
+        font-size: 1.8rem;
+    }
+
+    .map-page h1,
+    .documentation-intro h1,
+    .about-introduction h1,
+    .disclaimer-page .page-title {
+        font-size: 2rem;
+    }
+
+    .title-container h1 {
+        font-size: 2.4rem;
+    }
+
+    .film-panel-left > div {
+        width: 85%;
+        max-width: 260px;
+    }
+
+    .poster-grid {
+        justify-content: center;
+    }
+
+    .poster {
+        flex: 0 1 76%;
+        max-width: 250px;
+        margin: 0 auto;
+    }
+
     .film-selection {
         grid-template-columns: 1fr;
     }
