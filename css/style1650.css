@@ -1098,13 +1098,13 @@ main p {
 .workflow-steps {
     display: flex;
     flex-wrap: wrap;
-    gap: 16px;
+    gap: 10px;
     margin-top: 24px;
 }
 
 .workflow-step {
     position: relative;
-    flex: 1 1 115px;
+    flex: 1 1 0;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -1133,9 +1133,9 @@ main p {
 
 .workflow-step p {
     margin: 0;
-    color: #d4af37;
+    color: #4a2e18;
     font-family: 'EB Garamond', serif;
-    font-size: 1rem;
+    font-size: 0.9rem;
     line-height: 1.25;
     text-align: center;
 }
