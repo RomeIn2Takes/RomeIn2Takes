@@ -412,7 +412,7 @@ main p + p {
     margin: 5px 0;
 }
 
-.discover, .bottone, #filters button {
+.discover, .bottone, #filters button, .location-info a {
     display: inline-block;
     padding: 9px 18px;
     background-color: #3b5249;
@@ -425,7 +425,7 @@ main p + p {
     transition: all 0.2s ease;
 }
 
-.discover:hover, .narrative-card:hover .discover, .bottone:hover, #filters button:hover, #filters button.active {
+.discover:hover, .narrative-card:hover .discover, .bottone:hover, #filters button:hover, #filters button.active, .location-info a:hover {
     background-color: #d97757;
     color: #ffffff;
     border-color: #d97757;
@@ -519,12 +519,15 @@ main p + p {
 }
 
 .photo-when {
-    width: 100%;
-    margin-bottom: 4px;
+    display: block;
+    width: fit-content;
+    margin: 0 0 8px;
+    padding: 4px 14px;
+    color: #3b5249;
     font-family: 'Cinzel', serif;
-    font-size: 0.85rem;
-    letter-spacing: 1px;
-    color: #5e3c58;
+    font-size: 1rem;
+    font-weight: bold;
+    letter-spacing: 2px;
 }
 
 .frecce_scena {
@@ -574,16 +577,6 @@ main p + p {
     margin-bottom: 12px;
 }
 
-.showview-buttons button {
-    padding: 6px 12px;
-    background-color: #3b5249;
-    color: #f4ebd0;
-    border: 1px solid #7b9ea8;
-    border-radius: 2px;
-    font-family: 'Cinzel', serif;
-    font-size: 0.8rem;
-    cursor: pointer;
-}
 
 .story-content, .metadata-content, .qr-content {
     flex-direction: column;
@@ -631,9 +624,7 @@ main p + p {
     text-align: left;
 }
 
-/* =========================================================
-   BOTTONI DI DIFFICOLTÀ & TELL ME
-   ========================================================= */
+/* BOTTONI  */
 .difficulty-buttons {
     width: 100%;
     display: flex !important;
@@ -644,42 +635,12 @@ main p + p {
     flex-shrink: 0;
 }
 
-.difficulty-buttons button {
-    flex: 1;
-    min-width: 0;
-    padding: 6px 4px;
-    background: linear-gradient(120deg,
-        rgba(217, 180, 87, 0.75),
-        rgba(235, 205, 95, 0.85)
-    );
-    color: #222b26;
-    border: 1px solid #7b9ea8;
-    border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
-    font-family: 'Cinzel', serif;
-    font-size: 0.7rem;
-    font-weight: bold;
-    text-align: center;
-    cursor: pointer;
-    transition: all 0.3s ease;
-}
-
 .tellme-buttons {
     display: flex;
     flex-wrap: wrap;
     gap: 6px;
     margin-top: 15px;
     margin-bottom: 12px;
-}
-
-.tellme-buttons button {
-    padding: 6px 12px;
-    background-color: #3b5249;
-    color: #f4ebd0;
-    border: 1px solid #7b9ea8;
-    border-radius: 2px;
-    font-family: 'Cinzel', serif;
-    font-size: 0.8rem;
-    cursor: pointer;
 }
 
 .metadata-tasti {
@@ -691,19 +652,51 @@ main p + p {
     font-weight: bold;
 }
 
+.showview-buttons button,
+.difficulty-buttons button,
+.tellme-buttons button,
+.metadata-tasti button {
+    box-sizing: border-box;
+    padding: 8px 14px;
+    background: #3b5249;
+    color: #f4ebd0;
+    border: 1px solid #7b9ea8;
+    border-radius: 2px;
+    font-family: 'Cinzel', serif;
+    font-size: 0.8rem;
+    letter-spacing: 0.5px;
+    text-align: center;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.showview-buttons button:hover,
+.difficulty-buttons button:hover,
+.tellme-buttons button:hover,
+.metadata-tasti button:hover {
+    background: #4d6a5f;
+}
+
+.showview-buttons button.active,
+.difficulty-buttons button.active,
+.tellme-buttons button.active,
+.metadata-tasti button.active {
+    background: linear-gradient(120deg, rgba(217, 180, 87, 0.95), rgba(235, 205, 95, 1));
+    color: #222b26;
+    border-color: #d4a373;
+    font-weight: bold;
+}
+
+.difficulty-buttons button {
+    flex: 1;
+    min-width: 0;
+    font-size: 0.7rem;
+    padding: 6px 4px;
+}
+
 .metadata-tasti button {
     width: 250px;
     align-self: center;
-    padding: 8px 12px;
-}
-
-.showview-buttons button:hover, .showview-buttons button.active,
-.difficulty-buttons button:hover, .difficulty-buttons button.active,
-.tellme-buttons button:hover, .tellme-buttons button.active,
-.metadata-tasti button:hover {
-    background: linear-gradient(120deg, #3b5249, #7b9ea8);
-    color: #f4ebd0;
-    border-color: #3b5249;
 }
 
 /* =========================================================
@@ -906,13 +899,13 @@ main p + p {
 
 .workflow-steps {
     display: flex;
-    flex-wrap: wrap;
-    gap: 16px;
+    flex-wrap: nowrap;
+    gap: 10px;
     margin-top: 24px;
 }
 
 .workflow-step {
-    flex: 1 1 140px;
+    flex: 1 1 0;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -995,6 +988,64 @@ main p + p {
 }
 
 /* =========================================================
+   DOCUMENTATION CODE
+   ========================================================= */
+/* ===== TABELLE TECNICHE ===== */
+.style-table-scroll {
+    max-width: 950px;
+    margin: 14px auto 24px;
+    overflow-x: auto;
+}
+
+.tech-table {
+    width: 100%;
+    border-collapse: collapse;
+    border-top: 1px solid #3b5249;
+    border-bottom: 1px solid #3b5249;
+}
+
+.tech-table th,
+.tech-table td {
+    padding: 5px 9px;
+    border: 1px solid rgba(59, 82, 73, 0.4);
+    text-align: left;
+    font-size: 0.88rem;
+}
+
+.tech-table th {
+    color: #3b5249;
+    font-family: 'Cinzel', serif;
+    font-size: 0.72rem;
+    text-transform: uppercase;
+}
+
+.tech-table code,
+.tech-table .color-badge {
+    background: #dcebe2;
+    color: #2f4a3f;
+    border-radius: 2px;
+    padding: 0 5px;
+    font-size: 0.74rem;
+}
+
+.tech-table .color-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    white-space: nowrap;
+}
+
+.tech-table .color-badge code {
+    padding: 0;
+}
+
+.tech-table .color-swatch {
+    width: 9px;
+    height: 9px;
+    border: 1px solid #3b5249;
+}
+
+/* =========================================================
    MAP & LOCATIONS
    ========================================================= */
 .map-page {
@@ -1015,6 +1066,48 @@ main p + p {
 
 .leaflet-popup-content {
     font-family: 'Crimson Pro', Georgia, serif;
+}
+
+.leaflet-tile-pane {
+    filter: saturate(0.8) contrast(0.95) brightness(1.05);
+}
+
+#map::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 450;
+    pointer-events: none;
+    background-image:
+        radial-gradient(circle, rgba(123, 158, 168, 0.55) 1.6px, transparent 1.6px),
+        radial-gradient(circle, rgba(141, 182, 131, 0.5) 1.6px, transparent 1.6px),
+        radial-gradient(circle, rgba(217, 119, 87, 0.4) 1.4px, transparent 1.4px),
+        radial-gradient(circle, rgba(235, 205, 95, 0.55) 1.6px, transparent 1.6px);
+    background-size: 12px 12px;
+    background-position: 0 0, 6px 6px, 3px 9px, 9px 3px;
+    opacity: 0.5;
+}
+
+.leaflet-popup-content-wrapper {
+    background-color: #fffefb;
+    color: #2c2825;
+    border: 3px double #7b9ea8;
+    border-radius: 4px;
+}
+
+.leaflet-popup-tip {
+    background-color: #fffefb;
+}
+
+.leaflet-bar a {
+    background-color: #3b5249;
+    color: #f4ebd0;
+    border-bottom: 1px solid #7b9ea8;
+}
+
+.leaflet-bar a:hover {
+    background-color: #d97757;
+    color: #ffffff;
 }
 
 #filters {
@@ -1131,8 +1224,14 @@ main p + p {
     position: relative;
     width: calc(100% - 95px);
     margin: 0 0 0 95px;
-    padding: 6px 15px 6px 18px;
-    border-left: 2px solid #7b9ea8;
+    padding: 18px 22px;
+    background: linear-gradient(
+        to bottom,
+        rgba(252, 250, 242, 0) 0%,
+        rgba(252, 250, 242, 0.72) 25%,
+        rgba(252, 250, 242, 0.72) 75%,
+        rgba(252, 250, 242, 0) 100%
+    );
 }
 
 .route-main-info {
@@ -1143,8 +1242,11 @@ main p + p {
 }
 
 .route-directions {
+    margin: 0;
+    max-width: none;
     color: #2c2825;
-    font-size: 0.85rem;
+    font-size: 0.95rem;
+    line-height: 1.5;
     text-align: left;
 }
 
