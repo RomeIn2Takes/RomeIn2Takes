@@ -510,15 +510,6 @@ header {
     40%, 100% { filter: brightness(1); }
 }
 
-/* ---------- Mobile ---------- */
-@media screen and (max-width: 800px) {
-    .title-container {
-        --bulbs-x: 10;
-        --bulbs-y: 4;
-    }
-}
-
-/* ---------- Meno movimento ---------- */
 @media (prefers-reduced-motion: reduce) {
     .home-introduction::before,
     .title-container::before,
@@ -1437,55 +1428,6 @@ footer p a { text-decoration: underline; text-underline-offset: 3px; }
 .footer-box:hover i { color: var(--background); }
 .footer-copyright { padding-top: 15px; border-top: 1px solid rgba(255,255,255,0.3); }
 
-/* 20 — RESPONSIVE (all page overrides in one place) */
-@media screen and (max-width: 800px) {
-    header { padding: 12px 20px; flex-direction: column; gap: 10px; }
-    .link-head { justify-content: center; flex-wrap: wrap; text-align: center; }
-    .link-head > a, .dropdown > a { display: inline-block; margin: 5px 8px; font-size: 0.9rem; }
-    .dropdown-menu { top: 100%; left: 50%; min-width: 210px; transform: translateX(-50%); }
-    .bar-style { top: 90px; }
-    .bar-item { min-width: 100px; }
-    .bar-item a { font-size: 1rem; }
-    main { padding: 20px; }
-    .home-introduction { margin: 35px auto 50px; }
-    .narratives { margin: 50px auto; }
-    .narrativa-container { flex-direction: column; gap: 30px; }
-    .card-body h3 { min-height: auto; font-size: 2rem; }
-    .area-immagini { height: auto; flex-direction: column; padding: 36px 18px; }
-    .film-panel-left, .description-container-right { width: 100%; }
-    .film-panel-left img { width: 100%; }
-    .frecce_scena { width: 100%; flex-direction: row; }
-    .frecce_scena span { writing-mode: horizontal-tb; }
-    .story-content, .metadata-content, .qr-content { height: auto; min-height: 400px; }
-    .story-content, .metadata-content, .qr-content { padding: 18px; }
-.difficulty-buttons button { padding: 7px 4px; }
-    .showview-buttons { justify-content: center; flex-wrap: wrap; }
-    .metadata-tasti button { width: 100%; }
-    .poster { flex: 1 1 100%; }
-    .bottoni-pagine { margin-top: 35px; gap: 15px; }
-    .bottone { font-size: 0.9rem; }
-    footer { padding: 25px 20px; }
-
-    /* Map */
-    #map { height: 430px; }
-    #filters { flex-wrap: wrap; }
-    .locations-section { margin-top: 45px; }
-    #locations-list::before { left: 24px; }
-    .location-card { gap: 18px; }
-    .location-number { flex-basis: 50px; width: 50px; height: 50px; font-size: 1.4rem; }
-    .location-info h3 { font-size: 1.5rem; }
-    .route-connection { width: calc(100% - 68px); margin-left: 68px; }
-    .map-page:has(#show-all.active) #locations-list { grid-template-columns: minmax(0, 1fr); }
-.map-page:has(#show-all.active) .location-card:last-child:nth-child(odd) { width: auto; }
-
-    /* Disclaimer: vertical layout ONLY on small screens */
-    .disclaimer-page .disclaimer-item,
-    .disclaimer-page .disclaimer-item:nth-child(even) {
-        flex-direction: column; align-items: flex-start; gap: 15px;
-    }
-    .disclaimer-page .disclaimer-number { font-size: 2.5rem; }
-}
-
 
 /* =========================================================
    VISUAL STYLES — MINIMAL ACCORDION
@@ -1640,28 +1582,43 @@ footer p a { text-decoration: underline; text-underline-offset: 3px; }
     font-size: 0.65rem;
 }
 
+.style-figure {
+    max-width: 620px;
+    margin: 16px auto 24px;
+}
 
-/* Responsive */
+.style-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    max-width: 760px;
+    margin: 16px auto 24px;
+}
 
-@media (max-width: 600px) {
+.style-gallery figure {
+    margin: 0;
+}
 
-    .style-item summary {
-        gap: 0.8rem;
-    }
+.style-figure img,
+.style-gallery img {
+    display: block;
+    width: 100%;
+    border: 3px solid #221c18;
+    box-shadow: inset 0 0 0 1px #a8864a;
+}
 
-    .style-year {
-        min-width: 60px;
-        font-size: 1rem;
-    }
+.style-gallery img {
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    object-position: top;
+}
 
-    .style-name {
-        font-size: 0.95rem;
-    }
-
-    .style-content {
-        padding-bottom: 1.2rem;
-    }
-
+.style-figure figcaption,
+.style-gallery figcaption {
+    margin-top: 8px;
+    font-size: 0.85rem;
+    color: var(--cream);
+    text-align: center;
 }
 
 /* =========================================================
@@ -1674,19 +1631,15 @@ footer p a { text-decoration: underline; text-underline-offset: 3px; }
    GENERAL STRUCTURE
    ========================================================= */
 
-.about-page {
-    width: 90%;
-    max-width: 1100px;
-    margin: 0 auto;
-    padding: 3rem 0 5rem;
-}
-
 .about-page section {
-    margin-bottom: 3.5rem;
+    width: 100%;
+    max-width: var(--content-width);
+    margin: 0 auto 3.5rem;
 }
 
-.about-page section:last-child {
+.about-page section:last-of-type {
     margin-bottom: 0;
+    border-bottom: none;
 }
 
 
@@ -1827,12 +1780,6 @@ footer p a { text-decoration: underline; text-underline-offset: 3px; }
     letter-spacing: 1.5px;
 }
 .pinterest-board-link:hover { background: var(--cream); color: var(--background); opacity: 1; }
-
-@media (max-width: 600px) {
-    .visual-styles .style-table th,
-    .visual-styles .style-table td { padding: 10px 8px; }
-    .visual-styles .style-table .bottone { white-space: normal; }
-}
 
 
 /* =========================================================
@@ -2416,46 +2363,353 @@ footer p a { text-decoration: underline; text-underline-offset: 3px; }
    RESPONSIVE
    ========================================================= */
 
-@media (max-width: 900px) {
+@media screen and (max-width: 800px) {
 
-    .team-container {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+    header {
+        position: sticky;
+        top: 0;
+        height: 62px;
+        padding: 10px 16px;
+        flex-direction: column;
+        justify-content: center;
+        gap: 8px;
     }
 
-    .team-card:last-child {
-        grid-column: 1 / -1;
+    .link-head {
+        justify-content: center;
+        flex-wrap: nowrap;
+        text-align: center;
+        line-height: 1;
     }
 
-}
+    .link-head > a,
+    .dropdown > a {
+        display: inline-block;
+        margin: 0 8px;
+        font-size: 0.8rem;
+        line-height: 1;
+    }
 
+    .dropdown-menu {
+        top: 100%;
+        left: 50%;
+        min-width: 200px;
+        transform: translateX(-50%);
+    }
 
-@media (max-width: 600px) {
+    .bar-style {
+        position: sticky;
+        top: 62px;
+        padding: 0 4px;
+        justify-content: center;
+    }
 
-    .about-page {
-        width: 90%;
-        padding: 2rem 0 3rem;
+    .bar-item {
+        flex: 1 1 0;
+        min-width: 0;
+        max-width: 72px;
+        height: 30px;
+    }
+
+    .bar-item:not(:last-child)::after {
+        top: 12px;
+    }
+
+    .bar-item a {
+        font-size: 0.95rem;
+    }
+
+    main {
+        padding: 20px;
+    }
+
+    main p {
+        font-size: 0.94rem;
+        line-height: 1.65;
+    }
+
+    main h1,
+    .introduction > h2,
+    .disclaimer-page .page-title {
+        font-size: 2.5rem;
+        margin: 25px auto 20px;
+    }
+
+    main h2 {
+        font-size: 1.8rem;
+        margin: 30px auto 18px;
+    }
+
+    .home-introduction {
+        margin: 30px auto 45px;
+    }
+
+    .home-introduction::before {
+        font-size: 1.6rem;
+    }
+
+    .title-container {
+        --bulbs-x: 10;
+        --bulbs-y: 4;
+    }
+
+    .title-container h1 {
+        font-size: 3.2rem;
+    }
+
+    .narratives {
+        margin: 45px auto;
+    }
+
+    .narrativa-container {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .card-body h3 {
+        min-height: auto;
+        font-size: 1.9rem;
+    }
+
+    .card-description {
+        font-size: 0.9rem;
+    }
+
+    .introduction > h3 {
+        font-size: 1.2rem;
+    }
+
+    .area-immagini {
+        height: auto;
+        flex-direction: column;
+        padding: 36px 18px;
+    }
+
+    .film-panel-left,
+    .description-container-right {
+        width: 100%;
+    }
+
+    .film-panel-left > div {
+        width: 75%;
+        max-width: 340px;
+        margin: 0 auto;
+    }
+
+    .film-panel-left img {
+        width: 100%;
+    }
+
+    .frecce_scena {
+        width: 100%;
+        flex-direction: row;
+    }
+
+    .frecce_scena span {
+        writing-mode: horizontal-tb;
+    }
+
+    .story-content,
+    .metadata-content,
+    .qr-content {
+        height: auto;
+        min-height: 400px;
+        padding: 18px;
+    }
+
+    .difficulty-buttons button {
+        padding: 7px 4px;
+    }
+
+    .showview-buttons {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .metadata-tasti button {
+        width: 100%;
+    }
+
+    .poster-grid {
+        gap: 20px;
+    }
+
+    .poster {
+        flex: 0 1 calc(50% - 10px);
+        min-width: 0;
+    }
+
+    .poster-back {
+        padding: 8%;
+    }
+
+    .poster-back h3 {
+        font-size: 1.35rem;
+    }
+
+    .poster-back .film-year {
+        font-size: 1.05rem;
+    }
+
+    .poster-back p {
+        font-size: 0.8rem;
+    }
+
+    .bottoni-pagine {
+        margin-top: 35px;
+        gap: 15px;
+    }
+
+    .bottone {
+        font-size: 0.9rem;
+    }
+
+    footer {
+        padding: 25px 20px;
+    }
+
+    #map {
+        height: 420px;
+    }
+
+    #filters {
+        flex-wrap: wrap;
+    }
+
+    .locations-section {
+        margin-top: 45px;
+    }
+
+    #locations-list::before {
+        left: 18px;
+    }
+
+    .location-card {
+        gap: 18px;
+    }
+
+    .location-number {
+        flex-basis: 50px;
+        width: 50px;
+        height: 50px;
+        font-size: 1.4rem;
+    }
+
+    .location-info h3 {
+        font-size: 1.4rem;
+    }
+
+    .route-connection {
+        width: calc(100% - 68px);
+        margin-left: 68px;
+    }
+
+    .map-page:has(#show-all.active) #locations-list {
+        grid-template-columns: 1fr;
+    }
+
+    .map-page:has(#show-all.active) .location-card:last-child:nth-child(odd) {
+        width: auto;
+    }
+
+    .disclaimer-page .disclaimer-item,
+    .disclaimer-page .disclaimer-item:nth-child(even) {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+        padding: 30px 0;
+    }
+
+    .disclaimer-page .disclaimer-number {
+        font-size: 2.5rem;
     }
 
     .about-page section {
-        margin-bottom: 2.5rem;
+        margin-bottom: 2.8rem;
     }
 
     .team-container {
         grid-template-columns: 1fr;
-        gap: 1rem;
+        gap: 24px;
     }
 
     .team-card {
-        min-height: 150px;
-        padding: 1.2rem;
-    }
-
-    .team-card:last-child {
-        grid-column: auto;
+        min-height: 170px;
+        padding: 1.4rem;
     }
 
     .team-card h3 {
-        font-size: 1.2rem;
+        font-size: 1.3rem;
     }
 
+    .team-tasks li {
+        font-size: 0.82rem;
+    }
+
+    .workflow-steps {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 12px;
+    }
+
+    .prototype-row {
+        flex-direction: column;
+        gap: 24px;
+    }
+
+    .development-grid,
+    .style-gallery {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media screen and (max-width: 500px) {
+
+    .link-head > a,
+    .dropdown > a {
+        margin: 0 5px;
+        font-size: 0.68rem;
+    }
+
+    main p {
+        font-size: 0.88rem;
+        line-height: 1.55;
+    }
+
+    main h1,
+    .introduction > h2,
+    .disclaimer-page .page-title {
+        font-size: 2rem;
+    }
+
+    main h2 {
+        font-size: 1.45rem;
+    }
+
+    .title-container h1 {
+        font-size: 2.2rem;
+    }
+
+    .film-panel-left > div {
+        width: 85%;
+        max-width: 260px;
+    }
+
+    .poster-grid {
+        justify-content: center;
+    }
+
+    .poster {
+        flex: 0 1 76%;
+        max-width: 250px;
+        margin: 0 auto;
+    }
+
+    .film-selection {
+        grid-template-columns: 1fr;
+    }
+
+    .film-selection span:nth-child(odd) {
+        border-right: none;
+    }
 }
