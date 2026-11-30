@@ -133,6 +133,8 @@ header {
 }
 .link-head { display: flex; align-items: center; }
 .link-head > a, .dropdown > a {
+    display: block;
+    line-height: 1;
     margin-right: 20px;
     color: var(--white);
     font-family: var(--font-nav);

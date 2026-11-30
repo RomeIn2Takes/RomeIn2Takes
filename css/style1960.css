@@ -105,6 +105,8 @@ header {
 
 .link-head > a,
 .dropdown > a {
+    display: block;
+    line-height: 1;
     margin-right: 24px;
 
     color: #fff7e7;
