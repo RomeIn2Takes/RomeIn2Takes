@@ -93,7 +93,7 @@ document.addEventListener('click', function (e) {
     const clickedButton =
         e.target.closest('[onclick]');
 
-    if (!clickedButton) return;
+    if (!clickedButton || clickedButton.closest('.metadata-tasti')) return;
 
 
     const container =

@@ -845,12 +845,12 @@ header {
 }
 
 #filters button.active {
-    background-color: #ff188c;
-    color: #00f3ff;
-    border-top: 2px solid #800040;
-    border-left: 2px solid #800040;
-    border-right: 2px solid #ff71b8;
-    border-bottom: 2px solid #ff71b8;
+    background-color: #998fa7;
+    color: #1d0243;
+    border-top: 2px solid #46365d;
+    border-left: 2px solid #46365d;
+    border-right: 2px solid white;
+    border-bottom: 2px solid white;
 }
 
 /* Sezione elenco tappe */
@@ -1301,7 +1301,8 @@ header {
     flex-direction: column;
 
     background-color: #c2b8cf;
-    color: black;
+    color: #ffe600;
+    font-family: 'VT323', monospace;
     border-top: 3px solid #46365d;
     border-left: 3px solid #46365d;
     border-right: 3px solid #c2b8cf;
@@ -1310,16 +1311,50 @@ header {
     overflow-y: auto;
 }
 
+/* Titolo della scheda (story, metadata, qr) */
 .story-content h3,
 .metadata-content h3,
 .qr-content h3 {
-    font-family: 'VT323', monospace;
+    margin: 10px 0 6px;
+    font-family: 'Press Start 2P', cursive;
+    font-size: 0.9rem;
+    line-height: 1.4;
+    color: #ffe600;
+    text-shadow:
+        2px 2px 0px #ff007f,
+        3px 3px 0px #000000;
+    text-align: left;
+    text-transform: uppercase;
 }
 
-.story-content>p.movie-description {
-    margin-bottom: 20px;
-    font-size: 1rem;
-    line-height: 1.5rem;
+/* testo */
+.story-content p,
+.metadata-content p,
+.metadata-content li,
+.qr-description {
+    font-family: 'VT323', monospace;
+    font-size: 1.1rem;
+    line-height: 1.4;
+    color: #1d0243;
+}
+
+.story-content strong,
+.metadata-content strong {
+    color: #ff007f;
+}
+
+/* Sottotitolo (Titolo del film e ambiente) */
+.story-content .movie-title,
+.story-content > p.movie-description:not(:empty) {
+    margin: 0 0 10px;
+    padding-bottom: 6px;
+    border-bottom: 1.5px dashed #ff007f;
+    font-size: 1.3rem;
+    color: #ff007f;
+}
+
+.story-content > p.movie-description:empty {
+    display: none;
 }
 
 /* DIFFICULTY BUTTONS */
@@ -1403,14 +1438,10 @@ header {
 
     font-family: 'VT323', monospace;
     font-size: 1rem;
-
-    transition:
-        background-color 0.2s ease,
-        color 0.2s ease;
 }
 
 .tellme-buttons button:hover, .metadata-tasti button:hover,
-.tellme-buttons button.active, .metadata-tasti button.active {
+.tellme-buttons button.active {
     color: #00f3ff;
     background-color: #998fa7;
     border-top: 2px solid #46365d;
@@ -1420,7 +1451,7 @@ header {
     opacity: 1;
 }
 
-.tellme-buttons button:active, .metadata-tasti button:active {
+.tellme-buttons button:active {
     border-top: 2px solid #46365d;
     border-left: 2px solid #46365d;
     border-right: 2px solid white;
@@ -1429,7 +1460,6 @@ header {
 
 
 /* metadata*/
-
 .introduzione-meta {
     margin-bottom: 15px;
     line-height: 1.6;
@@ -1450,35 +1480,9 @@ header {
     margin-bottom: 12px;
 }
 
-
-/* =========================================================
-   META PUNTI (????? non ho capito cosa sia)
-   ========================================================= */
-
-.meta-punti {
-    color: #3b9454;
-
-    font-size: 1.2rem;
-
-    text-decoration: none;
-
-    transition: all 0.2s ease;
-}
-
-.meta-punti:hover {
-    color: #82af7a;
-
-    border-bottom: 2px solid #62216d;
-
-    text-decoration: underline;
-}
-
-
 /* METADATA finestra informazioni aggiuntive */
-
 .modal-overlay {
     position: fixed;
-
     top: 0;
     left: 0;
 
@@ -1488,73 +1492,56 @@ header {
     display: flex;
     align-items: center;
     justify-content: center;
-
-    background-color: rgba(0, 0, 0, 0.6);
-
     z-index: 9999;
-
     cursor: pointer;
 }
 
 .modal-box {
     position: relative;
-
     width: 450px;
     max-width: 90%;
-
     box-sizing: border-box;
-
-    padding: 30px;
+    padding: 26px 28px;
 
     background-color: #c2b8cf;
     color: #1d0243;
+    font-family: 'VT323', monospace;
 
-    border: 2px solid #46365d;
-    border-radius: 0px;
+    border: 2px solid black;
+    box-shadow: 0 0 15px #00f3ff;
 
-    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
-
-    text-align: justify;
-
+    text-align: left;
     cursor: default;
 }
 
 .modal-box h3 {
-    margin-top: 0;
-
-    padding-bottom: 8px;
-
-    color: #ff007f;
-
-    border-bottom: 1px solid #ff007f;
-
-    font-size: 1.2rem;
+    margin: 0 0 12px;
+    padding-bottom: 10px;
+    font-family: 'Press Start 2P', cursive;
+    font-size: 0.9rem;
+    line-height: 1.4;
+    color: #ffe600;
+    text-shadow:
+        2px 2px 0px #ff007f,
+        3px 3px 0px #000000;
+    border-bottom: 2px dashed #ffe600;
 }
 
 .modal-box ul {
-    margin: 15px 0 0;
+    margin: 12px 0 0;
     padding: 0;
-
     list-style: none;
-
-    font-size: 0.9rem;
-    line-height: 1.8;
-}
-
-.story-content h3,
-.story-content p,
-.story-content strong,
-.metadata-content h3,
-.metadata-content li,
-.metadata-content strong,
-.metadata-content p {
-    color: #1d0243;
-}
-
-.story-content p,
-.metadata-content p {
-    font-size: 0.9rem;
+    font-family: 'VT323', monospace;
+    font-size: 1.15rem;
     line-height: 1.4;
+}
+
+.modal-box li {
+    margin-bottom: 8px;
+}
+
+.modal-box strong {
+    color: #ff007f;
 }
 
 .qr-content {
@@ -1564,18 +1551,8 @@ header {
     overflow-y: auto;
 }
 
-.qr-content h3 {
-    margin-top: 0;
-    color: #1d0243;
-    font-size: 1.17em;
-    text-align: left;
-}
-
 .qr-description {
     margin-bottom: 30px;
-    color: #1d0243;
-    font-size: 0.9rem;
-    line-height: 1.4;
 }
 
 .qr-image {

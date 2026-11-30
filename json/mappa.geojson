@@ -82,31 +82,6 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    12.473737346685144,
-                    41.8992246355397
-                ]
-            },
-            "properties": {
-                "id": "piazza-navona",
-                "name": "Piazza Navona",
-                "films": [
-                    "The Great Beauty"
-                ],
-                "narratives": [
-                    "historical"
-                ],
-                "historicalOrder": 3,
-                "womenOrder": null,
-                "description": "One of Rome’s monumental spaces featured in the visual journey of The Great Beauty.",
-                "historicalLink": "tourStorico.html#piazza-navona",
-                "womenLink": null
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
                     12.478169040556464,
                     41.88753776584853
                 ]
@@ -120,7 +95,7 @@
                 "narratives": [
                     "historical"
                 ],
-                "historicalOrder": 4,
+                "historicalOrder": 3,
                 "womenOrder": null,
                 "description": "A historic corner of Trastevere connected to the Rome explored through There’s Still Tomorrow.",
                 "historicalLink": "tourStorico.html#santa-maria-in-cappella",
@@ -146,36 +121,11 @@
                     "historical",
                     "women"
                 ],
-                "historicalOrder": 5,
+                "historicalOrder": 4,
                 "womenOrder": 4,
                 "description": "The heart of Testaccio, representing the neighbourhood and communal life surrounding Delia.",
-                "historicalLink": "tourStorico.html#piazza-testaccio",
+                "historicalLink": "tourStorico.html#lungotevere-testaccio",
                 "womenLink": "narrativa_femminista.html#piazza-testaccio"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    12.4768353963776,
-                    41.85896873224367
-                ]
-            },
-            "properties": {
-                "id": "basilica-san-paolo",
-                "name": "Basilica of Saint Paul Outside the Walls",
-                "films": [
-                    "Bellissima"
-                ],
-                "narratives": [
-                    "historical"
-                ],
-                "historicalOrder": 6,
-                "womenOrder": null,
-                "description": "The monumental basilica that appears during Maddalena and Maria’s journey in Bellissima.",
-                "historicalLink": "tourStorico.html#basilica-san-paolo",
-                "womenLink": null
             }
         },
         {
@@ -196,7 +146,7 @@
                 "narratives": [
                     "historical"
                 ],
-                "historicalOrder": 7,
+                "historicalOrder": 6,
                 "womenOrder": null,
                 "description": "A symbolic viewpoint over Rome, evoking the spectacular city portrayed in The Great Beauty.",
                 "historicalLink": "tourStorico.html#knights-of-malta-keyhole",
@@ -219,13 +169,12 @@
                     "The Great Beauty"
                 ],
                 "narratives": [
-                    "historical",
                     "women"
                 ],
-                "historicalOrder": 8,
+                "historicalOrder": null,
                 "womenOrder": 8,
                 "description": "The monumental fountain that provides the setting for the memorable opening of The Great Beauty.",
-                "historicalLink": "tourStorico.html#fontana-acqua-paola",
+                "historicalLink": null,
                 "womenLink": "narrativa_femminista.html#fontana-acqua-paola"
             }
         },
@@ -315,17 +264,18 @@
             },
             "properties": {
                 "id": "porta-portese",
-                "name": "Porta Portese",
+                "name": "Porta Portese Market",
                 "films": [
                     "Mamma Roma"
                 ],
                 "narratives": [
+                    "historical",
                     "women"
                 ],
-                "historicalOrder": null,
+                "historicalOrder": 5,
                 "womenOrder": 6,
                 "description": "A popular Roman setting connected to Mamma Roma and her struggle for a different life.",
-                "historicalLink": null,
+                "historicalLink": "tourStorico.html#porta-portese",
                 "womenLink": "narrativa_femminista.html#porta-portese"
             }
         },
