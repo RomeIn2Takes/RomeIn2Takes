@@ -616,7 +616,13 @@ function initMapPage() {
             women: "#b8862f",
             weight: 7,
             dashArray: "0.1 13"
-        }
+        }, 
+        "css/style1650.css": {
+            historical: "#641305",
+            women: "#2b1d0c",
+            weight: 5
+        },
+
     };
 
     function getMarkerIcon(location) {

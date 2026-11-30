@@ -1632,7 +1632,7 @@ main p {
 }
 
 /* ======================================= 
-                 MAP PAGE
+    MAP PAGE
  ========================================== */
 .map-page {
     width: 100%;
@@ -1664,10 +1664,23 @@ main p {
     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.6);
 }
 
+.leaflet-tile-pane {
+    filter: sepia(0.85) saturate(1.2) contrast(0.95) brightness(0.98);
+}
 .leaflet-popup-content {
     font-family: 'EB Garamond', serif;
 }
 
+.leaflet-popup-content-wrapper {
+    background-color: #fffdf7;
+    color: #641305;
+    border: 3px solid #8b6b33;
+    border-radius: 4px;
+}
+
+.leaflet-popup-tip {
+    background-color: #fffdf7;
+}
 #filters {
     width: 100%;
     max-width: 950px;
