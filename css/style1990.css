@@ -2591,8 +2591,20 @@ footer p a:hover {
     .project-introduction h2,
     .narratives h2,
     .map-introduction h2,
-    .films-introduction h2 {
+    .films-introduction h2,
+    .about-page h2,
+    .workflow h2,
+    .documentation-section h2 {
         font-size: 1.15rem;
+    }
+
+    .map-page h1,
+    .introduction h2,
+    .about-introduction h1,
+    .documentation-intro h1,
+    .disclaimer-page .page-title {
+        font-size: 1.5rem;
+        margin: 25px auto;
     }
 
     .home-introduction {
@@ -2650,8 +2662,14 @@ footer p a:hover {
         width: 100%;
     }
 
+    .film-panel-left > div {
+        width: 75%;
+        max-width: 340px;
+        margin: 0 auto;
+    }
+
     .film-panel-left img {
-        width: 100%;
+        width: 85%;
     }
 
     .frecce_scena {
@@ -2742,6 +2760,38 @@ footer p a:hover {
     #map {
         height: 420px;
     }
+
+    .team-container {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .team-card h3 {
+        font-size: 0.8rem;
+    }
+
+    .team-tasks {
+        font-size: 1.15rem;
+    }
+
+    .workflow-steps {
+        grid-template-columns: repeat(4, 1fr);
+        row-gap: 20px;
+    }
+
+    .workflow-step:nth-child(4)::before {
+        display: none;
+    }
+
+    .prototype-row {
+        flex-direction: column;
+        gap: 24px;
+    }
+
+    .development-grid,
+    .style-gallery {
+        grid-template-columns: 1fr;
+    }
 }
 
 @media screen and (max-width: 500px) {
@@ -2756,16 +2806,32 @@ footer p a:hover {
         font-size: 1.15rem;
     }
 
+    .map-page h1,
+    .introduction h2,
+    .about-introduction h1,
+    .documentation-intro h1,
+    .disclaimer-page .page-title {
+        font-size: 1.2rem;
+    }
+
     main h2,
     .project-introduction h2,
     .narratives h2,
     .map-introduction h2,
-    .films-introduction h2 {
+    .films-introduction h2,
+    .about-page h2,
+    .workflow h2,
+    .documentation-section h2 {
         font-size: 0.95rem;
     }
 
     .title-container h1 {
         font-size: 1.9rem;
+    }
+
+    .film-panel-left > div {
+        width: 85%;
+        max-width: 260px;
     }
 
     .poster-grid {
@@ -2776,5 +2842,13 @@ footer p a:hover {
         flex: 0 1 76%;
         max-width: 250px;
         margin: 0 auto;
+    }
+
+    .film-selection {
+        grid-template-columns: 1fr;
+    }
+
+    .film-selection span:nth-child(odd) {
+        border-right: none;
     }
 }

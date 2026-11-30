@@ -2106,7 +2106,20 @@ footer a:hover {
         line-height: 1.45rem;
     }
 
-    main h2 {
+    .introduction h2,
+    .documentation-intro h1,
+    .page-title,
+    .map-page h1,
+    .about-introduction h1,
+    .disclaimer-page .page-title {
+        font-size: 2.4rem;
+        margin: 25px auto 20px auto;
+    }
+
+    main h2,
+    .about-page h2,
+    .workflow h2,
+    .documentation-section h2 {
         font-size: 1.4rem;
     }
 
@@ -2158,6 +2171,12 @@ footer a:hover {
     .film-panel-left,
     .description-container-right {
         width: 100%;
+    }
+
+    .film-panel-left > div {
+        width: 75%;
+        max-width: 340px;
+        margin: 0 auto;
     }
 
     .film-panel-left img {
@@ -2298,18 +2317,13 @@ footer a:hover {
         margin-left: 68px;
     }
 
-    .about-page {
-        width: 95%;
-        padding: 2rem 0 3.5rem;
-    }
-
     .about-page section {
         margin-bottom: 2.8rem;
     }
 
     .team-container {
         grid-template-columns: 1fr;
-        gap: 1.2rem;
+        gap: 24px;
     }
 
     .team-card {
@@ -2319,6 +2333,25 @@ footer a:hover {
 
     .team-card h3 {
         font-size: 1.2rem;
+    }
+
+    .team-tasks {
+        font-size: 0.9rem;
+    }
+
+    .workflow-steps {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 12px;
+    }
+
+    .prototype-row {
+        flex-direction: column;
+        gap: 24px;
+    }
+
+    .development-grid,
+    .style-gallery {
+        grid-template-columns: 1fr;
     }
 }
 
@@ -2341,7 +2374,19 @@ footer a:hover {
         line-height: 1.35rem;
     }
 
-    main h2 {
+    .introduction h2,
+    .documentation-intro h1,
+    .page-title,
+    .map-page h1,
+    .about-introduction h1,
+    .disclaimer-page .page-title {
+        font-size: 1.9rem;
+    }
+
+    main h2,
+    .about-page h2,
+    .workflow h2,
+    .documentation-section h2 {
         font-size: 1.25rem;
     }
 
@@ -2353,6 +2398,11 @@ footer a:hover {
         font-size: 1rem;
     }
 
+    .film-panel-left > div {
+        width: 85%;
+        max-width: 260px;
+    }
+
     .poster-grid {
         justify-content: center;
     }
@@ -2361,5 +2411,13 @@ footer a:hover {
         flex: 0 1 76%;
         max-width: 250px;
         margin: 0 auto;
+    }
+
+    .film-selection {
+        grid-template-columns: 1fr;
+    }
+
+    .film-selection span:nth-child(odd) {
+        border-right: none;
     }
 }
