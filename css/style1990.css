@@ -2796,10 +2796,33 @@ footer p a:hover {
 
 @media screen and (max-width: 500px) {
 
+    header {
+        height: 52px;
+        padding: 8px 10px;
+        gap: 6px;
+    }
+
     .link-head > a,
     .dropdown > a {
         margin: 0 5px;
         font-size: 0.52rem;
+    }
+
+    .bar-style {
+        top: 52px;
+        padding: 0 2px;
+    }
+
+    .bar-item {
+        height: 26px;
+    }
+
+    .bar-item a {
+        font-size: 0.98rem;
+    }
+
+    main {
+        padding: 15px 14px;
     }
 
     main p {
@@ -2812,6 +2835,7 @@ footer p a:hover {
     .documentation-intro h1,
     .disclaimer-page .page-title {
         font-size: 1.2rem;
+        margin: 18px auto;
     }
 
     main h2,
@@ -2825,13 +2849,45 @@ footer p a:hover {
         font-size: 0.95rem;
     }
 
+    .home-introduction {
+        min-height: 290px;
+        margin: 20px auto 35px auto;
+    }
+
+    .title-container {
+        padding: 25px 8px;
+    }
+
+    .title-container::before {
+        width: 115px;
+        height: 115px;
+    }
+
     .title-container h1 {
         font-size: 1.9rem;
     }
 
+    .area-immagini {
+        padding: 14px;
+    }
+
     .film-panel-left > div {
         width: 85%;
-        max-width: 260px;
+        max-width: 250px;
+    }
+
+    .story-content,
+    .metadata-content,
+    .qr-content {
+        padding: 14px;
+        min-height: 340px;
+    }
+
+    .showview-buttons button,
+    .difficulty-buttons button,
+    .tellme-buttons button {
+        padding: 5px 8px;
+        font-size: 0.9rem;
     }
 
     .poster-grid {
@@ -2840,8 +2896,58 @@ footer p a:hover {
 
     .poster {
         flex: 0 1 76%;
-        max-width: 250px;
+        max-width: 240px;
         margin: 0 auto;
+    }
+
+    #map {
+        height: 320px;
+    }
+
+    #locations-list::before {
+        left: 20px;
+    }
+
+    .location-card {
+        gap: 12px;
+    }
+
+    .location-number {
+        flex-basis: 42px;
+        width: 42px;
+        height: 42px;
+        font-size: 0.8rem;
+    }
+
+    .location-info {
+        padding: 16px;
+    }
+
+    .location-info h3 {
+        font-size: 0.85rem;
+    }
+
+    .route-connection {
+        width: calc(100% - 54px);
+        margin-left: 54px;
+    }
+
+    .workflow-steps {
+        gap: 8px;
+    }
+
+    .workflow-step strong {
+        width: 40px;
+        height: 40px;
+        font-size: 0.75rem;
+    }
+
+    .workflow-step:not(:last-child)::before {
+        top: 19px;
+    }
+
+    .workflow-step p {
+        font-size: 1.05rem;
     }
 
     .film-selection {
@@ -2850,5 +2956,16 @@ footer p a:hover {
 
     .film-selection span:nth-child(odd) {
         border-right: none;
+    }
+
+    .bottoni-pagine .bottone {
+        font-size: 0.95rem;
+        padding: 8px 12px;
+    }
+
+    .footer-links {
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
     }
 }

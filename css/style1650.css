@@ -2533,10 +2533,33 @@ footer a:hover {
 
 @media screen and (max-width: 500px) {
 
+    header {
+        height: 58px;
+        padding: 8px 10px;
+        gap: 5px;
+    }
+
     .link-head > a,
     .dropdown > a {
         margin: 0 5px;
         font-size: 0.88rem;
+    }
+
+    .bar-style {
+        top: 58px;
+        padding: 6px 2px;
+    }
+
+    .bar-item {
+        height: 18px;
+    }
+
+    .bar-item a {
+        font-size: 0.88rem;
+    }
+
+    main {
+        padding: 15px 14px;
     }
 
     main p {
@@ -2548,6 +2571,12 @@ footer a:hover {
         font-size: 1.8rem;
     }
 
+    main h2::before,
+    .about-introduction h1::before {
+        width: 110px;
+        height: 65px;
+    }
+
     .map-page h1,
     .documentation-intro h1,
     .about-introduction h1,
@@ -2555,13 +2584,35 @@ footer a:hover {
         font-size: 2rem;
     }
 
+    .title-container {
+        padding: 25px 16px;
+    }
+
     .title-container h1 {
         font-size: 2.4rem;
     }
 
+    .area-immagini {
+        padding: 20px 14px;
+    }
+
     .film-panel-left > div {
         width: 85%;
-        max-width: 260px;
+        max-width: 250px;
+    }
+
+    .story-content,
+    .metadata-content,
+    .qr-content {
+        padding: 15px;
+        min-height: 340px;
+    }
+
+    .showview-buttons button,
+    .difficulty-buttons button,
+    .tellme-buttons button {
+        padding: 5px 8px;
+        font-size: 0.85rem;
     }
 
     .poster-grid {
@@ -2570,8 +2621,59 @@ footer a:hover {
 
     .poster {
         flex: 0 1 76%;
-        max-width: 250px;
+        max-width: 240px;
         margin: 0 auto;
+    }
+
+    #map {
+        height: 320px;
+    }
+
+    #locations-list::before {
+        left: 20px;
+    }
+
+    .location-card {
+        gap: 12px;
+    }
+
+    .location-number {
+        flex-basis: 42px;
+        width: 42px;
+        height: 42px;
+        font-size: 1.2rem;
+    }
+
+    .location-info {
+        padding: 16px;
+    }
+
+    .location-info h3 {
+        font-size: 1.5rem;
+    }
+
+    .route-connection {
+        width: calc(100% - 54px);
+        margin-left: 54px;
+    }
+
+    .workflow-steps {
+        gap: 8px;
+    }
+
+    .workflow-step {
+        padding: 10px 4px;
+        border-width: 2px;
+    }
+
+    .workflow-step strong {
+        width: 36px;
+        height: 36px;
+        font-size: 1.05rem;
+    }
+
+    .workflow-step p {
+        font-size: 0.78rem;
     }
 
     .film-selection {
@@ -2580,5 +2682,16 @@ footer a:hover {
 
     .film-selection span:nth-child(odd) {
         border-right: none;
+    }
+
+    .bottoni-pagine .bottone {
+        font-size: 0.9rem;
+        padding: 8px 12px;
+    }
+
+    .footer-links {
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
     }
 }

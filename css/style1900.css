@@ -3959,10 +3959,34 @@ pre.tree code { padding: 0; background: none; border: none; }
 
 @media screen and (max-width: 500px) {
 
+    header {
+        height: 56px;
+        padding: 8px 10px;
+        gap: 5px;
+    }
+
     .link-head > a,
     .dropdown > a {
         margin: 0 5px;
         font-size: 0.72rem;
+    }
+
+    .bar-style {
+        top: 56px;
+        padding: 0 2px;
+    }
+
+    .bar-item {
+        height: 26px;
+    }
+
+    .bar-item a {
+        font-size: 0.7rem;
+        letter-spacing: 0.5px;
+    }
+
+    main {
+        padding: 15px 14px;
     }
 
     main p {
@@ -3983,21 +4007,51 @@ pre.tree code { padding: 0; background: none; border: none; }
     }
 
     .title-container {
-        min-height: 290px;
+        min-height: 270px;
     }
 
     .title-container::before {
-        width: 240px;
-        height: 160px;
+        width: 220px;
+        height: 145px;
     }
 
     .title-container h1 {
         font-size: 3.1rem;
     }
 
+    .area-immagini {
+        padding: 20px 26px;
+    }
+
+    .area-immagini::before,
+    .area-immagini::after {
+        width: 14px;
+        left: 4px;
+    }
+
+    .area-immagini::after {
+        left: auto;
+        right: 4px;
+    }
+
     .film-panel-left > div {
         width: 85%;
-        max-width: 260px;
+        max-width: 250px;
+    }
+
+    .story-content,
+    .metadata-content,
+    .qr-content {
+        padding: 15px;
+        min-height: 340px;
+    }
+
+    .showview-buttons button,
+    .difficulty-buttons button,
+    .tellme-buttons button {
+        min-height: 36px;
+        padding: 6px 8px;
+        font-size: 0.78rem;
     }
 
     .poster-grid {
@@ -4006,8 +4060,67 @@ pre.tree code { padding: 0; background: none; border: none; }
 
     .poster {
         flex: 0 1 76%;
-        max-width: 250px;
+        max-width: 240px;
         margin: 0 auto;
+    }
+
+    #map {
+        height: 320px;
+    }
+
+    #locations-list::before {
+        width: 52px;
+        background-size:
+            6px 18px,
+            6px 18px,
+            24px 52px,
+            auto;
+    }
+
+    .location-card {
+        gap: 12px;
+    }
+
+    .location-number {
+        flex-basis: 52px;
+        width: 52px;
+        height: 46px;
+        font-size: 1.15rem;
+        background-size:
+            24px 2px,
+            24px 2px,
+            24px 100%;
+    }
+
+    .map-page:has(#show-historical.active, #show-women.active) .location-info {
+        padding: 16px;
+    }
+
+    .location-info h3 {
+        font-size: 1.25rem;
+    }
+
+    .route-connection {
+        width: calc(100% - 64px);
+        margin-left: 64px;
+    }
+
+    .workflow-steps {
+        gap: 6px;
+        padding: 20px 8px;
+    }
+
+    .workflow-step {
+        min-height: 92px;
+        padding: 8px 4px;
+    }
+
+    .workflow-step strong {
+        font-size: 1.25rem;
+    }
+
+    .workflow-step p {
+        font-size: 0.75rem;
     }
 
     .film-selection {
@@ -4016,5 +4129,17 @@ pre.tree code { padding: 0; background: none; border: none; }
 
     .film-selection span:nth-child(odd) {
         border-right: none;
+    }
+
+    .bottoni-pagine .bottone {
+        min-height: 38px;
+        font-size: 0.82rem;
+        padding: 8px 12px;
+    }
+
+    .footer-links {
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
     }
 }
