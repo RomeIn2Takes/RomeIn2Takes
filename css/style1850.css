@@ -123,21 +123,22 @@ header {
    BARRA STILI-DATE
    ========================================================= */
 .bar-style {
+    justify-content: center;
+    flex-wrap: wrap;
     position: sticky;
     top: 55px;
     z-index: 999;
     display: flex;
     width: 100%;
     box-sizing: border-box;
-    padding:10px;
+    padding:8px 16px;
     background-color: #4a3b32;
-    border-top: 1px solid rgba(255, 255, 255, 0.2);
-    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
 }
 
 .bar-item {
-    flex: 1;
-    height: 20px;
+    flex: 0 0 auto;
+    height: 18px;
+    padding: 0 18px;
     display: flex;
     justify-content: center;
     align-items: center;
