@@ -2217,6 +2217,135 @@ pre.tree {
     flex-shrink: 0;
 }
 
+/* fisarmonica stili */
+.style-exploration {
+    margin-top: 2.5rem;
+}
+
+.style-item {
+    border-top: 2px dashed rgba(0, 243, 255, 0.45);
+}
+
+.style-item summary {
+    display: flex; /* se no frecce di fianco a titolo */
+    align-items: center;
+    gap: 1.5rem;
+    padding: 1rem 0.4rem;
+}
+
+.style-year {
+    font-family: 'Press Start 2P', cursive;
+    font-size: 0.9rem;
+    color: #ffe600;
+    text-shadow: 2px 2px 0px #ff007f;
+}
+
+.style-name {
+    flex: 1;
+    font-family: 'Press Start 2P', cursive;
+    font-size: 0.7rem;
+    color: #00f3ff;
+}
+
+.style-item summary:hover .style-name {
+    color: #ff007f;
+}
+
+.style-item summary::after {
+    content: "";
+    width: 8px;
+    height: 8px;
+    border-right: 2px solid #ffe600;
+    border-bottom: 2px solid #ffe600;
+    transform: rotate(45deg);
+}
+
+.style-item[open] summary::after {
+    transform: rotate(225deg);
+}
+
+.style-content h4 {
+    font-family: 'Press Start 2P', cursive;
+    font-size: 0.6rem;
+    color: #00f3ff;
+    text-transform: uppercase;
+}
+
+.style-content h4::before {
+    content: "■";
+    margin-right: 10px;
+    color: #ff007f;
+}
+.style-content p {
+        font-size: 1.2rem;
+    }
+
+.style-figure {
+    max-width: 620px;
+    margin: 16px auto 24px;
+}
+
+.style-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    max-width: 760px;
+    margin: 16px auto 24px;
+}
+
+.style-gallery figure {
+    margin: 0;
+}
+
+.style-figure img,
+.style-gallery img {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    border: 2px solid #00f3ff;
+    box-shadow: 4px 4px 0px #ff007f;
+}
+
+.style-gallery img {
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    object-position: top;
+}
+
+.style-figure figcaption,
+.style-gallery figcaption {
+    margin-top: 8px;
+    font-family: 'VT323', monospace;
+    font-size: 1.15rem;
+    color: #ffe600;
+    text-align: center;
+}
+
+.style-palette {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 12px;
+    margin-bottom: 1rem;
+}
+
+.style-pinterest-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 10px;
+    padding: 6px 12px;
+    border: 1px solid #00f3ff;
+    color: #00f3ff;
+    font-family: 'VT323', monospace;
+    margin-bottom: 2em;
+}
+
+.style-pinterest-link:hover {
+    background-color: #00f3ff;
+    color: #1d0243;
+}
+
+/* pinterest board */
 .visual-references {
     margin-top: 2.5rem;
     padding-top: 2rem;
