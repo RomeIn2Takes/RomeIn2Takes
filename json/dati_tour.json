@@ -13,7 +13,7 @@
             "levels": {
               "normal": {
                 "text-less": "The tour begins at the height of the Fascist regime, where it all started: the building's residents, dressed in Fascist uniforms, return home marching.",
-                "text-standard": "It is May 6, 1938, the day of Hitler's arrival in Rome. The apartment building repopulates after a morning in which almost all of its inhabitants went out into the streets to applaud the Führer's procession.",
+                "text-standard": "It is May 6, 1938, the day of Hitler's arrival in Rome. The apartment building repopulates after a morning in which almost all of its inhabitants went out into the streets to applaud the procession.",
                 "text-more": "It is May 6, 1938, the day of Hitler's arrival in Rome and, despite the parade for this big event, Antonietta (the protagonist of the movie) decided to stay home to attend to household chores and met Gabriele, a omosexual anti-fascist who has chosen not to participate in the rally",
                 "text-didyouknow": "Did you know that the circular march around the pool visually symbolizes the restoration of the regime's order and conformity?"
               },
@@ -44,9 +44,7 @@
             "schema:name": "Palazzo Federici",
             "schema:address": "Viale XXI Aprile, 21-29 Roma",
             "schema:GeoCoordinates": "41°55′09.4″N 12°31′13.7″E",
-            "crm:P2_has_type": "Architecture",
-            "crm:P4_has_time_span": "1930s",
-            "schema:OpeningDate": "1937"
+            "crm:P2_has_type": "Architecture"
           },
           "project": {
             "dcterms:subject": "Rome in the 20th-century",
@@ -63,7 +61,7 @@
             "levels": {
               "normal": {
                 "text-less": "The tour continues with the dark years of the Nazi occupation: German soldiers marching in Piazza di Spagna show the harsh reality of that.",
-                "text-standard": "The square, usually animated with social gathering, is rendered desolate under the strict control imposed by the occupying forces.",
+                "text-standard": "The square, usually animated with social gathering, is rendered desolate under the strict control imposed by the occupying Hitler forces.",
                 "text-more": "We are between 1943 and 1944, during the months of the German occupation of Rome. Rossellini opens the film by showing a patrol of soldiers in the ghostly silence of a deserted Piazza di Spagna, which had been requisitioned by the Nazi command.",
                 "text-didyouknow": "Rossellini began shooting the film in January 1945, just a few months after the liberation of Rome, capturing the square while the wounds of war were still visible and real."
               },
@@ -94,9 +92,7 @@
             "schema:name": "Piazza di Spagna",
             "schema:address": "Piazza di Spagna, Roma",
             "schema:GeoCoordinates": "41°54'21.0\"N 12°28'55.0\"E",
-            "crm:P2_has_type": "Urban Space",
-            "crm:P4_has_time_span": "18th century",
-            "schema:OpeningDate": "1725"
+            "crm:P2_has_type": "Urban Space"
           },
           "project": {
             "dcterms:subject": "Rome in the 20th-century",
@@ -144,9 +140,7 @@
             "schema:name": "Palazzo Federici",
             "schema:address": "Viale XXI Aprile, 21-29 Roma",
             "schema:GeoCoordinates": "41°55′09.4″N 12°31′13.7″E",
-            "crm:P2_has_type": "Italian Rationalist Architecture",
-            "crm:P4_has_time_span": "1930s",
-            "schema:OpeningDate": "1937"
+            "crm:P2_has_type": "Italian Rationalist Architecture"
           },
           "project": {
             "dcterms:subject": "Rome in the 20th-century",
@@ -194,9 +188,7 @@
             "schema:name": "Chiesa di Santa Maria in Cappella",
             "schema:address": "Vicolo di S. Maria in Cappella, 6, Roma",
             "schema:GeoCoordinates": "41°53′14.4″N 12°28′41.3″E",
-            "crm:P2_has_type": "Architecture",
-            "crm:P4_has_time_span": "11th century",
-            "schema:OpeningDate": "1090"
+            "crm:P2_has_type": "Architecture"
           },
           "project": {
             "dcterms:subject": "Rome in the 20th-century",
@@ -244,9 +236,7 @@
             "schema:name": "Piazza Testaccio",
             "schema:address": "Piazza Testaccio, Roma",
             "schema:GeoCoordinates": "41°52'43.0\"N 12°28 me'36.0\"E",
-            "crm:P2_has_type": "Urban Space",
-            "crm:P4_has_time_span": "20th century",
-            "schema:OpeningDate": "1914"
+            "crm:P2_has_type": "Urban Space"
           },
           "project": {
             "dcterms:subject": "Rome in the 20th-century",
@@ -294,9 +284,7 @@
             "schema:name": "Porta Portese",
             "schema:address": "Piazza di Porta Portese, Roma",
             "schema:GeoCoordinates": "41°52'52.0\"N 12°28 me'22.0\"E",
-            "crm:P2_has_type": "Urban Space",
-            "crm:P4_has_time_span": "17th century",
-            "schema:OpeningDate": "1644"
+            "crm:P2_has_type": "Urban Space"
           },
           "project": {
             "dcterms:subject": "Rome in the 20th-century",
@@ -344,9 +332,7 @@
             "schema:name": "Villa del Priorato di Malta",
             "schema:address": "Piazza dei Cavalieri di Malta, 3, Roma",
             "schema:GeoCoordinates": "41°52'58.0\"N 12°28'43.0\"E",
-            "crm:P2_has_type": "Architecture",
-            "crm:P4_has_time_span": "18th century",
-            "schema:OpeningDate": "1765"
+            "crm:P2_has_type": "Architecture"
           },
           "project": {
             "dcterms:subject": "Rome in the 20th-century",
@@ -401,9 +387,7 @@
             "schema:name": "Palazzo Federici",
             "schema:address": "Viale XXI Aprile, 21-29 Roma",
             "schema:GeoCoordinates": "41°55′09.4″N 12°31′13.7″E",
-            "crm:P2_has_type": "Italian Rationalist Architecture",
-            "crm:P4_has_time_span": "1930s",
-            "schema:OpeningDate": "1937"
+            "crm:P2_has_type": "Italian Rationalist Architecture"
           },
           "project": {
             "dcterms:subject": "Female Encipation Trough Cinema",
@@ -452,9 +436,7 @@
             "schema:name": "Cinecittà Studios",
             "schema:address": "Via Tuscolana 1055, Roma",
             "schema:GeoCoordinates": "41°51′N 12°34′E",
-            "crm:P2_has_type": "Industrial Architecture",
-            "crm:P4_has_time_span": "1930s",
-            "schema:OpeningDate": "1937"
+            "crm:P2_has_type": "Industrial Architecture"
           },
           "project": {
             "dcterms:subject": "Female Encipation Trough Cinema",
@@ -503,9 +485,7 @@
             "schema:name": "Via Bodoni (Testaccio district)",
             "schema:address": "Via Bodoni 98, Roma",
             "schema:GeoCoordinates": "41.8780° N, 12.4750° E",
-            "crm:P2_has_type": "Popular Historic Quarter",
-            "crm:P4_has_time_span": "Early 20th Century (Testaccio expansion period)",
-            "schema:OpeningDate": "1903"
+            "crm:P2_has_type": "Popular Historic Quarter"
           },
           "project": {
             "dcterms:subject": "Female Encipation Trough Cinema",
@@ -554,9 +534,7 @@
             "schema:name": "Piazza Testaccio & Mercato di Testaccio",
             "schema:address": "Piazza Testaccio, Roma",
             "schema:GeoCoordinates": "41.8750° N, 12.4720° E",
-            "crm:P2_has_type": "Public Market & Community Hub Architecture",
-            "crm:P4_has_time_span": "20th/21st Century (Historic market relocated/revitalized)",
-            "schema:OpeningDate": "2012 (inauguration date of the new modern structure of the area)"
+            "crm:P2_has_type": "Public Market & Community Hub Architecture"
           },
           "project": {
             "dcterms:subject": "Female Encipation Trough Cinema",
@@ -605,9 +583,7 @@
             "schema:name": "Lungotevere Testaccio",
             "schema:address": "Lungotevere Testaccio, Roma",
             "schema:GeoCoordinates": "41.8790° N, 12.4680° E",
-            "crm:P2_has_type": "19th-Century Embankment Architecture",
-            "crm:P4_has_time_span": "Late 19th Century",
-            "schema:OpeningDate": "1888 (start of construction on the historic Tiber embankments)"
+            "crm:P2_has_type": "19th-Century Embankment Architecture"
           },
           "project": {
             "dcterms:subject": "Female Encipation Trough Cinema",
@@ -656,9 +632,7 @@
             "schema:name": "Porta Portese & Piazza dei Mercanti",
             "schema:address": "Viale XXI Aprile, 21-29 Roma",
             "schema:GeoCoordinates": "41°53′02.03″N 12°28′26.48″E",
-            "crm:P2_has_type": "Medieval Architecture",
-            "crm:P4_has_time_span": "Medieval and Modern Era",
-            "schema:OpeningDate": "1644 (Year the Porta Portese market was historically established under Pope Innocent X)"
+            "crm:P2_has_type": "Medieval Architecture"
           },
           "project": {
             "dcterms:subject": "Female Encipation Trough Cinema",
@@ -707,9 +681,7 @@
             "schema:name": "Bramante's Tempietto",
             "schema:address": "Piazza di San Pietro in Montorio, 2, Roma",
             "schema:GeoCoordinates": "41°53′19.5″N 12°27′59.1″E",
-            "crm:P2_has_type": "Renaissance Religious Architecture",
-            "crm:P4_has_time_span": "15th Century (Bramante's Tempietto)",
-            "schema:OpeningDate": "1502 (Completion of Bramante's Tempietto)"
+            "crm:P2_has_type": "Renaissance Religious Architecture"
           },
           "project": {
             "dcterms:subject": "Female Encipation Trough Cinema",
@@ -758,9 +730,7 @@
             "schema:name": "Fontanone del Gianicolo",
             "schema:address": "Via Garibaldi, Roma",
             "schema:GeoCoordinates": "41.8910° N, 12.4630° E",
-            "crm:P2_has_type": "Baroque Monumental Fountain Architecture",
-            "crm:P4_has_time_span": "17th Century (Baroque era)",
-            "schema:OpeningDate": "1612 (Inauguration of the monumental water display)"
+            "crm:P2_has_type": "Baroque Monumental Fountain Architecture"
           },
           "project": {
             "dcterms:subject": "Female Encipation Trough Cinema",

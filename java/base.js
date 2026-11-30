@@ -286,6 +286,10 @@ function initStoryPage() {
         });
     }
 
+    window.showStandard = function (buttonElement) {
+        showTextType(buttonElement, 'text-standard');
+    };
+
     window.showLess = function (buttonElement) {
         showTextType(buttonElement, 'text-less');
     };
@@ -307,6 +311,11 @@ function initStoryPage() {
                 p.style.display = (type === 'text-standard') ? 'block' : 'none';
             }
         });
+
+        const tellmeButtons = parentBox.querySelectorAll('.tellme-buttons button');
+        tellmeButtons.forEach(function (btn, index) {
+            btn.classList.toggle('active', index === 0);
+        });
     }
 
     function showLevel(buttonElement, targetLevel) {
@@ -324,6 +333,10 @@ function initStoryPage() {
     }
 
     window.showNormal = function (buttonElement) {
+        if (buttonElement && buttonElement.closest('.tellme-buttons')) {
+            showTextType(buttonElement, 'text-standard');
+            return;
+        }
         showLevel(buttonElement, 'normal');
     };
 
