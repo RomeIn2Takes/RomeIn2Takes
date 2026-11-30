@@ -1392,7 +1392,7 @@ main p {
 }
 
 /* =========================================================
-   VISUAL STYLES: FISARMONICA
+   TENDINA VISUAL STYLES --> caratteristiche visive degli stili
    ========================================================= */
 .style-exploration { margin-top: 2.5rem; }
 
@@ -1442,7 +1442,6 @@ main p {
     text-align: left;
 }
 
-/* immagini */
 .style-figure { max-width: 620px; margin: 16px auto 24px; }
 .style-figure.style-strip { max-width: none; }
 
@@ -1477,7 +1476,6 @@ main p {
     text-align: center;
 }
 
-/* palette */
 .style-palette { display: flex; flex-wrap: wrap; gap: 6px 10px; margin: 0 0 1rem; }
 
 .style-palette .color-badge {
@@ -1501,7 +1499,6 @@ main p {
 
 .style-palette code { font-size: 0.85rem; color: #3b2314; }
 
-/* pinterest */
 .style-pinterest-link {
     display: inline-flex;
     align-items: center;
@@ -1509,7 +1506,6 @@ main p {
     margin-top: 0.8rem;
 }
 
-/* ---------- ritocchi barocchi ---------- */
 .style-item summary:hover .style-name { color: #922c1e; }
 
 .style-year {
@@ -1540,7 +1536,6 @@ main p {
 .style-figure img,
 .style-gallery img {
     border: 5px solid #3b2314;
-    outline: 2px solid #d4af37;
     outline-offset: -8px;
     box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
 }

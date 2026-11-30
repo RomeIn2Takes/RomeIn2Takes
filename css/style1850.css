@@ -1055,9 +1055,150 @@ main p + p {
 }
 
 /* =========================================================
+   TENDINA VISUAL STYLES --> caratteristiche visive dello stile
+   ========================================================= */
+.style-exploration { margin-top: 2.5rem; }
+
+.style-item { border-bottom: 1px solid #7b9ea8; }
+.style-item:first-of-type { border-top: 1px solid #7b9ea8; }
+
+.style-item summary {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    padding: 1rem 0.2rem;
+    cursor: pointer;
+    list-style: none;
+    color: inherit;
+}
+
+.style-item summary::-webkit-details-marker { display: none; }
+.style-item summary::marker { content: ""; }
+
+.style-year {
+    min-width: 90px;
+    color: #50946f;
+    font-family: 'Cinzel', serif;
+    font-size: 1.4rem;
+    font-weight: 700;
+}
+
+.style-name {
+    flex: 1;
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-style: italic;
+    font-size: 1.5rem;
+}
+
+.style-item summary:hover .style-name { color: #d97757; }
+
+.style-item summary::after {
+    content: "";
+    width: 9px;
+    height: 9px;
+    margin-right: 0.5rem;
+    border-right: 2px solid #3b5249;
+    border-bottom: 2px solid #3b5249;
+    transform: rotate(45deg);
+    transition: transform 0.25s ease;
+}
+
+.style-item[open] summary::after { transform: rotate(225deg); }
+
+.style-content {
+    width: 100%;
+    padding: 0.3rem 0 1.5rem;
+}
+
+.style-content p {
+    max-width: none;
+    margin: 0 0 1rem;
+    font-size: 1.05rem;
+    line-height: 1.7;
+    text-align: left;
+}
+
+.style-content h4 {
+    margin: 1.8rem 0 0.6rem;
+    padding-bottom: 4px;
+    color: #3b5249;
+    font-family: 'Cinzel', serif;
+    font-size: 0.95rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    border-bottom: 1px dashed #d97757;
+}
+
+.style-content h4:first-child { margin-top: 0.6rem; }
+
+.style-content img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+.style-figure.style-strip { max-width: none; }
+
+.style-figure img,
+.style-gallery img {
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.12);
+}
+
+.style-figure figcaption,
+.style-gallery figcaption { font-style: italic; }
+
+.style-palette { display: flex; flex-wrap: wrap; gap: 6px 10px; margin: 0 0 1rem; }
+
+.style-palette .color-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 1px 8px 1px 5px;
+    background: #dcebe2;
+    border: 1px solid #b9d3c6;
+    border-radius: 2px;
+    white-space: nowrap;
+}
+
+.style-palette .color-swatch {
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    border: 1px solid #3b5249;
+}
+
+.style-palette code {
+    font-size: 0.85rem;
+    color: #2f4a3f;
+}
+
+.style-pinterest-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    margin-top: 0.8rem;
+}
+
+.style-content .style-pinterest-link {
+    padding: 9px 18px;
+    background: #3b5249;
+    border: 1px solid #7b9ea8;
+    border-radius: 2px;
+    color: #f4ebd0;
+    font-family: 'Cinzel', serif;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+    transition: background-color 0.2s ease;
+}
+
+.style-content .style-pinterest-link:hover { background: #d97757; color: #fff; }
+
+
+
+/* =========================================================
    DOCUMENTATION CODE
    ========================================================= */
-/* ===== TABELLE TECNICHE ===== */
 .style-table-scroll {
     max-width: 950px;
     margin: 14px auto 24px;
