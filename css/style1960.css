@@ -3920,10 +3920,34 @@ footer p a:hover {
 
 @media screen and (max-width: 500px) {
 
+    header {
+        height: 56px;
+        min-height: 56px;
+        padding: 8px 10px;
+        gap: 5px;
+    }
+
     .link-head > a,
     .dropdown > a {
         margin: 0 5px;
         font-size: 0.66rem;
+    }
+
+    .bar-style {
+        top: 56px;
+        padding: 0 2px;
+    }
+
+    .bar-item {
+        height: 26px;
+    }
+
+    .bar-item a {
+        font-size: 0.72rem;
+    }
+
+    main {
+        padding: 15px 14px;
     }
 
     main p {
@@ -3941,7 +3965,7 @@ footer p a:hover {
     }
 
     .title-container {
-        min-height: 290px;
+        min-height: 260px;
         padding: 40px 14px 55px;
         border-width: 6px;
     }
@@ -3951,9 +3975,32 @@ footer p a:hover {
         font-size: 2.3rem;
     }
 
+    .card-body h3 {
+        font-size: 2rem;
+    }
+
+    .area-immagini {
+        padding: 14px;
+        border-width: 5px;
+    }
+
     .film-panel-left > div {
         width: 85%;
-        max-width: 260px;
+        max-width: 250px;
+    }
+
+    .story-content,
+    .metadata-content,
+    .qr-content {
+        padding: 15px;
+        min-height: 340px;
+    }
+
+    .showview-buttons button,
+    .difficulty-buttons button,
+    .tellme-buttons button {
+        padding: 7px 6px;
+        font-size: 0.7rem;
     }
 
     .poster-grid {
@@ -3962,8 +4009,43 @@ footer p a:hover {
 
     .poster {
         flex: 0 1 76%;
-        max-width: 250px;
+        max-width: 240px;
         margin: 0 auto;
+    }
+
+    #map {
+        height: 320px;
+    }
+
+    #locations-list {
+        --stop-size: 42px;
+        --stop-gap: 12px;
+    }
+
+    #locations-list .location-number {
+        font-size: 1.05rem;
+    }
+
+    #locations-list .location-info {
+        padding: 16px;
+    }
+
+    #locations-list .location-info h3 {
+        font-size: 1.2rem;
+    }
+
+    .documentation-page .workflow-steps {
+        --workflow-gap: 8px;
+        --workflow-number-size: 40px;
+        row-gap: 16px;
+    }
+
+    .documentation-page .workflow-step strong {
+        font-size: 1.2rem;
+    }
+
+    .documentation-page .workflow-step p {
+        font-size: 0.78rem;
     }
 
     .film-selection {
@@ -3972,5 +4054,16 @@ footer p a:hover {
 
     .film-selection span:nth-child(odd) {
         border-right: none;
+    }
+
+    .bottoni-pagine .bottone {
+        font-size: 0.8rem;
+        padding: 9px 14px;
+    }
+
+    .footer-links {
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
     }
 }

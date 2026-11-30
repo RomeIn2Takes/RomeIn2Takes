@@ -2021,10 +2021,34 @@ footer p a {
 
 @media screen and (max-width: 500px) {
 
+    header {
+        height: 58px;
+        padding: 8px 10px;
+        gap: 5px;
+    }
+
     .link-head > a,
     .dropdown > a {
         margin: 0 5px;
         font-size: 0.72rem;
+    }
+
+    .bar-style {
+        top: 58px;
+        padding: 5px 2px;
+    }
+
+    .bar-item {
+        height: 18px;
+    }
+
+    .bar-item a {
+        font-size: 0.72rem;
+        letter-spacing: 0.5px;
+    }
+
+    main {
+        padding: 15px 14px;
     }
 
     main p,
@@ -2045,13 +2069,36 @@ footer p a {
         font-size: 2.2rem;
     }
 
+    .title-container {
+        padding: 25px 12px;
+    }
+
     .title-container h1 {
         font-size: 2.5rem;
     }
 
+    .area-immagini {
+        padding: 20px 14px;
+        border-radius: 24px;
+    }
+
     .film-panel-left > div {
         width: 85%;
-        max-width: 260px;
+        max-width: 250px;
+    }
+
+    .story-content,
+    .metadata-content,
+    .qr-content {
+        padding: 15px;
+        min-height: 340px;
+    }
+
+    .showview-buttons button,
+    .difficulty-buttons button,
+    .tellme-buttons button {
+        padding: 6px 8px;
+        font-size: 0.7rem;
     }
 
     .poster-grid {
@@ -2060,8 +2107,58 @@ footer p a {
 
     .poster {
         flex: 0 1 76%;
-        max-width: 250px;
+        max-width: 240px;
         margin: 0 auto;
+    }
+
+    #map {
+        height: 320px;
+    }
+
+    #locations-list::before {
+        left: 18px;
+    }
+
+    .location-card {
+        gap: 12px;
+    }
+
+    .location-number {
+        flex-basis: 42px;
+        width: 42px;
+        height: 42px;
+        font-size: 1.15rem;
+    }
+
+    .location-info {
+        padding: 16px;
+    }
+
+    .location-info h3 {
+        font-size: 1.2rem;
+    }
+
+    .route-connection {
+        width: calc(100% - 54px);
+        margin-left: 54px;
+    }
+
+    .workflow-steps {
+        gap: 8px;
+    }
+
+    .workflow-step {
+        padding: 10px 4px;
+    }
+
+    .workflow-step strong {
+        width: 34px;
+        height: 34px;
+        font-size: 0.85rem;
+    }
+
+    .workflow-step p {
+        font-size: 0.78rem;
     }
 
     .film-selection {
@@ -2070,5 +2167,16 @@ footer p a {
 
     .film-selection span:nth-child(odd) {
         border-right: none;
+    }
+
+    .bottoni-pagine .bottone {
+        font-size: 0.78rem;
+        padding: 8px 12px;
+    }
+
+    .footer-links {
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
     }
 }
