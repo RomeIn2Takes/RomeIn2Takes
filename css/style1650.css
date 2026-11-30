@@ -1398,6 +1398,179 @@ main p {
     opacity: 1;
 }
 
+/* =========================================================
+   VISUAL STYLES: FISARMONICA
+   ========================================================= */
+.style-exploration { margin-top: 2.5rem; }
+
+.style-item { border-bottom: 2px solid #4a2e18; }
+.style-item:first-of-type { border-top: 2px solid #4a2e18; }
+
+.style-item summary {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    padding: 1rem 0.2rem;
+    cursor: pointer;
+    list-style: none;
+    color: inherit;
+}
+
+.style-item summary::-webkit-details-marker { display: none; }
+.style-item summary::marker { content: ""; }
+
+.style-year { min-width: 90px; }
+.style-name { flex: 1; }
+
+.style-item summary::after {
+    content: "";
+    width: 9px;
+    height: 9px;
+    margin-right: 0.5rem;
+    border-right: 2px solid #641305;
+    border-bottom: 2px solid #641305;
+    transform: rotate(45deg);
+    transition: transform 0.25s ease;
+}
+
+.style-item[open] summary::after { transform: rotate(225deg); }
+
+.style-content {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 0.3rem 0 1.5rem;
+}
+
+.style-content p {
+    max-width: none;
+    margin: 0 0 1rem;
+    font-size: 1.1rem;
+    line-height: 1.7;
+    text-align: left;
+}
+
+/* immagini */
+.style-figure { max-width: 620px; margin: 16px auto 24px; }
+.style-figure.style-strip { max-width: none; }
+
+.style-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    max-width: 760px;
+    margin: 16px auto 24px;
+}
+
+.style-gallery figure { margin: 0; }
+
+.style-figure img,
+.style-gallery img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.style-gallery img {
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    object-position: top;
+}
+
+.style-figure figcaption,
+.style-gallery figcaption {
+    margin-top: 8px;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    text-align: center;
+}
+
+/* palette */
+.style-palette { display: flex; flex-wrap: wrap; gap: 6px 10px; margin: 0 0 1rem; }
+
+.style-palette .color-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 2px 8px 2px 5px;
+    background: rgba(244, 235, 208, 0.85);
+    border: 1px solid #4a2e18;
+    border-radius: 3px;
+    white-space: nowrap;
+}
+
+.style-palette .color-swatch {
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    border: 1px solid #3b2314;
+    border-radius: 2px;
+}
+
+.style-palette code { font-size: 0.85rem; color: #3b2314; }
+
+/* pinterest */
+.style-pinterest-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    margin-top: 0.8rem;
+}
+
+/* ---------- ritocchi barocchi ---------- */
+.style-item summary:hover .style-name { color: #922c1e; }
+
+.style-year {
+    color: #641305;
+    font-family: 'ChopinScript', 'EB Garamond', serif;
+    font-size: 2.1rem;
+    line-height: 1;
+}
+
+.style-name {
+    font-style: italic;
+    font-size: 1.35rem;
+    color: #4a2e18;
+}
+
+.style-content h4 {
+    margin: 1.8rem 0 0.6rem;
+    padding-bottom: 4px;
+    color: #641305;
+    font-style: italic;
+    font-weight: normal;
+    font-size: 1.5rem;
+    border-bottom: 1px solid #d4af37;
+}
+
+.style-content h4:first-child { margin-top: 0.6rem; }
+
+.style-figure img,
+.style-gallery img {
+    border: 5px solid #3b2314;
+    outline: 2px solid #d4af37;
+    outline-offset: -8px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
+}
+
+.style-figure figcaption,
+.style-gallery figcaption { color: #5c3a21; font-style: italic; }
+
+.style-content .style-pinterest-link {
+    padding: 9px 18px;
+    background: #4a2e18;
+    border: 1px solid #d4af37;
+    border-radius: 4px;
+    color: #f4ebd0;
+    font-style: italic;
+    transition: background-color 0.2s ease;
+}
+
+.style-content .style-pinterest-link:hover { background: #922c1e; }
+
+@media (max-width: 680px) {
+    .style-gallery { grid-template-columns: 1fr; }
+    .style-year { min-width: 70px; font-size: 1.7rem; }
+}
 
 /* =========================================================
    TABELLA TECNICA COLORI E FONT
