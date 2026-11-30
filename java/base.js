@@ -1309,7 +1309,7 @@ function initMapPage() {
                         '<a href="' +
                         location.womenLink +
                         '">' +
-                        'Discover this location →' +
+                        'Discover this stop →' +
                         '</a>';
 
                 }
