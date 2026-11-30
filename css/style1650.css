@@ -1462,9 +1462,13 @@ main p {
     padding: 7%;
     display: flex;
     flex-direction: column;
-    background-color: #fffdf7;
+    justify-content: center;
+    align-items: center;
+    background-color: #f4ebd0;
+    background-image: radial-gradient(circle, #fffdf7 0%, #e6d5b8 100%);
     color: #3b2716;
-    border: 3px solid #8b6b33;
+    border: 8px solid #2b1d0c;
+    outline: 3px solid #d4af37;
     text-align: center;
     transform: rotateY(180deg);
     transition: transform 0.6s ease-in-out;
@@ -1472,12 +1476,57 @@ main p {
     font-family: 'EB Garamond', serif;
 }
 
-.poster-back p {
+.poster-back h3 {
     margin: 0;
-    color: #3b2716;
-    font-size: 1.05rem;
-    line-height: 1.4;
-    text-align: justify;
+    padding-bottom: 6px;
+    font-family: 'EB Garamond', serif;
+    font-style: italic;
+    font-weight: bold;
+    font-size: 1.35rem;
+    line-height: 1.15;
+    color: #922c1e;
+    text-align: center;
+}
+
+.poster-back .film-year {
+    padding: 3px 12px;
+    background: #fdfaf0;
+    border: 2px solid #922c1e;
+    border-radius: 12px;
+    font-size: 1rem;
+    font-weight: bold;
+    color: #5c3a21;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.poster-back .film-director {
+    margin: 0;
+    font-style: italic;
+    font-size: 1rem;
+    color: #5c3a21;
+    text-align: center;
+}
+
+.poster-back .film-synopsis {
+    margin: 4px 0 0;
+    font-size: 0.95rem;
+    line-height: 1.35;
+    color: #4a2e18;
+    text-align: center;.poster-back .film-director {
+        margin: 0;
+        font-style: italic;
+        font-size: 1rem;
+        color: #5c3a21;
+        text-align: center;
+    }
+    
+    .poster-back .film-synopsis {
+        margin: 4px 0 0;
+        font-size: 0.95rem;
+        line-height: 1.35;
+        color: #4a2e18;
+        text-align: center;
+    }
 }
 
 .poster-flip:hover .poster-img {
@@ -1553,7 +1602,58 @@ main p {
     border-color: #d4af37;
     box-shadow: 0 0 10px #d4af37;
 }
+/* ===== ALL LOCATIONS: GRIGLIA A DUE COLONNE ===== */
+.map-page:has(#show-all.active) #locations-list {
+    max-width: 950px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
 
+.map-page:has(#show-all.active) #locations-list::before {
+    display: none;
+}
+
+.map-page:has(#show-all.active) .location-card {
+    display: flex;
+    align-items: stretch;
+    padding: 0;
+    border-bottom: none;
+}
+
+.map-page:has(#show-all.active) .location-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 22px 24px 24px;
+    background-color: #f4ebd0;
+    border: 5px solid #4a2e18;
+    outline: 2px solid #d4af37;
+    outline-offset: -11px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
+}
+
+.map-page:has(#show-all.active) .location-info h3 {
+    margin: 0 0 6px;
+    font-size: 2rem;
+    line-height: 1.1;
+}
+
+.map-page:has(#show-all.active) .location-info p {
+    max-width: none;
+    margin: 0 0 8px;
+    text-align: left;
+}
+
+.map-page:has(#show-all.active) .location-info p:first-of-type {
+    font-size: 1.25rem;
+}
+
+.map-page:has(#show-all.active) .location-info p:nth-of-type(2) {
+    font-size: 1.05rem;
+    line-height: 1.45;
+}
 /* =========================================================
    EXPLORE THE LOCATIONS (ITINERARIO VERTICALE MAPPA)
    ========================================================= */
@@ -1735,6 +1835,58 @@ main p {
 .location-card:not(:has(.location-number)) {
     padding: 22px 0;
     border-bottom: 1px solid rgba(139, 107, 51, 0.3);
+}
+/* ALL LOCATIONS */
+.map-page:has(#show-all.active) #locations-list {
+    max-width: 950px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+.map-page:has(#show-all.active) #locations-list::before {
+    display: none;
+}
+
+.map-page:has(#show-all.active) .location-card {
+    display: flex;
+    align-items: stretch;
+    padding: 0;
+    border-bottom: none;
+}
+
+.map-page:has(#show-all.active) .location-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 22px 24px 24px;
+    background-color: #f4ebd0;
+    border: 5px solid #4a2e18;
+    outline: 2px solid #d4af37;
+    outline-offset: -11px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
+}
+
+.map-page:has(#show-all.active) .location-info h3 {
+    margin: 0 0 6px;
+    font-size: 2rem;
+    line-height: 1.1;
+}
+
+.map-page:has(#show-all.active) .location-info p {
+    max-width: none;
+    margin: 0 0 8px;
+    text-align: left;
+}
+
+.map-page:has(#show-all.active) .location-info p:first-of-type {
+    font-size: 1.25rem;
+}
+
+.map-page:has(#show-all.active) .location-info p:nth-of-type(2) {
+    font-size: 1.05rem;
+    line-height: 1.45;
 }
 
 /* =========================================================
