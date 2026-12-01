@@ -101,54 +101,6 @@
           }
         },
         {
-          "step": 3,
-          "id": "piazza-navona",
-          "story": {
-            "place": "Piazza Navona",
-            "title": "There's Still Tomorrow",
-            "levels": {
-              "normal": {
-                "text-standard": "incolla testo",
-                "text-less": "pire qui",
-                "text-more": "qui anche",
-                "text-didyouknow": "same here"
-              },
-              "child": {
-                "text-less": "copiare",
-                "text-standard": "incolla",
-                "text-more": "testo",
-                "text-didyouknow": "anche qui"
-              },
-              "scholar": {
-                "text-less": "copia incolla",
-                "text-standard": "same",
-                "text-more": "teto bello",
-                "text-didyouknow": "anche qui testo"
-              }
-            }
-          },
-          "cinematic_context": {
-            "schema:name": "There's Still Tomorrow (2023)",
-            "schema:director": "Paola Cortellesi",
-            "schema:episode": "Characters walking through Piazza Navona framed by the historic baroque architecture and fountains",
-            "schema:cameraPosition": "Eastern perimeter of the square, near Fontana dei Quattro Fiumi",
-            "schema:shotType": "Medium shot",
-            "schema:cameraAngle": "Eye level",
-            "dcterms:type": "historic public square"
-          },
-          "location": {
-            "schema:name": "Palazzo Federici",
-            "schema:address": "Viale XXI Aprile, 21-29 Roma",
-            "schema:GeoCoordinates": "41°55′09.4″N 12°31′13.7″E",
-            "crm:P2_has_type": "Italian Rationalist Architecture"
-          },
-          "project": {
-            "dcterms:subject": "Rome in the 20th-century",
-            "dcterms:language": "en",
-            "dcterms:rights": "Academic use - Alma Mater Studiorum, University of Bologna"
-          }
-        },
-        {
           "step": 4,
           "id": "santa-maria-in-cappella",
           "story": {
