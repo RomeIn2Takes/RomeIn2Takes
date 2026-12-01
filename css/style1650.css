@@ -1060,7 +1060,7 @@ main p {
     text-align: justify;
 }
 
-.section-label {
+.documentation-section p.section-label {
     margin: 0 auto 6px;
     color: #641305;
     font-family: 'EB Garamond', serif;
