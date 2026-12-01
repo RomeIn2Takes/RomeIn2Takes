@@ -1777,6 +1777,12 @@ main:not(:has(.home-introduction))
     filter: grayscale(100%);
 }
 
+/* il widget generato da Pinterest: centrato e mai più largo del riquadro */
+.pinterest-board > span {
+    margin: 0 auto !important;
+    max-width: 100%;
+}
+
 
 
 
@@ -2321,6 +2327,12 @@ main:not(:has(.home-introduction))
     margin-top: 0;
 }
 
+/* stessa larghezza per i due bottoni degli itinerari */
+.map-page:has(#show-all.active) .location-info > p:has(> a) > a {
+    min-width: 260px;
+    text-align: center;
+}
+
 
 /* =========================================================
    ABOUT 
@@ -2443,6 +2455,12 @@ main:not(:has(.home-introduction))
 .about-page .team-container > a:focus-visible {
     outline: 2px solid #e2e2df;
     outline-offset: 4px;
+}
+
+/* ABOUT — più spazio sopra il pulsante GitHub */
+main a[href*="github"] {
+    display: inline-block;
+    margin-top: 24px;
 }
 
 /* SCHEDA STILE 1900 — SCHEDE, PALETTE E RIFERIMENTI */
@@ -3633,9 +3651,11 @@ pre.tree code { padding: 0; background: none; border: none; }
 
 /* link a Pinterest: non un bottone, ma un'annotazione d'archivio */
 .style-content .style-pinterest-link {
-    display: inline-flex;
+    display: flex;
+    width: fit-content;
     align-items: center;
     gap: 10px;
+    margin: 14px auto 8px;
     margin-top: 1rem;
     padding: 4px 0 4px 12px;
     border-bottom: none;
@@ -3654,6 +3674,39 @@ pre.tree code { padding: 0; background: none; border: none; }
     color: #b8ad98;
     font-size: 1.1rem;
     font-style: normal;
+}
+
+/* PROJECT PROCESS — immagini dei prototipi e didascalie uniformi */
+.prototype-row figure {
+    display: block;
+}
+
+.prototype-row img,
+.graphic-ideas img {
+    display: block;
+    width: auto;
+    max-width: 100%;
+    height: auto;
+    max-height: 400px;
+    object-fit: initial;
+    margin: 0 auto;
+}
+
+/* l'immagine grande mantiene lo stacco dal testo sopra */
+.graphic-ideas img {
+    max-height: none;
+    margin-top: 30px;
+}
+
+/* stesse didascalie per tutte: colore, distanza, dimensione */
+.prototype-row figcaption,
+.graphic-ideas p {
+    margin: 12px auto 0;
+    color: #c8bda6;
+    font-size: 0.85rem;
+    font-style: italic;
+    line-height: 1.5;
+    text-align: center;
 }
 
 /* =========================================================
