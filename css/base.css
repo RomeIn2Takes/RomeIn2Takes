@@ -1526,23 +1526,33 @@ footer p a { text-decoration: underline; text-underline-offset: 3px; }
 }
 .visual-styles .section-label { margin: 10px auto 0; }
 
-/* sottotitoli: come i titoli ma più piccoli */
-.visual-styles h3, .documentation-section > h3{
-    margin: 0 auto 20px;
-    color: #f7e8c6;
+/* SOTTOTITOLI — Project Process (Visual Styles) e Technical Documentation:
+    */
+.visual-styles h3,
+.documentation-section > h3 {
+    margin: 40px auto 20px;
+    color: #e9c886;
     font-family: var(--font-neon);
-    font-size: clamp(1.4rem, 3vw, 1.9rem);
-    letter-spacing: 0.08em;
+    font-size: clamp(1.3rem, 2.6vw, 1.7rem);
+    font-weight: 400;
+    letter-spacing: 0.1em;
     text-align: center;
     text-transform: uppercase;
-    -webkit-text-stroke: 2px #221c18;
-    paint-order: stroke fill;
-    text-shadow: 0 0 8px rgba(255, 210, 140, 0.3);
+    text-wrap: balance;
+    text-shadow: 0 0 10px rgba(255, 200, 120, 0.35);
 }
 
-/* nella documentazione tecnica: più spazio sopra, per staccarli dal blocco precedente */
-.documentation-section > h3 {
-    margin: 40px auto 18px;
+.visual-styles h3::after,
+.documentation-section > h3::after {
+    content: "";
+    display: block;
+    width: 170px;
+    height: 10px;
+    margin: 12px auto 0;
+    background:
+        radial-gradient(circle, #fffbea 0 1.5px, #ffd98a 2.5px, transparent 4.5px) center / 10px 10px no-repeat,
+        linear-gradient(#c9a35a, #c9a35a) left center / 72px 1px no-repeat,
+        linear-gradient(#c9a35a, #c9a35a) right center / 72px 1px no-repeat;
 }
 
 /* wrapper for wide tables, used on both documentation pages */
