@@ -1332,17 +1332,55 @@ pre.tree {
 }
 .code-snippet-box pre { margin: 0; }
 .code-snippet-box code { font-family: var(--font-code); color: #000; }
+/* box del cambio stile: piccola locandina come i box del development */
 .tech-highlight-card {
-    background: var(--white); color: #1a1a1a;
-    border: 7px double #000; border-radius: 4px;
-    padding: 18px 22px; margin: 20px 0;
+    margin: 25px 0;
+    padding: 20px 24px;
+    background: linear-gradient(#f3e7c8, #eadbb6);
+    border: 6px solid #221c18;
+    border-radius: 3px;
+    box-shadow:
+        inset 0 0 0 2px #a8864a,
+        0 8px 18px rgba(30, 10, 6, 0.4);
+    color: var(--black);
 }
 .tech-highlight-card h3 {
-    margin: 0 0 8px;
-    font-size: 1.4rem; letter-spacing: 1px; color: var(--background);
+    margin: 0 0 12px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #94473b;
+    color: #131110;
+    font-family: "Anton", Impact, sans-serif;
+    font-size: 1.35rem;
+    text-transform: uppercase;
+    text-align: center;
 }
-.tech-highlight-card p, .tech-highlight-card ul {
-    color: #222; font-size: 0.92rem; line-height: 1.5; margin-bottom: 10px;
+.tech-highlight-card ol,
+.tech-highlight-card ul {
+    margin: 0;
+    padding-left: 1.3rem;
+}
+.tech-highlight-card li {
+    margin-bottom: 8px;
+    color: var(--black);
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+.tech-highlight-card li::marker {
+    color: #94473b;
+    font-family: "Anton", Impact, sans-serif;
+}
+/* codice e link dentro il box */
+.tech-highlight-card code {
+    padding: 1px 4px;
+    background: #221c18;
+    color: var(--cream);
+    border-radius: 2px;
+    font-family: var(--font-code);
+    font-size: 0.8rem;
+}
+.tech-highlight-card a {
+    color: #94473b;
+    text-decoration: underline;
 }
 .tech-table {
     width: 100%; max-width: var(--content-width); margin: 15px auto;
@@ -1504,7 +1542,7 @@ footer p a { text-decoration: underline; text-underline-offset: 3px; }
 .visual-styles .section-label { margin: 10px auto 0; }
 
 /* sottotitoli: come i titoli ma più piccoli */
-.visual-styles h3 {
+.visual-styles h3 .documentation-section > h3{
     margin: 0 auto 20px;
     color: #f7e8c6;
     font-family: var(--font-neon);
@@ -1515,6 +1553,11 @@ footer p a { text-decoration: underline; text-underline-offset: 3px; }
     -webkit-text-stroke: 2px #221c18;
     paint-order: stroke fill;
     text-shadow: 0 0 8px rgba(255, 210, 140, 0.3);
+}
+
+/* nella documentazione tecnica: più spazio sopra, per staccarli dal blocco precedente */
+.documentation-section > h3 {
+    margin: 40px auto 18px;
 }
 
 /* wrapper for wide tables, used on both documentation pages */
