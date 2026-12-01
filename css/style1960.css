@@ -511,28 +511,6 @@ main h2,
 
 
 
-/* =========================================================
-   HOMEPAGE — NARRATIVES
-   ========================================================= */
-
-.narratives {
-    width: 100%;
-    max-width: 950px;
-
-    margin: 65px auto;
-}
-
-.narrativa-container {
-    width: 100%;
-
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-
-    gap: 35px;
-    margin-top: 40px;
-
-    align-items: stretch;
-}
 
 /* =========================================================
    HOMEPAGE — NARRATIVES
