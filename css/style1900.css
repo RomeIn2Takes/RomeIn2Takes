@@ -3708,6 +3708,22 @@ pre.tree code { padding: 0; background: none; border: none; }
     line-height: 1.5;
     text-align: center;
 }
+/* RITMO VERTICALE — i margini nel main flex si sommano, quindi li dimezziamo */
+.documentation-section,
+.documentation-page .workflow {
+    margin: 0 auto;
+    padding: 30px 0;
+}
+
+.documentation-section h2,
+.workflow h2 {
+    margin-top: 0;
+}
+
+.narratives,
+.films-section {
+    margin: 45px auto;
+}
 
 /* =========================================================
    RESPONSIVE
