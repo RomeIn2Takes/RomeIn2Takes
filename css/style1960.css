@@ -3619,7 +3619,9 @@ footer p a:hover {
 
 /* link a Pinterest: evidenziato come col pennarello giallo */
 .style-content .style-pinterest-link {
-    display: inline-flex;
+    display: flex;
+    width: fit-content;
+    margin: 1rem auto 0;
     align-items: center;
     gap: 8px;
     margin-top: 1rem;
