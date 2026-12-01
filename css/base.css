@@ -100,7 +100,7 @@ main h2,
     /* lettere color pannello, contorno marrone-nero della cornice */
     color: #f7e8c6;
     -webkit-text-stroke: 3px #221c18;
-    paint-order: stroke fill;             /* il contorno resta fuori dalla lettera */
+    paint-order: stroke fill;             
 
     /* alone chiaro e neutro dietro le lettere */
     text-shadow:
@@ -231,10 +231,7 @@ header {
     background: var(--cream); color: var(--background); border-color: var(--cream);
 }
 
-/* 07 — HOMEPAGE: CINEMA MARQUEE (anni '40) */
-
-/* Proprietà registrate: permettono alle lampadine di sfumare dolcemente
-   invece di accendersi/spegnersi di colpo */
+/* 07 — HOMEPAGE: CINEMA anni '40 */
 @property --a {
     syntax: "<number>";
     inherits: false;
@@ -247,7 +244,7 @@ header {
 }
 
 .home-introduction {
-    /* grana leggera usata su cornice, pannello e insegna */
+    /*grana cornice, pannello e insegna */
     --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.22 0 0 0 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
 
     width: 100%;
@@ -256,7 +253,7 @@ header {
     text-align: center;
 }
 
-/* ---------- Insegna al neon "CINEMA" sopra il tabellone ---------- */
+/* ---------- Insegna "CINEMA" sopra il tabellone ---------- */
 .home-introduction::before {
     content: "Cinema";
     display: block;
@@ -264,14 +261,12 @@ header {
     margin: 0 auto;
     /* più spazio a sinistra per compensare il letter-spacing dopo l'ultima lettera */
     padding: 0.2em 0.45em 0.1em 0.7em;
-
     background:
         var(--grain),
         linear-gradient(180deg, #2b211c, #141010);
     border: 2px solid #3d2e25;
     border-bottom: none;
     border-radius: 12px 12px 0 0;
-
     color: #fff1ec;
     font-family: "Limelight", var(--font-heading);
     font-size: clamp(1.5rem, 4.4vw, 2.6rem);
@@ -288,7 +283,7 @@ header {
     animation: neon-flicker 9s linear infinite;
 }
 
-/* ---------- Cornice in lamiera verniciata ---------- */
+/* ---------- Cornice tipo vernice ---------- */
 .title-container {
     --band: 38px;        /* fascia delle lampadine */
     --bulbs-x: 22;       /* lampadine sopra e sotto  — numero PARI */
@@ -630,14 +625,13 @@ header {
 .narrative-card:hover .discover {
     background: #94473b; color: var(--white); border-color: #94473b;
 }
-/* 09 — ITINERARI: INTRODUZIONE
-   titolo grande come nelle altre pagine, sottotitolo come una tagline da locandina */
+/* 09 — ITINERARI: INTRODUZIONE*/
 .introduction {
     width: 100%; max-width: var(--content-width);
     margin: 0 auto;
     text-align: center;
 }
-/* negli itinerari il titolo è un h2: lo portiamo alla dimensione degli h1 delle altre pagine */
+/* titolo itineraio */
 .introduction > h2 {
     margin: 35px auto 18px;
     font-size: clamp(2.2rem, 5.5vw, 4rem);
@@ -653,7 +647,7 @@ header {
     line-height: 1.5;
     text-wrap: balance;
 }
-/* sotto il sottotitolo: filetto in ottone con una lampadina al centro */
+/* sotto sottotitolo cn lampadina centro */
 .introduction > h3::after {
     content: "";
     display: block;
@@ -666,10 +660,7 @@ header {
         linear-gradient(#c9a35a, #c9a35a) right center / 72px 1px no-repeat;
 }
 
-/* 10 — ITINERARI: SCENE
-   la scena è una bacheca dell'atrio: cornice scura con filetto in ottone
-   e una fila di lampadine sopra e sotto; le foto sono stampe con passe-partout,
-   il testo è su un pannello crema retroilluminato come il retro dei poster */
+/* 10 — ITINERARI: SCENE */
 .area-immagini {
     position: relative;
     width: 100%; max-width: var(--content-width); height: 600px;
@@ -879,8 +870,7 @@ header {
 
 
 /* 12 — HOMEPAGE: FILM POSTERS
-   davanti: locandina in una cornice scura da atrio
-   dietro: pannello retroilluminato con le lettere, come il tabellone */
+   pannello retroilluminato con le lettere */
 .films-section { width: 100%; max-width: var(--content-width); margin: 80px auto; }
 .films-introduction { margin-bottom: 40px; }
 .films-introduction h2 { margin-bottom: 20px; }
@@ -1022,10 +1012,7 @@ header {
 }
 #filters button { padding: 9px 18px; font-size: 0.85rem; }
 
-/* 15 — MAP: LOCATIONS & ROUTES
-   il percorso come un programma di sala illuminato:
-   una fila verticale di lampadine collega le tappe,
-   ogni numero è una lampadina-insegna, ogni tappa una piccola locandina */
+/* 15 — MAP: LOCATIONS & ROUTES */
 .locations-section {
     width: 100%; max-width: var(--content-width);
     margin: 65px auto 20px;
@@ -1142,8 +1129,7 @@ header {
 }
 .route-directions strong { font-weight: normal; color: var(--cream); }
 
-/* ALL LOCATIONS — solo quando il filtro "All locations" è attivo:
-   niente lampadine verticali, locandine due per riga */
+/* ALL LOCATIONS */
 .map-page:has(#show-all.active) #locations-list {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1286,7 +1272,7 @@ header {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 20px;
-    margin: 24px 0 30px;        /* 30px sotto: stacca il paragrafo che segue */
+    margin: 24px 0 30px;      
 }
 .development-item {
     padding: 20px 22px;
@@ -1482,7 +1468,6 @@ footer p a { text-decoration: underline; text-underline-offset: 3px; }
 
 /* =========================================================
    ABOUT PAGE
-   Shared styles for all historical themes
    ========================================================= */
 
 
@@ -1542,7 +1527,7 @@ footer p a { text-decoration: underline; text-underline-offset: 3px; }
 .visual-styles .section-label { margin: 10px auto 0; }
 
 /* sottotitoli: come i titoli ma più piccoli */
-.visual-styles h3 .documentation-section > h3{
+.visual-styles h3, .documentation-section > h3{
     margin: 0 auto 20px;
     color: #f7e8c6;
     font-family: var(--font-neon);
@@ -1646,10 +1631,7 @@ footer p a { text-decoration: underline; text-underline-offset: 3px; }
 }
 
 /* =========================================================
-   TEAM CARDS — come il retro dei poster:
-   cornice scura, pannello crema retroilluminato (senza le guide,
-   che si confonderebbero con l'elenco dei compiti),
-   icona dentro un tondo-insegna come i numeri della mappa
+   TEAM CARDS — 
    ========================================================= */
 
 /* il link che avvolge la card occupa tutta la cella della griglia */
