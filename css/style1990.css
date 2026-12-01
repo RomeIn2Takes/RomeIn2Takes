@@ -1,8 +1,16 @@
-/* =========================================================
-   CSS STILE ANNI 90 - Synthwave, neon, pixel
+/* 
+ Foglio di stile per la visualizzazione anni 1990.
+ Note in italiano e inglese ad uso personale (appunti orientativi, lavoro individuale).
 
-   home page importata e modificata appogiata a ai dal sito https: //codepen.io/inegoita/pen/BgdXMw
-   ========================================================= */
+Struttura:
+ 1. Regole generali
+ 2. Sezioni per pagina di visualizzazione (come nell'header)
+ 
+  I nomi delle pagine usano codici a lettere per trovarli subito con Cmd+F senza perdersi tra altri nomi.
+
+
+home page importata e modificata usando lìai dal sito https://codepen.io/inegoita/pen/BgdXMw
+*/
 
    @import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap');
    @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@900&display=swap');
@@ -67,10 +75,6 @@ a {
     text-decoration: none;
 }
 
-a:hover {
-    text-decoration: none;
-}
-
 button {
     cursor: pointer;
 }
@@ -111,7 +115,7 @@ header {
     color: #ff007f;
 
     font-family: 'Press Start 2P';
-    font-size: 0.70rem;
+    font-size: 0.7rem;
 }
 
 .link-head>a:hover,
@@ -169,14 +173,13 @@ header {
     z-index: 1300;
 
     display: flex;
-    justify-content: safe center;
+    justify-content: center;
     width: 100%;
     padding: 0 12px;
     box-sizing: border-box;
     overflow-x: auto;
 
     background-color: #ff007f;
-    border-top: 2px solid #ff71b8;
     border-bottom: 2px solid #800040;
 }
 
@@ -518,8 +521,6 @@ header {
     border-left: 2px solid #c2b8cf;
     border-right: 2px solid #46365d;
     border-bottom: 2px solid #46365d;
-
-    border-radius: 2px;
 
     font-family: 'Press Start 2P', monospace, sans-serif;
     font-size: 10px;
@@ -948,7 +949,7 @@ header {
     max-width: none;
     margin: 0;
     font-family: 'VT323', monospace;
-    font-size: 1.35rem;
+    font-size: 1.4rem;
     line-height: 1.45;
     color: white;
     text-align: left;
@@ -1102,12 +1103,9 @@ header {
     justify-content: space-between;
 
     gap: 15px;
-
     margin-top: 50px;
     margin-bottom: 50px;
-
     padding: 14px 20px;
-
     box-sizing: border-box;
 
     /* box redesign */
@@ -1178,27 +1176,21 @@ header {
 
 .photo-when {
     width: 100%;
-
     margin-bottom: 5px;
     margin-left: 30px;
-
     color: white;
-
     font-family: 'VT323', monospace;
     font-size: 1.2rem;
     letter-spacing: 1px;
-
     text-align: left;
 }
 
 .frecce_scena {
     width: 8%;
-
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
-
     gap: 15px;
 }
 
@@ -1210,9 +1202,7 @@ header {
     border-left: 2px solid #c2b8cf;
     border-right: 2px solid #46365d;
     border-bottom: 2px solid #46365d;
-
     color: #ff007f;
-
     font-size: 2rem;
 
 }
@@ -1248,35 +1238,29 @@ header {
 }
 
 /* button stori, metadata, qr code */
-
 .showview-buttons {
     width: 100%;
 
     display: flex;
     justify-content: flex-end;
-
     gap: 8px;
-
     margin-bottom: 8px;
 }
 
 .showview-buttons button {
     padding: 10px 20px;
-
     background-color: #ff007f;
     color: white;
-
     border: 1px solid white;
     border-radius: 0px;
-
     border-top: 2px solid #ff71b8;
     border-left: 2px solid #ff71b8;
     border-right: 2px solid #800040;
     border-bottom: 2px solid #800040;
-
     font-family: 'VT323', monospace;
     font-size: 1rem;
 }
+
 /* tasti cambio vista (Story / Metadata / QR) */
 .showview-buttons button:hover {
         transform: scale(1.1);
@@ -1343,7 +1327,7 @@ header {
     color: #ff007f;
 }
 
-/* Sottotitolo (Titolo del film e ambiente) */
+/* Sottotitolo (titolo del film e ambiente) */
 .story-content .movie-title,
 .story-content > p.movie-description:not(:empty) {
     margin: 0 0 10px;
@@ -1358,29 +1342,20 @@ header {
 }
 
 /* DIFFICULTY BUTTONS */
-
 .difficulty-buttons {
     width: 100%;
-
     display: flex;
     flex-direction: row;
-
     gap: 6px;
-
     margin-bottom: 8px;
-
     flex-shrink: 0;
 }
 
 .difficulty-buttons button {
     flex: 1;
-
     padding: 8px;
-
     background-color: #c2b8cf;
-
     color: white;
-
     border-top: 2px solid #ffffff;
     border-left: 2px solid #ffffff;
     border-right: 2px solid #46365d;
@@ -1389,9 +1364,7 @@ header {
 
     font-family: 'VT323', monospace;
     font-size: 1rem;
-
     text-align: center;
-
     transition:
         background-color 0.2s ease,
         color 0.2s ease;
@@ -1418,10 +1391,8 @@ header {
 
 .tellme-buttons {
     margin: 15px 0;
-
     display: flex;
     flex-wrap: wrap;
-
     gap: 8px;
 }
 
@@ -1435,7 +1406,6 @@ header {
     border-right: 2px solid #46365d;
     border-bottom: 2px solid #46365d;
     border-radius: 0px;
-
     font-family: 'VT323', monospace;
     font-size: 1rem;
 }
@@ -1468,11 +1438,8 @@ header {
 .metadata-tasti {
     display: flex;
     flex-direction: column;
-
     gap: 15px;
-
     margin: 15px auto 0;
-
     font-weight: bold;
 }
 
@@ -1485,10 +1452,8 @@ header {
     position: fixed;
     top: 0;
     left: 0;
-
     width: 100vw;
     height: 100vh;
-
     display: flex;
     align-items: center;
     justify-content: center;
@@ -1502,16 +1467,12 @@ header {
     max-width: 90%;
     box-sizing: border-box;
     padding: 26px 28px;
-
     background-color: #c2b8cf;
     color: #1d0243;
     font-family: 'VT323', monospace;
-
     border: 2px solid black;
     box-shadow: 0 0 15px #00f3ff;
-
     text-align: left;
-    cursor: default;
 }
 
 .modal-box h3 {
@@ -1571,7 +1532,6 @@ header {
 .films-section {
     width: 100%;
     max-width: 950px;
-
     margin: 80px auto;
 }
 
@@ -1631,7 +1591,6 @@ header {
     display: flex;
     padding-top: 32px;
     box-sizing: border-box;
-
     background: linear-gradient(
         180deg,
         #998fa7 0 30px,
@@ -1715,7 +1674,6 @@ header {
     margin: 0 0 14px 0;
     padding-left: 18px;
     box-sizing: border-box;
-
     font-family: 'VT323', monospace;
     font-size: 1.25rem;
     line-height: 1.25;
@@ -2473,7 +2431,6 @@ footer p {
 footer p a {
     color: #ffe600;
     text-decoration: underline;
-    text-underline-offset: 3px;
 }
 
 footer p a:hover {
