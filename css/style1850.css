@@ -607,19 +607,6 @@ main p + p {
     line-height: 1.6;
 }
 
-.story-content > p.movie-description:not(:empty) {
-    width: 100%;
-    box-sizing: border-box;
-    margin: 6px 0 16px;
-    padding: 10px 14px;
-    background-color: rgba(244, 235, 208, 0.7);
-    border-left: 3px solid #7b9ea8;
-    color: #2c2825;
-    font-size: 1rem;
-    line-height: 1.55;
-    text-align: left;
-}
-
 /* BOTTONI  */
 .difficulty-buttons {
     width: 100%;
@@ -1211,7 +1198,6 @@ main p + p {
     height: auto;
 }
 
-.style-figure.style-strip { max-width: none; }
 
 .style-figure img,
 .style-gallery img {
@@ -1754,7 +1740,6 @@ footer p a {
 .documentation-section,
 .films-introduction,
 .about-introduction,
-.about-guide,
 .about-styles, 
 .disclaimer-content {
     width: 100%;
