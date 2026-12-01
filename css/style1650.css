@@ -454,8 +454,7 @@ main p {
     color: #641305;
     text-align: left;
 }
-
-.area-immagini {
+   .area-immagini {
     width: 100%;
     max-width: 1020px;
     height: 580px;
@@ -1061,7 +1060,7 @@ main p {
     text-align: justify;
 }
 
-.documentation-section p.section-label {
+.section-label {
     margin: 0 auto 6px;
     color: #641305;
     font-family: 'EB Garamond', serif;

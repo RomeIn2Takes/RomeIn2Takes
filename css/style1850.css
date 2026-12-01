@@ -893,75 +893,6 @@ main p + p {
     border-bottom: none;
 }
 
-.documentation-section p.section-label {
-    margin: 0 auto 4px;
-    font-family: 'Cinzel', serif;
-    font-size: 0.85rem;
-    letter-spacing: 4px;
-    color: #3b5249;
-    text-align: center;
-    text-transform: uppercase;
-}
-
-.documentation-section p.section-label::after {
-    content: "";
-    display: block;
-    width: 70px;
-    margin: 8px auto 0;
-    border-top: 2px dotted #7b9ea8;
-}
-
-.visual-references {
-    margin-top: 40px;
-    padding-top: 24px;
-}
-
-.visual-references h3 {
-    margin: 8px 0 20px;
-    font-family: 'Cormorant Garamond', Georgia, serif;
-    font-style: italic;
-    font-size: 2.2rem;
-    font-weight: 600;
-    color: #50946f;
-    text-align: center;
-}
-
-.pinterest-board {
-    width: 100%;
-    max-width: 900px;
-    margin: 24px auto;
-    padding: 12px;
-    display: flex;
-    justify-content: center;
-    box-sizing: border-box;
-    background-color: #fffefb;
-    border: 3px double #7b9ea8;
-    border-radius: 4px;
-}
-
-.pinterest-board-link {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 0.6rem;
-    width: fit-content;
-    margin: 20px auto 0;
-    padding: 10px 18px;
-    background-color: #3b5249;
-    border: 1px solid #7b9ea8;
-    border-radius: 2px;
-    color: #f4ebd0;
-    font-family: 'Cinzel', serif;
-    font-size: 0.9rem;
-    letter-spacing: 1px;
-}
-
-.pinterest-board-link:hover {
-    background-color: #d97757;
-    border-color: #d97757;
-    color: #fff;
-}
-
 .workflow-steps {
     display: flex;
     flex-wrap: nowrap;
@@ -1050,16 +981,6 @@ main p + p {
     height: auto;
     margin: 30px auto 12px;
     border: 2px solid #7b9ea8;
-}
-
-.prototype-row figcaption,
-.graphic-ideas p {
-    margin-top: 10px;
-    font-family: 'Cormorant Garamond', Georgia, serif;
-    font-style: italic;
-    font-size: 1rem;
-    color: #3b5249;
-    text-align: center;
 }
 
 .development-grid {
