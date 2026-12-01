@@ -10,7 +10,7 @@
         document.querySelector('link[rel="stylesheet"]');
 
     // Se c'è uno stile salvato, lo applica (ripulendo eventuali vecchi stili non validi)
-    const savedStyle = localStorage.getItem("userStyle");
+    const savedStyle = sessionStorage.getItem("userStyle");
     const validStyles = [
         "css/base.css",
         "css/style1650.css",
@@ -25,7 +25,7 @@
         if (validStyles.indexOf(savedStyle) !== -1) {
             cssLink.setAttribute("href", savedStyle);
         } else {
-            localStorage.setItem("userStyle", "css/base.css");
+            sessionStorage.setItem("userStyle", "css/base.css");
             cssLink.setAttribute("href", "css/base.css");
         }
     }
@@ -50,7 +50,7 @@
                 cssLink.setAttribute("href", newStyle);
 
                 // Salva lo stile selezionato
-                localStorage.setItem("userStyle", newStyle);
+                sessionStorage.setItem("userStyle", newStyle);
 
                 // Aggiorna la cartografia Leaflet
                 document.dispatchEvent(
@@ -578,7 +578,7 @@ function initMapPage() {
     STILE INIZIALE E CAMBIO TEMA
     ======================================================== */
 
-    var initialStyle = localStorage.getItem("userStyle") || "css/base.css";
+    var initialStyle = sessionStorage.getItem("userStyle") || "css/base.css";
     var activeMapTheme = initialStyle;
     changeMapStyle(initialStyle);
 
