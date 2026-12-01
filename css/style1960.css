@@ -1958,7 +1958,7 @@ main:not(:has(.home-introduction))
    EXPLORE THE MAP
    ========================================================= */
 
-a.bottone[href="mappa.html"] {
+.map-introduction > a.bottone[href="mappa.html"] {
     display: block;
     width: fit-content;
 
@@ -1969,7 +1969,7 @@ a.bottone[href="mappa.html"] {
     letter-spacing: 2px;
 }
 
-a.bottone[href="mappa.html"]:hover {
+.map-introduction > a.bottone[href="mappa.html"]:hover {
     background-color: var(--turquoise);
     color: var(--yellow);
 
@@ -2566,6 +2566,9 @@ pre.tree code { padding: 0; background: none; }
 }
 
 #map {
+    position: relative;
+    z-index: 0;
+
     width: 100%;
     max-width: 950px;
     height: 550px;
@@ -2573,6 +2576,7 @@ pre.tree code { padding: 0; background: none; }
     margin: 0 auto;
 
     box-sizing: border-box;
+    overflow: hidden;
 
     border: 4px solid var(--ink);
 }
@@ -2868,6 +2872,13 @@ pre.tree code { padding: 0; background: none; }
     max-width: 100%;
     margin: 0 10px 0 0;
     vertical-align: top;
+}
+
+/* stessa larghezza per i due bottoni degli itinerari */
+#locations-list > .location-card:not(:has(> .location-number)) .location-info > p:has(> a) > a {
+    min-width: 260px;
+    text-align: center;
+    box-sizing: border-box;
 }
 
 
