@@ -1261,20 +1261,25 @@ header {
     content: "●"; margin-right: 10px;
     color: var(--cream); font-size: 0.6rem;
 }
+
 .prototype-row { display: flex; gap: 40px; margin-top: 25px; }
 .prototype-row figure { flex: 1; margin: 0; text-align: center; }
-.prototype-row img { width: 100%; padding: 8px; }
-.prototype-row figcaption {
-    margin-top: 12px; font-size: 0.85rem;
-    color: var(--cream); text-align: center;
-}
+.prototype-row img { display: block; width: 100%; height: auto; }
+
 .graphic-ideas { margin-top: 70px; text-align: center; }
 .graphic-ideas img {
     display: block; width: 100%; max-width: 800px; height: auto;
-    margin: 30px auto 12px;
+    margin: 30px auto 0;
 }
-.graphic-ideas p { font-size: 0.85rem; text-align: center; }
 
+/* didascalie */
+.prototype-row figcaption,
+.graphic-ideas p {
+    margin: 12px 0 0;
+    color: var(--cream);
+    font-size: 0.85rem;
+    text-align: center;
+}
 
 /* DEVELOPMENT: piccole locandine come le tappe della mappa */
 .development-grid {
@@ -1588,44 +1593,6 @@ footer p a { text-decoration: underline; text-underline-offset: 3px; }
     font-size: 0.65rem;
 }
 
-.style-figure {
-    max-width: 620px;
-    margin: 16px auto 24px;
-}
-
-.style-gallery {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 20px;
-    max-width: 760px;
-    margin: 16px auto 24px;
-}
-
-.style-gallery figure {
-    margin: 0;
-}
-
-.style-figure img,
-.style-gallery img {
-    display: block;
-    width: 100%;
-    border: 3px solid #221c18;
-    box-shadow: inset 0 0 0 1px #a8864a;
-}
-
-.style-gallery img {
-    aspect-ratio: 16 / 10;
-    object-fit: cover;
-    object-position: top;
-}
-
-.style-figure figcaption,
-.style-gallery figcaption {
-    margin-top: 8px;
-    font-size: 0.85rem;
-    color: var(--cream);
-    text-align: center;
-}
 
 /* =========================================================
    ABOUT PAGE
@@ -1770,6 +1737,13 @@ footer p a { text-decoration: underline; text-underline-offset: 3px; }
     max-width: 900px;
     margin: 24px auto;
     padding: 10px;
+    display: flex;
+    justify-content: center;
+}
+/* il widget generato da Pinterest: centrato e mai più largo del riquadro */
+.pinterest-board > span {
+    margin: 0 auto !important;
+    max-width: 100%;
 }
 .pinterest-board-link {
     display: flex;
@@ -2362,6 +2336,231 @@ footer p a { text-decoration: underline; text-underline-offset: 3px; }
 .about-styles .bottone {
     display: inline-block;
     margin-top: 1rem;
+}
+
+/* =========================================================
+   VISUAL STYLES — FISARMONICA 1940 (bacheche dell'atrio)
+   ========================================================= */
+
+/* righe separate da un filetto in ottone */
+.style-item {
+    margin: 0;
+    border: none;
+    border-bottom: 1px solid rgba(201, 163, 90, 0.6);
+    background: none;
+    box-shadow: none;
+}
+.style-item:first-of-type { border-top: 1px solid rgba(201, 163, 90, 0.6); }
+
+/* riga del titolo */
+.style-item summary {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 16px 6px;
+    cursor: pointer;
+    list-style: none;
+    color: #f7e8c6;
+}
+.style-item summary::-webkit-details-marker { display: none; }
+.style-item summary::marker { content: ""; }
+.style-item summary:hover { opacity: 1; }
+.style-item summary:hover .style-name { color: #ffffff; }
+
+/* anno in Bebas color ottone chiaro */
+.style-year {
+    min-width: 70px;
+    color: #d9b77a;
+    font-family: var(--font-title);
+    font-size: 1.4rem;
+    letter-spacing: 2px;
+}
+
+/* nome in Limelight, come i titoli */
+.style-name {
+    flex: 1;
+    color: #f7e8c6;
+    font-family: var(--font-neon);
+    font-size: clamp(1rem, 2.2vw, 1.25rem);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    transition: color 0.2s ease;
+}
+
+/* freccia classica in ottone, ruota quando la voce è aperta */
+.style-item summary::after {
+    content: "";
+    width: 9px;
+    height: 9px;
+    margin-right: 6px;
+    border: none;
+    border-right: 2px solid #d9b77a;
+    border-bottom: 2px solid #d9b77a;
+    border-radius: 0;
+    background: none;
+    box-shadow: none;
+    transform: rotate(45deg);
+    transition: transform 0.25s ease;
+}
+.style-item[open] summary::after {
+    transform: rotate(225deg);
+    background: none;
+    box-shadow: none;
+}
+/* contenuto: separato dalla riga del titolo da un filetto in ottone */
+.style-content {
+    margin: 0;
+    padding: 6px 6px 22px;
+    border-top: none;
+}
+.style-content p {
+    margin: 0 0 1rem;
+    color: #f1e6cc;
+    font-size: 0.95rem;
+    line-height: 1.75;
+}
+
+/* sottotitoli interni: lampadina, testo in ottone chiaro, filetto fino al bordo */
+.style-content h4 {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 1.8rem 0 0.7rem;
+    color: #d9b77a;
+    font-family: var(--font-title);
+    font-size: 1.25rem;
+    font-weight: 400;
+    letter-spacing: 3px;
+}
+.style-content h4::before {
+    content: "";
+    flex: 0 0 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #ffd98a;
+    box-shadow: 0 0 6px 1px rgba(255, 185, 80, 0.7);
+}
+.style-content h4::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: rgba(201, 163, 90, 0.5);
+}
+.style-content h4:first-child { margin-top: 0.4rem; }
+
+/* immagini: stampe con passe-partout crema e filo d'ottone */
+.style-figure {
+    max-width: 620px;
+    margin: 16px auto 24px;
+}
+.style-figure.style-strip { max-width: none; }
+
+.style-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    max-width: 760px;
+    margin: 16px auto 24px;
+}
+.style-gallery figure { margin: 0; }
+
+.style-figure img,
+.style-gallery img,
+.style-crop {
+    display: block;
+    width: 100%;
+    border: 4px solid #f3e7c8;
+    outline: 1px solid #a8864a;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.4);
+}
+.style-gallery img {
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    object-position: top;
+}
+
+/* immagine ingrandita (mappa del 1900) */
+.style-crop {
+    aspect-ratio: 16 / 10;
+    overflow: hidden;
+}
+.style-gallery .style-crop img {
+    width: 100%;
+    height: 100%;
+    aspect-ratio: auto;
+    object-fit: cover;
+    object-position: var(--focus, center);
+    border: none;
+    outline: none;
+    box-shadow: none;
+    transform: scale(var(--zoom, 1));
+    transform-origin: var(--focus, center);
+}
+
+.style-figure figcaption,
+.style-gallery figcaption {
+    margin-top: 10px;
+    color: #d9b77a;
+    font-size: 0.85rem;
+    font-style: italic;
+    line-height: 1.5;
+    text-align: center;
+}
+
+.style-palette { display: flex; flex-wrap: wrap; gap: 4px 12px; }
+
+/* link a Pinterest: lettere illuminate con filo d'ottone */
+.style-content .style-pinterest-link {
+    display: flex;
+    width: fit-content;
+    align-items: center;
+    gap: 10px;
+    margin: 14px auto 8px;
+    padding: 6px 2px;
+    border-bottom: 1px solid #a8864a;
+    color: #f7e8c6;
+    font-family: var(--font-title);
+    font-size: 1.1rem;
+    letter-spacing: 2px;
+    text-shadow: 0 0 8px rgba(255, 200, 120, 0.4);
+    transition: color 0.2s ease, text-shadow 0.2s ease, border-color 0.2s ease;
+}
+.style-content .style-pinterest-link:hover {
+    opacity: 1;
+    color: #ffffff;
+    border-color: #ffd98a;
+    text-shadow: 0 0 10px rgba(255, 200, 120, 0.9);
+}
+.style-content .style-pinterest-link i { color: #ffd98a; }
+
+
+/* palette nella fisarmonica: ogni colore su una piccola etichetta scura */
+.style-palette .color-badge {
+    gap: 6px;
+    margin: 3px 6px 3px 0;
+    padding: 4px 9px 4px 5px;
+    background: #221c18;
+    border: 1px solid #a8864a;
+    border-radius: 3px;
+    color: #f4e8c1;
+    font-size: 0.85rem;
+}
+.style-palette .color-swatch {
+    width: 16px;
+    height: 16px;
+    border: 1px solid #f4e8c1;
+    border-radius: 2px;
+}
+.style-palette code {
+    color: #f4e8c1;
+    font-family: var(--font-code);
+}
+
+/* mobile */
+@media (max-width: 800px) {
+    .style-item summary { gap: 12px; padding: 12px 14px; }
+    .style-content { margin: 0 8px 10px; }
+    .style-gallery { grid-template-columns: 1fr; }
 }
 
 
